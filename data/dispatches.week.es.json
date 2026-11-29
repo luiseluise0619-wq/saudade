@@ -1,9 +1,101 @@
 {
   "edition": "es",
-  "updated": "2026-11-28T06:00:00+09:00",
+  "updated": "2026-11-29T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2026-11-29T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "Madrid",
+          "items": [
+            {
+              "n": "01",
+              "headline": "La niebla matinal domina las calles de Madrid con temperaturas entre 6 y 12°C.",
+              "lede": "El termómetro desciende con la llegada de diciembre mientras la ciudad busca refugio en sus museos históricos.",
+              "body": "Las mañanas de Madrid se presentan cubiertas de bruma con temperaturas que oscilan entre 6 y 12°C, marcando el inicio del invierno. Con la puesta de sol prevista para las 17:49, los paseos vespertinos se acortan y dejan paso a la calidez de los espacios interiores. El Museo de Historia de Madrid acoge la muestra conmemorativa por los 100 años de la exposición El Antiguo Madrid. Historia y ciudad, una cita ineludible para comprender la evolución urbana. Además, el tipo de cambio oficial se sitúa en 1 USD equivalente a 0.91 EUR para los visitantes internacionales. Las calles comerciales empiezan a iluminarse de forma paulatina para recibir las próximas semanas festivas.",
+              "source": "saudade desk",
+              "source_date": "2026-11-29"
+            },
+            {
+              "n": "02",
+              "headline": "El Museo de Historia de Madrid celebra su centenario histórico.",
+              "lede": "La pinacoteca conmemora un siglo de su célebre muestra sobre el origen de la Villa.",
+              "body": "Bajo la tenue luz de estos días fríos, la capital ofrece refugio cultural en sus salas más emblemáticas. El Museo de Historia de Madrid conmemora los 100 años de la exposición El Antiguo Madrid. Historia y ciudad mediante un recorrido por documentos y óleos de época. Esta propuesta coincide en cartelera con la exposición Madrid en el Siglo de Oro. Crisol de destinos y desembarco de genios, que profundiza en la etapa más brillante de las letras locales. El ambiente en los recintos invita al sosiego y a la contemplación pausada sin aglomeraciones turísticas masivas. Los visitantes aprovechan para planificar sus jornadas de descanso coincidiendo con la estabilidad de la moneda, donde 1 USD equivale a 0.91 EUR.",
+              "source": "saudade desk",
+              "source_date": "2026-11-29"
+            },
+            {
+              "n": "03",
+              "headline": "Los próximos días festivos nacionales alterarán los horarios habituales de apertura.",
+              "lede": "Conviene recordar el calendario de cierres gubernamentales y bancarios para el puente de diciembre.",
+              "body": "Se acerca el período de descanso del Día de la Constitución el 2026-12-06, seguido de cerca por la Inmaculada Concepción el 2026-12-08. Durante estas jornadas festivas, las oficinas gubernamentales, las sucursales bancarias y las oficinas postales permanecerán cerradas al público. Los residentes locales aprovechan para pasear por zonas verdes urbanas y disfrutar de la gastronomía de temporada a pesar del cielo nublado. Mientras tanto, la actividad cultural mantiene su pulso con el Festival Aita Donostia 2026, que enlaza el legado franciscano con la vanguardia musical. Es aconsejable revisar los horarios específicos de cada comercio de barrio antes de realizar cualquier gestión administrativa esta semana.",
+              "source": "saudade desk",
+              "source_date": "2026-11-29"
+            }
+          ]
+        },
+        {
+          "city": "Barcelona",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Barcelona registra aire turbio con temperaturas estables entre 10 y 15°C.",
+              "lede": "El cielo encapotado de noviembre deja un ambiente fresco y propicio para los espacios culturales bajo techo.",
+              "body": "La ciudad condal amanece bajo cielos totalmente cubiertos y una atmósfera densa, con un nivel de PM2.5 de 23 que marca una calidad del aire pobre. Las temperaturas se mueven en un margen moderado de 10 a 15°C, mientras la puesta de sol se adelanta a las 17:23. En el plano económico, el cambio oficial se mantiene estable en 1 USD por 0.91 EUR para los viajeros extranjeros. Los espacios públicos cercanos al litoral invitan a caminatas breves antes de que la humedad nocturna empiece a notarse. Las librerías y los centros de arte se convierten en el refugio predilecto frente a la bruma urbana y la contaminación atmosférica acumulada.",
+              "source": "saudade desk",
+              "source_date": "2026-11-29"
+            },
+            {
+              "n": "02",
+              "headline": "La agenda cultural de Barcelona destaca por muestras de arte inusuales y cine.",
+              "lede": "El público local busca resguardarse de la calima con grandes exposiciones temáticas y festivales.",
+              "body": "Ante la escasa visibilidad exterior por la pobre calidad del aire, la oferta bajo techo cobra especial protagonismo en la ciudad. Llega a Barcelona la exposición de arte Lego más famosa del mundo, atrayendo a curiosos de todas las edades a sus instalaciones. Del 4 al 9 de diciembre se celebrará además el Festival de Cine y Derechos Humanos de Barcelona, promoviendo el debate pausado en salas independientes. Los cafés del Eixample y del Gòtic recuperan su ritmo sosegado habitual de fin de semana largo. La moneda extranjera mantiene su paridad con 1 USD equivalente a 0.91 EUR, facilitando las transacciones a los visitantes internacionales que recorren las galerías.",
+              "source": "saudade desk",
+              "source_date": "2026-11-29"
+            },
+            {
+              "n": "03",
+              "headline": "Los festivos del Día de la Constitución y la Inmaculada modificarán la rutina.",
+              "lede": "Se avecinan jornadas de cierre institucional y comercial que exigen previsión en los trámites.",
+              "body": "El calendario marca la llegada del Día de la Constitución el 2026-12-06 y la festividad de la Inmaculada Concepción el 2026-12-08. Como es habitual en estas fechas, las oficinas gubernamentales, las entidades bancarias y las oficinas postales suspenderán sus servicios presenciales. Los residentes aprovechan estos días previos para pasear por parques urbanos menos concurridos y organizar agendas de ocio. Las librerías de viejo y los mercados de barrio ajustarán también sus horarios comerciales durante las jornadas festivas señaladas. Se recomienda realizar cualquier gestión administrativa pendiente antes de que comience formalmente este puente festivo de diciembre en toda la región.",
+              "source": "saudade desk",
+              "source_date": "2026-11-29"
+            }
+          ]
+        },
+        {
+          "city": "Buenos Aires",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Buenos Aires recibe el sábado con un calor intenso y cielos cubiertos.",
+              "lede": "El mercurio alcanza los 32°C en una jornada con radiación ultravioleta muy alta y ambiente pesado.",
+              "body": "La tarde porteña se desarrolla bajo un cielo completamente overcast, con temperaturas que oscilan entre 23 y 32°C. El índice UV alcanza un nivel de 9, considerado muy alto, lo que exige protección solar a pesar de la ausencia de sol directo. La calidad del aire se mantiene en niveles considerados justos con un registro de PM2.5 en 7. La puesta de sol se demorará hasta las 19:50, prolongando las horas de luz diurna en los parques de la ciudad. Los árboles frondosos de Palermo y Belgrano ofrecen sombra a los caminantes que buscan sobrellevar la humedad reinante en este final de la primavera austral.",
+              "source": "saudade desk",
+              "source_date": "2026-11-29"
+            },
+            {
+              "n": "02",
+              "headline": "El festival Primavera Sound Buenos Aires convoca a los amantes de la música.",
+              "lede": "La ciudad vibra con grandes escenarios y proyecciones cinematográficas gratuitas en distintos puntos.",
+              "body": "La agenda cultural del fin de semana está marcada por la celebración de Primavera Sound Buenos Aires 2026, que concentra la atención musical de la región. Los asistentes disfrutan de una intensa tarde de sábado en el predio, mientras las plataformas digitales ofrecen retransmisiones en streaming para seguir los directos. En paralelo, lo mejor del cine fantástico y de terror de los festivales Sitges y Biarritz se presenta en Buenos Aires con funciones gratuitas para el público cinéfilo. Estas propuestas al aire libre y en salas climatizadas ofrecen un respiro frente a los 32°C del exterior. Conviene consultar con antelación los horarios de accesos y las recomendaciones oficiales para evitar aglomeraciones en los puntos clave.",
+              "source": "saudade desk",
+              "source_date": "2026-11-29"
+            },
+            {
+              "n": "03",
+              "headline": "La inminente festividad mariana alterará la actividad administrativa semanal.",
+              "lede": "El feriado del 8 de diciembre modificará el funcionamiento habitual de bancos y oficinas públicas.",
+              "body": "El próximo martes 2026-12-08 se celebrará el Día de la Inmaculada Concepción de María en todo el territorio nacional argentino. Con motivo de esta festividad oficial, las dependencias gubernamentales, las oficinas bancarias y las instituciones públicas permanecerán cerradas. Los residentes y visitantes organizan sus actividades cotidianas teniendo en cuenta este paréntesis en medio de la semana laboral. El comercio minorista ajustará sus persianas, mientras los espacios verdes de la capital se preparan para recibir a quienes disfruten del día de descanso. Es aconsejable prever cualquier trámite financiero o postal con la debida antelación antes del cierre programado.",
+              "source": "saudade desk",
+              "source_date": "2026-11-29"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2026-11-28T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "La oferta cultural de Buenos Aires destaca este fin de semana por la diversidad de sus propuestas artísticas y cinematográficas. Por un lado, el festival República Folklore celebra la riqueza de las raíces musicales con una gran acogida de público, mientras el BARS rinde homenaje a la memoria de Isabel Sarli con proyecciones especiales en formato de 35 milímetros. Asimismo, eventos espirituales y culturales como el Festival de la India Ratha Yatra aportan color y movimiento a los espacios públicos de la ciudad. Estas iniciativas reafirman la vitalidad creativa de la capital argentina en plena transición hacia los meses estivales.",
               "source": "saudade desk",
               "source_date": "2026-11-23"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-11-22T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "Madrid",
-          "items": [
-            {
-              "n": "01",
-              "headline": "La Casa Encendida acoge el Festival Abrapalabra 2026 en diciembre.",
-              "lede": "El centro cultural programa diversas lecturas y encuentros literarios durante la primera mitad del mes.",
-              "body": "La Casa Encendida organiza el Festival Abrapalabra 2026 en Madrid entre los días 9 y 13 del próximo mes de diciembre. Esta cita reúne a narradores y creadores en torno a la palabra escrita y oral en sus distintas expresiones artísticas. Conviene consultar la programación previa para reservar plaza en los talleres y encuentros previstos. El espacio mantiene su habitual tranquilidad en los pasillos de exposiciones mientras se preparan los recitales. Los visitantes extranjeros encuentran un tipo de cambio estable de 1 USD por 0.91 EUR en las oficinas locales. Es una buena ocasión para recorrer el barrio de Lavapiés antes de que comience el bullicio festivo de final de año.",
-              "source": "saudade desk",
-              "source_date": "2026-11-22"
-            },
-            {
-              "n": "02",
-              "headline": "El festival La Chula anuncia a Viva Suecia y Siloé como cabezas de cartel.",
-              "lede": "Madrid suma una nueva cita musical que apuesta por la escena independiente nacional.",
-              "body": "La capital presenta la primera edición de La Chula, un festival que contará con la presencia destacada de grupos como Viva Suecia y Siloé. La propuesta amplía la oferta cultural de la ciudad con escenarios dedicados al pop rock independiente. Los organizadores buscan consolidar un formato de aforo mediano que priorice la comodidad del público asistente. Las entradas anticipadas ya están disponibles en los canales oficiales habituales de venta digital. Esta iniciativa se suma a la intensa agenda de otoño que incluye exposiciones sobre el aprendizaje mediante juguetes y la figura de Cervantes. Los viajeros procedentes de fuera de la zona euro pueden operar con un cambio de 1 USD a 0.91 EUR.",
-              "source": "saudade desk",
-              "source_date": "2026-11-22"
-            },
-            {
-              "n": "03",
-              "headline": "El Día de la Constitución marcará el cierre parcial de oficinas el 6 de diciembre.",
-              "lede": "La festividad nacional del 2026-12-06 afectará a la apertura de administraciones públicas y bancos.",
-              "body": "El próximo 2026-12-06 se celebra el Día de la Constitución, un festivo nacional que modifica los horarios habituales de servicios administrativos y entidades bancarias. Los comercios del centro de Madrid mantendrán una actividad adaptada a la jornada festiva y de descanso dominical. Es recomendable prever cualquier gestión oficial con antelación para evitar inconvenientes durante el puente festivo. Las calles principales mostrarán la iluminación navideña que ya decora los paseos comerciales desde semanas antes. Los museos y centros de arte suelen mantener horarios especiales que conviene verificar antes de planificar la visita. El tipo de cambio vigente se sitúa en 1 USD por 0.91 EUR para los visitantes.",
-              "source": "saudade desk",
-              "source_date": "2026-11-22"
-            }
-          ]
-        },
-        {
-          "city": "Barcelona",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Wondair Park instala un gran árbol hinchable para escalar en Barcelona.",
-              "lede": "El parque indoor ofrece una propuesta lúdica diferente durante la temporada navideña.",
-              "body": "Wondair Park llega a Barcelona esta Navidad con una instalación de parque hinchable indoor que incluye un árbol gigante para escalar. La atracción está pensada tanto para el público familiar como para quienes buscan nuevas formas de ocio bajo techo. El recinto ofrece un espacio resguardado de las temperaturas más frescas de la estación en la ciudad condal. Se aconseja reservar los turnos de acceso con antelación para evitar esperas prolongadas en la entrada principal. Esta novedad se integra en la programación festiva que acompaña los paseos urbanos por los diferentes distritos. Los viajeros internacionales pueden realizar sus transacciones financieras aplicando un cambio de 1 USD por 0.91 EUR.",
-              "source": "saudade desk",
-              "source_date": "2026-11-22"
-            },
-            {
-              "n": "02",
-              "headline": "Barcelona acoge la primera coffee rave en formato festival con gran expectación.",
-              "lede": "El evento combina la cultura del café de especialidad con música electrónica diurna.",
-              "body": "Este sábado se estrena en Barcelona la primera coffee rave en formato festival, un encuentro que espera reunir a unas 800 personas. La propuesta fusiona sesiones de música electrónica con barras dedicadas al café de especialidad desde primeras horas de la mañana. Los organizadores buscan explorar nuevos formatos de ocio diurno en espacios no convencionales de la geografía urbana. Las entradas se han agotado rápidamente entre los aficionados a las nuevas tendencias culturales y musicales de la ciudad. Paralelamente, las galerías del Eixample exponen obras relacionadas con la campaña viral de TMB y la visión de Picasso sobre la arquitectura. El tipo de cambio actual se mantiene en 1 USD equivalente a 0.91 EUR.",
-              "source": "saudade desk",
-              "source_date": "2026-11-22"
-            },
-            {
-              "n": "03",
-              "headline": "El Día de la Constitución alterará la rutina administrativa el 6 de diciembre.",
-              "lede": "La festividad del 2026-12-06 traerá cierres en organismos oficiales y entidades bancarias.",
-              "body": "La celebración del Día de la Constitución el 2026-12-06 supondrá una jornada de pausa en la actividad institucional de Barcelona. Los servicios municipales, oficinas gubernamentales y sucursales bancarias permanecerán cerrados durante este día festivo de carácter nacional. Los visitantes deben tener en cuenta estas modificaciones al planificar trámites o cambios de moneda en la ciudad. El comercio local y los espacios de restauración ajustarán sus aperturas según la normativa vigente para días festivos. Las calles del barrio gótico y el paseo de Gràcia ofrecerán un ritmo más pausado, ideal para caminatas sin prisa. La equivalencia monetaria oficial se mantiene estable en 1 USD por 0.91 EUR.",
-              "source": "saudade desk",
-              "source_date": "2026-11-22"
-            }
-          ]
-        },
-        {
-          "city": "Buenos Aires",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Buenos Aires registra 17 a 28°C con cielo parcialmente nublado y UV muy alto.",
-              "lede": "La jornada dominical ofrece un clima templado ideal para recorrer los espacios verdes porteños.",
-              "body": "Buenos Aires amanece con temperaturas que oscilan entre 17 y 28°C bajo un cielo parcialmente nublado y una calidad de aire fair con PM2.5 en 12. El índice UV alcanza un nivel 9, considerado muy alto, por lo que se recomienda usar protección solar adecuada durante los trayectos al aire libre. El atardecer está previsto para las 19:43, permitiendo disfrutar de largas horas de luz natural en parques y plazas. La ciudad acoge eventos destacados como el Festival de la India Ratha Yatra y la muestra de diseño de CEPA entre creadores argentinos e italianos. El documental La raó del somni de Pau Soler también destaca en la agenda cultural local. El clima acompaña los paseos por los jacarandás en flor.",
-              "source": "saudade desk",
-              "source_date": "2026-11-22"
-            },
-            {
-              "n": "02",
-              "headline": "República Folklore debuta en Buenos Aires con Abel Pintos, Soledad y Cazzu.",
-              "lede": "El nuevo festival celebra las raíces musicales con una convocatoria artística de primer nivel.",
-              "body": "República Folklore llega por primera vez a Buenos Aires con un cartel que reúne a figuras esenciales como Abel Pintos, Soledad y Cazzu. El encuentro musical celebra la diversidad de los ritmos tradicionales y su diálogo con las expresiones contemporáneas de la escena nacional. Las actuaciones se desarrollan en predios preparados para recibir a miles de seguidores de todo el país. Esta propuesta coincide con el fin de semana largo y refuerza el atractivo cultural de la capital durante estos días. Los asistentes pueden combinar los conciertos con la visita a muestras de diseño inéditas y proyecciones de cine independiente. La temperatura oscila entre 17 y 28°C con un índice UV de 9 y el sol ocultándose a las 19:43.",
-              "source": "saudade desk",
-              "source_date": "2026-11-22"
-            },
-            {
-              "n": "03",
-              "headline": "El Día de la Soberanía Nacional trae cierres administrativos el 23 de noviembre.",
-              "lede": "La festividad del 2026-11-23 modifica los servicios públicos y bancarios en todo el país.",
-              "body": "El próximo 2026-11-23 se conmemora el Día de la Soberanía Nacional, instaurando un fin de semana largo conmemorativo en Buenos Aires. Las oficinas gubernamentales, bancos y dependencias postales permanecerán cerradas durante la jornada festiva oficial. El transporte público funcionará con cronogramas adaptados a los días domingos y feriados, por lo que conviene revisar los trayectos. Los espacios culturales y gastronómicos mantendrán una oferta especial para los residentes y turistas que permanezcan en la ciudad. Las condiciones meteorológicas serán agradables con registros de 17 a 28°C y una puesta de sol a las 19:43. La calidad del aire se mantiene en niveles razonables de fair con PM2.5 en 12.",
-              "source": "saudade desk",
-              "source_date": "2026-11-22"
             }
           ]
         }
