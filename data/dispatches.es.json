@@ -1,95 +1,95 @@
 {
   "edition": "es",
-  "filed_at": "2026-11-30T06:00:00+09:00",
-  "next_filing": "2026-11-30T21:00:00+00:00",
+  "filed_at": "2026-12-03T06:00:00+09:00",
+  "next_filing": "2026-12-03T21:00:00+00:00",
   "ai_assisted": true,
   "ai_reviewed": true,
   "ai_disclosure": "Grounded in real public data (weather via Open-Meteo, public holidays via Nager.Date) where available, phrased by AI (Gemini) and AI copy-reviewed against the saudade editorial rules. Written for this edition's readers — not translated from English. No human rewrite.",
   "cities": [
     {
-      "city": "MADRID",
+      "city": "Madrid",
       "items": [
         {
           "n": "01",
-          "headline": "El Museo de Historia de Madrid conmemora su centenario.",
-          "lede": "La exposición sobre el Antiguo Madrid repasa la historia y la evolución de la ciudad.",
-          "body": "El Museo de Historia de Madrid celebra un siglo de su emblemática exposición dedicada a El Antiguo Madrid.Historia y ciudad. Es una ocasión excelente para revisitar las salas que documentan la transformación urbana y social de la capital a lo largo de los siglos. Con el cielo parcialmente nublado y temperaturas que oscilan entre los 6°C y los 13°C, el interior del museo ofrece un refugio cálido y silencioso para la tarde. Se recomienda llegar antes de la puesta de sol a las 17:49 para aprovechar la luz natural en los patios circundantes. Los visitantes también pueden explorar la muestra temporal dedicada al Siglo de Oro y la llegada de genios artísticos. La entrada es libre y permite una inmersión pausada en el patrimonio histórico madrileño.",
+          "headline": "La niebla matinal cubre el parque y la temperatura oscila entre 3 y 10°C.",
+          "lede": "El amanecer en Madrid se oculta pronto tras la neblina invernal, exigiendo abrigo hasta el atardecer de las 17:48.",
+          "body": "El ambiente en la capital se mantiene fresco con temperaturas que van de los 3 a los 10°C bajo un cielo persistentemente nublado por la niebla. El sol se despide temprano, marcando la puesta a las 17:48 y dando paso a noches largas ideales para el resguardo en espacios culturales. Los visitantes que planean sus compras o transacciones deben recordar que el tipo de cambio oficial se sitúa en 1 USD equivalente a 0.92 EUR. Es un momento propicio para caminar con calma por los paseos arbolados, abrigados con bufandas de lana, mientras la ciudad adopta la quietud propia de los meses previos al invierno profundo.",
           "source": "saudade desk",
-          "source_date": "2026-11-30"
+          "source_date": "2026-12-03"
         },
         {
           "n": "02",
-          "headline": "El Museo Cerralbo explora el patrimonio de Santa María de Huerta.",
-          "lede": "Un espacio singular dentro del palacio acerca la historia monástica a los visitantes.",
-          "body": "El Museo Cerralbo de Madrid ha dedicado un espacio específico para mostrar piezas y documentos vinculados al monasterio de Santa María de Huerta. Esta propuesta invita a detenerse en los detalles del arte sacro y la arquitectura monacal sin prisas. Las temperaturas exteriores, que se mueven entre los 6°C y los 13°C con cielos parcialmente nublados, invitan a recorrer con calma las estancias palaciegas decoradas al estilo decimonónico. La luz de la tarde comienza a desvanecerse hacia las 17:49, iluminando tenuemente los salones principales. Para los viajeros que gestionan divisas extranjeras, el tipo de cambio oficial de referencia se sitúa en 1 USD equivalente a 0.91 EUR. Es un momento propicio para disfrutar de exposiciones de formato reducido en un entorno íntimo.",
+          "headline": "El Museo de San Isidro retira temporalmente algunas piezas para su correcta conservación.",
+          "lede": "Las salas del museo municipal ajustan su recorrido habitual para garantizar la preservación de su patrimonio arqueológico.",
+          "body": "Durante estos días de diciembre, el Museo de San Isidro acomete trabajos internos de mantenimiento preventivo, retirando de forma temporal varias piezas de sus vitrinas habituales. Esta intervención técnica busca salvaguardar los fondos históricos frente al paso del tiempo y las variaciones ambientales del exterior. Los visitantes aún pueden recorrer la mayor parte de la colección permanente, centrada en los vestigios más antiguos de la villa madrileña. La institución aconseja consultar su programación actualizada antes de planificar la visita, asegurando así una experiencia completa que respete los tiempos pausados que exige la conservación del arte antiguo.",
           "source": "saudade desk",
-          "source_date": "2026-11-30"
+          "source_date": "2026-12-03"
         },
         {
           "n": "03",
-          "headline": "Aviso práctico ante los próximos puentes festivos de diciembre.",
-          "lede": "La administración pública y las entidades bancarias permanecerán cerradas en las fechas señaladas.",
-          "body": "Se acerca el período de festividades nacionales que modificará la rutina habitual de la ciudad durante la primera semana de diciembre. El primer descanso corresponde al Día de la Constitución el 2026-12-06, seguido por la festividad de la Inmaculada Concepción el 2026-12-08. Las oficinas gubernamentales, las sucursales bancarias y los servicios postales suspenderán su atención al público en ambas jornadas. Conviene anticipar cualquier trámite administrativo o gestión financiera antes de estos días de cierre institucional. El tiempo fresco, con temperaturas de 6°C a 13°C y atardeceres a las 17:49, aconseja planificar paseos al aire libre durante las horas centrales del día. Los comercios locales mantendrán horarios adaptados según cada barrio.",
+          "headline": "El puente festivo de diciembre modifica la apertura de oficinas públicas y comercios locales.",
+          "lede": "Las festividades del Día de la Constitución y la Inmaculada Concepción alteran el ritmo habitual de la administración.",
+          "body": "Con la llegada de las celebraciones del Día de la Constitución el 2026-12-06 y la Inmaculada Concepción el 2026-12-08, los servicios administrativos, bancos y oficinas postales permanecerán cerrados durante las jornadas festivas. Los viajeros y residentes deben anticipar cualquier gestión oficial para evitar inconvenientes en los días laborables intercalados. El comercio tradicional ajusta sus horarios, abriendo de manera intermitente según el barrio, mientras los espacios públicos invitan al paseo reposado. Las calles iluminadas anticipan el ambiente navideño sin perder la sobriedad característica de las primeras semanas invernales en la meseta.",
           "source": "saudade desk",
-          "source_date": "2026-11-30"
+          "source_date": "2026-12-03"
         }
       ]
     },
     {
-      "city": "BARCELONA",
+      "city": "Barcelona",
       "items": [
         {
           "n": "01",
-          "headline": "El Museu Picasso profundiza en su relación con la arquitectura.",
-          "lede": "La muestra analiza las conexiones espaciales en la obra del artista malagueño.",
-          "body": "El Museu Picasso de Barcelona presenta la exposición «Picasso y la arquitectura», una mirada detenida sobre la influencia de los espacios construidos en la creación del artista. Bajo un cielo completamente cubierto y una temperatura que se mantiene suave entre los 12°C y los 16°C, las salas ofrecen un recorrido introspectivo. La calidad del aire registra un nivel moderado con PM2.5 en 27, por lo que se aconseja alternar las visitas culturales con estancias en espacios interiores bien ventilados. La puesta de sol se adelanta a las 17:22, marcando el fin de la tarde en el barrio de la Ribera. Las divisas extranjeras se intercambian a una razón de 1 USD por 0.91 EUR. Es una oportunidad excelente para observar los detalles arquitectónicos del propio museo gótico.",
+          "headline": "El cielo cubierto define las jornadas en Barcelona con temperaturas entre 11 y 15°C.",
+          "lede": "La brisa marítima y los cielos grises acompañan los paseos otoñales junto a un mar Mediterráneo en calma.",
+          "body": "El clima barcelonés se mantiene templado pero sin sol directo, registrando marcas térmicas que oscilan entre los 11 y los 15°C durante las horas centrales del día. La calidad del aire se mantiene en niveles moderados, con un registro de PM2.5 de 8, propiciando caminatas tranquilas por los barrios históricos y los paseos marítimos. El sol se oculta puntualmente a las 17:21, invitando a buscar refugio en cafés discretos o librerías de barrio. Para quienes llegan desde fuera, el tipo de cambio oficial se mantiene estable en 1 USD por 0.92 EUR, facilitando las transacciones cotidianas en comercios locales y librerías independientes.",
           "source": "saudade desk",
-          "source_date": "2026-11-30"
+          "source_date": "2026-12-03"
         },
         {
           "n": "02",
-          "headline": "Un nuevo parque urbano amplía las zonas verdes de la ciudad.",
-          "lede": "Casi 25.000 metros cuadrados de área boscosa y juegos infantiles abren al pie de la montaña.",
-          "body": "Barcelona estrena un gran parque urbano que supera los 25.000 metros cuadrados de superficie ajardinada junto a la montaña. Este nuevo pulmón verde incorpora una zona boscosa diseñada para la biodiversidad local y áreas de juegos infantiles integradas en el paisaje. Con una temperatura templada entre los 12°C y los 16°C bajo cielos overcast, el espacio resulta idóneo para caminatas matinales sin aglomeraciones. La calidad del aire actual se sitúa en un índice moderado con PM2.5 en 27, un factor a tener en cuenta para la práctica de ejercicio prolongado al aire libre. La caída del sol a las 17:22 recuerda la brevedad de las tardes de finales de otoño. Los vecinos de la zona ya disfrutan de este nuevo entorno natural y de descanso.",
+          "headline": "Cultura y poesía visual ocupan los espacios urbanos en el cierre de la agenda cultural.",
+          "lede": "La ciudad despide sus ciclos artísticos con muestras de poesía visual culinaria y encuentros dedicados al cine de animación.",
+          "body": "La programación cultural de la ciudad ofrece propuestas reposadas, destacando clausuras de ciclos artísticos que exploran la relación entre la gastronomía y la creación visual. Estos encuentros permiten a los observadores atentos disfrutar de propuestas experimentales en pequeños recintos culturales alejados de los circuitos masivos. El debate sobre la gestión del turismo y la convivencia ciudadana sigue presente en las conversaciones de los residentes, quienes prefieren los mercados tradicionales y los atardeceres frente al puerto. La atmósfera urbana invita a la lectura en bancos de piedra y a la contemplación silenciosa de la arquitectura modernista bajo la luz difusa del mes.",
           "source": "saudade desk",
-          "source_date": "2026-11-30"
+          "source_date": "2026-12-03"
         },
         {
           "n": "03",
-          "headline": "Previsión de cierres por los festivos nacionales de diciembre.",
-          "lede": "Los servicios administrativos y bancarios ajustarán sus horarios en las jornadas festivas.",
-          "body": "La llegada de los primeros días festivos del mes alterará temporalmente el ritmo habitual de los servicios en la ciudad. El calendario marca el Día de la Constitución el 2026-12-06 y la Inmaculada Concepción el 2026-12-08 como fechas de descanso oficial. Durante ambas jornadas, las oficinas de la administración pública, las entidades bancarias y las oficinas de correos permanecerán cerradas. Se aconseja resolver cualquier trámite o cambio de moneda extranjera —con una referencia de 1 USD por 0.91 EUR— antes de estas fechas. El ambiente exterior se mantiene nublado con temperaturas de 12°C a 16°C y una puesta de sol temprana a las 17:22. Los museos y los espacios culturales mantendrán aperturas especiales que conviene consultar previamente.",
+          "headline": "Los festejos constitucionales del 2026-12-06 y 2026-12-08 pausan la actividad administrativa.",
+          "lede": "La administración pública y las entidades bancarias cierran sus puertas durante las jornadas festivas de la próxima semana.",
+          "body": "Ante la cercanía de las festividades del Día de la Constitución el 2026-12-06 y la Inmaculada Concepción el 2026-12-08, los servicios gubernamentales y las oficinas bancarias suspenderán su atención al público. Conviene planificar cualquier trámite con antelación para no coincidir con los días de cierre generalizado en toda Cataluña. El transporte público funcionará con los horarios habituales de día festivo, adaptándose a los desplazamientos cortos de los residentes. Los museos y centros cívicos mantendrán aperturas especiales que conviene verificar individualmente, asegurando así un recorrido sin contratiempos por la oferta cultural de la ciudad.",
           "source": "saudade desk",
-          "source_date": "2026-11-30"
+          "source_date": "2026-12-03"
         }
       ]
     },
     {
-      "city": "BUENOS AIRES",
+      "city": "Buenos Aires",
       "items": [
         {
           "n": "01",
-          "headline": "El Festival de Jazz Argentino ofrece conciertos gratuitos.",
-          "lede": "Cuatro días de música en vivo y clases magistrales en diversos puntos de Buenos Aires.",
-          "body": "Buenos Aires acoge una nueva edición del Festival de Jazz Argentino, un encuentro que reúne a destacados intérpretes durante cuatro jornadas consecutivas. La programación incluye conciertos al aire libre y clases magistrales de acceso gratuito para todos los aficionados y estudiantes de música. Las condiciones meteorológicas muestran un día cálido con temperaturas que van desde los 23°C hasta los 32°C bajo un cielo totalmente overcast. El índice UV alcanza un nivel muy alto de 9, por lo que resulta imprescindible usar protección solar durante los eventos diurnos. La calidad del aire se mantiene en niveles fair con PM2.5 en 10. La puesta de sol se producirá a las 19:51, permitiendo disfrutar de largas horas de luz vespertina antes de los conciertos nocturnos.",
+          "headline": "Cielos despejados y alta radiación solar marcan las jornadas porteñas con máximas de 23°C.",
+          "lede": "El termómetro alcanza los 23°C bajo un sol intenso que exige protección frente a un índice UV muy alto.",
+          "body": "Buenos Aires recibe diciembre con una atmósfera luminosa y despejada, donde las temperaturas se mueven cómodamente entre los 11 y los 23°C. La calidad del aire es óptima, registrando un valor de PM2.5 de 5, ideal para recorrer los espacios verdes de la ciudad a pie. No obstante, el índice UV alcanza un nivel de 9 considerado muy alto, por lo que se recomienda el uso de protección solar adecuada durante las caminatas diurnas. El sol prolonga la tarde hasta su ocaso a las 19:53, regalando crepúsculos dorados sobre las diagonales arboladas y las tradicionales esquinas porteñas.",
           "source": "saudade desk",
-          "source_date": "2026-11-30"
+          "source_date": "2026-12-03"
         },
         {
           "n": "02",
-          "headline": "El Primavera Sound despliega su jornada de cierre en la ciudad.",
-          "lede": "Horarios, accesos y transmisiones en streaming para seguir la recta final del festival.",
-          "body": "La edición 2026 del festival Primavera Sound en Buenos Aires llega a su momento culminante con una intensa programación musical. Los asistentes pueden consultar los accesos recomendados y los horarios detallados para planificar sus desplazamientos por los predios del evento. Para quienes prefieren seguir las actuaciones desde casa, la organización ofrece transmisiones en streaming de los escenarios principales. El termómetro marca hoy valores elevados entre los 23°C y los 32°C, acompañados por un cielo cubierto y un índice UV muy alto de 9. La calidad del aire es fair con un registro de PM2.5 en 10. Con el atardecer fijado a las 19:51, la música se extenderá hasta entrada la noche porteña en un ambiente de celebración continua.",
+          "headline": "La agenda cultural de la ciudad celebra el cine internacional y los sabores de Italia.",
+          "lede": "Los ciclos cinematográficos y las muestras gastronómicas ocupan los espacios públicos con propuestas para el reencuentro.",
+          "body": "La actividad cultural porteña ofrece semanas temáticas dedicadas al cine europeo y a la gastronomía italiana, atrayendo a espectadores que buscan propuestas de calidad en salas independientes. Estos encuentros fomentan la charla pausada en las tradicionales veredas de los cafés notables tras las proyecciones o conferencias. Los parques y plazas urbanas se llenan de vegetación en plena floración estacional, ofreciendo sombra fresca bajo los tipas y jacarandás. Es un tiempo de transición apacible antes del receso estival, donde los vecinos disfrutan del ritmo barrial y de la brisa que llega desde el Río de la Plata al atardecer.",
           "source": "saudade desk",
-          "source_date": "2026-11-30"
+          "source_date": "2026-12-03"
         },
         {
           "n": "03",
-          "headline": "Recordatorio institucional ante el próximo feriado de diciembre.",
-          "lede": "La administración y los bancos suspenderán sus actividades por la Inmaculada Concepción.",
-          "body": "De cara al inicio de la semana próxima, la ciudad se prepara para una pausa en su actividad habitual debido al calendario de feriados nacionales. El Día de la Inmaculada Concepción de María, fijado para el 2026-12-08, implicará el cierre general de las oficinas de la administración pública y de las entidades bancarias. Se recomienda a los residentes y viajeros realizar cualquier gestión administrativa pendiente antes de esta fecha conmemorativa. Las temperaturas se mantendrán cálidas, oscilando entre los 23°C y los 32°C, bajo un cielo cubierto y un índice UV muy alto de 9. La calidad del aire se reporta como fair con PM2.5 en 10. La luz del día se despedirá cerca de las 19:51, dando paso a noches templadas de final de primavera.",
+          "headline": "El descanso oficial del 2026-12-08 altera el funcionamiento administrativo en la capital.",
+          "lede": "La festividad religiosa de la Inmaculada Concepción genera una pausa en las dependencias públicas y oficinas bancarias.",
+          "body": "Con motivo de la celebración del Día de la Inmaculada Concepción de María el 2026-12-08, las oficinas de la administración pública, los bancos y las instituciones oficiales permanecerán cerradas. Los residentes y visitantes deben tener en cuenta esta pausa obligatoria al planificar trámites o cambios de divisas en la ciudad. El comercio minorista ajustará sus persianas según la costumbre de cada barrio, mientras los espacios recreativos mantendrán sus puertas abiertas para recibir a quienes pasean durante el fin de semana largo. Las calles peatonales adoptan un compás más lento, propicio para la observación urbana sin prisas.",
           "source": "saudade desk",
-          "source_date": "2026-11-30"
+          "source_date": "2026-12-03"
         }
       ]
     }

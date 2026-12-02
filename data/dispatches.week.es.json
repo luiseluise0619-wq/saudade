@@ -1,9 +1,101 @@
 {
   "edition": "es",
-  "updated": "2026-11-30T06:00:00+09:00",
+  "updated": "2026-12-03T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2026-12-03T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "Madrid",
+          "items": [
+            {
+              "n": "01",
+              "headline": "La niebla matinal cubre el parque y la temperatura oscila entre 3 y 10°C.",
+              "lede": "El amanecer en Madrid se oculta pronto tras la neblina invernal, exigiendo abrigo hasta el atardecer de las 17:48.",
+              "body": "El ambiente en la capital se mantiene fresco con temperaturas que van de los 3 a los 10°C bajo un cielo persistentemente nublado por la niebla. El sol se despide temprano, marcando la puesta a las 17:48 y dando paso a noches largas ideales para el resguardo en espacios culturales. Los visitantes que planean sus compras o transacciones deben recordar que el tipo de cambio oficial se sitúa en 1 USD equivalente a 0.92 EUR. Es un momento propicio para caminar con calma por los paseos arbolados, abrigados con bufandas de lana, mientras la ciudad adopta la quietud propia de los meses previos al invierno profundo.",
+              "source": "saudade desk",
+              "source_date": "2026-12-03"
+            },
+            {
+              "n": "02",
+              "headline": "El Museo de San Isidro retira temporalmente algunas piezas para su correcta conservación.",
+              "lede": "Las salas del museo municipal ajustan su recorrido habitual para garantizar la preservación de su patrimonio arqueológico.",
+              "body": "Durante estos días de diciembre, el Museo de San Isidro acomete trabajos internos de mantenimiento preventivo, retirando de forma temporal varias piezas de sus vitrinas habituales. Esta intervención técnica busca salvaguardar los fondos históricos frente al paso del tiempo y las variaciones ambientales del exterior. Los visitantes aún pueden recorrer la mayor parte de la colección permanente, centrada en los vestigios más antiguos de la villa madrileña. La institución aconseja consultar su programación actualizada antes de planificar la visita, asegurando así una experiencia completa que respete los tiempos pausados que exige la conservación del arte antiguo.",
+              "source": "saudade desk",
+              "source_date": "2026-12-03"
+            },
+            {
+              "n": "03",
+              "headline": "El puente festivo de diciembre modifica la apertura de oficinas públicas y comercios locales.",
+              "lede": "Las festividades del Día de la Constitución y la Inmaculada Concepción alteran el ritmo habitual de la administración.",
+              "body": "Con la llegada de las celebraciones del Día de la Constitución el 2026-12-06 y la Inmaculada Concepción el 2026-12-08, los servicios administrativos, bancos y oficinas postales permanecerán cerrados durante las jornadas festivas. Los viajeros y residentes deben anticipar cualquier gestión oficial para evitar inconvenientes en los días laborables intercalados. El comercio tradicional ajusta sus horarios, abriendo de manera intermitente según el barrio, mientras los espacios públicos invitan al paseo reposado. Las calles iluminadas anticipan el ambiente navideño sin perder la sobriedad característica de las primeras semanas invernales en la meseta.",
+              "source": "saudade desk",
+              "source_date": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "city": "Barcelona",
+          "items": [
+            {
+              "n": "01",
+              "headline": "El cielo cubierto define las jornadas en Barcelona con temperaturas entre 11 y 15°C.",
+              "lede": "La brisa marítima y los cielos grises acompañan los paseos otoñales junto a un mar Mediterráneo en calma.",
+              "body": "El clima barcelonés se mantiene templado pero sin sol directo, registrando marcas térmicas que oscilan entre los 11 y los 15°C durante las horas centrales del día. La calidad del aire se mantiene en niveles moderados, con un registro de PM2.5 de 8, propiciando caminatas tranquilas por los barrios históricos y los paseos marítimos. El sol se oculta puntualmente a las 17:21, invitando a buscar refugio en cafés discretos o librerías de barrio. Para quienes llegan desde fuera, el tipo de cambio oficial se mantiene estable en 1 USD por 0.92 EUR, facilitando las transacciones cotidianas en comercios locales y librerías independientes.",
+              "source": "saudade desk",
+              "source_date": "2026-12-03"
+            },
+            {
+              "n": "02",
+              "headline": "Cultura y poesía visual ocupan los espacios urbanos en el cierre de la agenda cultural.",
+              "lede": "La ciudad despide sus ciclos artísticos con muestras de poesía visual culinaria y encuentros dedicados al cine de animación.",
+              "body": "La programación cultural de la ciudad ofrece propuestas reposadas, destacando clausuras de ciclos artísticos que exploran la relación entre la gastronomía y la creación visual. Estos encuentros permiten a los observadores atentos disfrutar de propuestas experimentales en pequeños recintos culturales alejados de los circuitos masivos. El debate sobre la gestión del turismo y la convivencia ciudadana sigue presente en las conversaciones de los residentes, quienes prefieren los mercados tradicionales y los atardeceres frente al puerto. La atmósfera urbana invita a la lectura en bancos de piedra y a la contemplación silenciosa de la arquitectura modernista bajo la luz difusa del mes.",
+              "source": "saudade desk",
+              "source_date": "2026-12-03"
+            },
+            {
+              "n": "03",
+              "headline": "Los festejos constitucionales del 2026-12-06 y 2026-12-08 pausan la actividad administrativa.",
+              "lede": "La administración pública y las entidades bancarias cierran sus puertas durante las jornadas festivas de la próxima semana.",
+              "body": "Ante la cercanía de las festividades del Día de la Constitución el 2026-12-06 y la Inmaculada Concepción el 2026-12-08, los servicios gubernamentales y las oficinas bancarias suspenderán su atención al público. Conviene planificar cualquier trámite con antelación para no coincidir con los días de cierre generalizado en toda Cataluña. El transporte público funcionará con los horarios habituales de día festivo, adaptándose a los desplazamientos cortos de los residentes. Los museos y centros cívicos mantendrán aperturas especiales que conviene verificar individualmente, asegurando así un recorrido sin contratiempos por la oferta cultural de la ciudad.",
+              "source": "saudade desk",
+              "source_date": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "city": "Buenos Aires",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Cielos despejados y alta radiación solar marcan las jornadas porteñas con máximas de 23°C.",
+              "lede": "El termómetro alcanza los 23°C bajo un sol intenso que exige protección frente a un índice UV muy alto.",
+              "body": "Buenos Aires recibe diciembre con una atmósfera luminosa y despejada, donde las temperaturas se mueven cómodamente entre los 11 y los 23°C. La calidad del aire es óptima, registrando un valor de PM2.5 de 5, ideal para recorrer los espacios verdes de la ciudad a pie. No obstante, el índice UV alcanza un nivel de 9 considerado muy alto, por lo que se recomienda el uso de protección solar adecuada durante las caminatas diurnas. El sol prolonga la tarde hasta su ocaso a las 19:53, regalando crepúsculos dorados sobre las diagonales arboladas y las tradicionales esquinas porteñas.",
+              "source": "saudade desk",
+              "source_date": "2026-12-03"
+            },
+            {
+              "n": "02",
+              "headline": "La agenda cultural de la ciudad celebra el cine internacional y los sabores de Italia.",
+              "lede": "Los ciclos cinematográficos y las muestras gastronómicas ocupan los espacios públicos con propuestas para el reencuentro.",
+              "body": "La actividad cultural porteña ofrece semanas temáticas dedicadas al cine europeo y a la gastronomía italiana, atrayendo a espectadores que buscan propuestas de calidad en salas independientes. Estos encuentros fomentan la charla pausada en las tradicionales veredas de los cafés notables tras las proyecciones o conferencias. Los parques y plazas urbanas se llenan de vegetación en plena floración estacional, ofreciendo sombra fresca bajo los tipas y jacarandás. Es un tiempo de transición apacible antes del receso estival, donde los vecinos disfrutan del ritmo barrial y de la brisa que llega desde el Río de la Plata al atardecer.",
+              "source": "saudade desk",
+              "source_date": "2026-12-03"
+            },
+            {
+              "n": "03",
+              "headline": "El descanso oficial del 2026-12-08 altera el funcionamiento administrativo en la capital.",
+              "lede": "La festividad religiosa de la Inmaculada Concepción genera una pausa en las dependencias públicas y oficinas bancarias.",
+              "body": "Con motivo de la celebración del Día de la Inmaculada Concepción de María el 2026-12-08, las oficinas de la administración pública, los bancos y las instituciones oficiales permanecerán cerradas. Los residentes y visitantes deben tener en cuenta esta pausa obligatoria al planificar trámites o cambios de divisas en la ciudad. El comercio minorista ajustará sus persianas según la costumbre de cada barrio, mientras los espacios recreativos mantendrán sus puertas abiertas para recibir a quienes pasean durante el fin de semana largo. Las calles peatonales adoptan un compás más lento, propicio para la observación urbana sin prisas.",
+              "source": "saudade desk",
+              "source_date": "2026-12-03"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2026-11-30T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "El próximo feriado nacional en Argentina corresponderá al Día de la Inmaculada Concepción de María, fijado para el 2026-12-08. Durante esta jornada festiva, la administración pública, las sucursales bancarias y las oficinas postales permanecerán cerradas en toda la ciudad. Los porteños organizan sus pagos y trámites con antelación para evitar inconvenientes en el inicio de la semana. Los servicios de transporte público operarán con cronograma especial adaptado a los días feriados. La hostelería local mantendrá sus puertas abiertas para recibir a quienes disfruten del fin de semana largo.",
               "source": "saudade desk",
               "source_date": "2026-11-25"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-11-24T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "Madrid",
-          "items": [
-            {
-              "n": "01",
-              "headline": "La lluvia ligera y el frío de noviembre marcan las calles madrileñas.",
-              "lede": "Los termómetros se mueven entre los 4 y los 9°C con 0.8mm de precipitación.",
-              "body": "El ambiente en Madrid exige abrigo ligero ante los 4 y los 9°C registrados hoy. Una fina lluvia de 0.8mm moja ligeramente el asfalto mientras la tarde cae sobre la ciudad a las 17:51. El aire muestra una calidad moderada con un nivel de PM2.5 de 14, un dato prudente para pasear sin prisas por el centro histórico. Para quienes llegan desde el extranjero, el tipo de cambio oficial se mantiene estable en 1 USD frente a 0.91 EUR. Conviene recordar que el próximo 6 de diciembre se celebra el Día de la Constitución, seguido por la Inmaculada Concepción el 8 de diciembre, jornadas que alterarán el ritmo habitual de las oficinas públicas y los bancos en la capital.",
-              "source": "saudade desk",
-              "source_date": "2026-11-24"
-            },
-            {
-              "n": "02",
-              "headline": "El Museo de Historia de Madrid celebra un siglo de su exposición fundacional.",
-              "lede": "La pinacoteca conmemora los 100 años de la muestra El Antiguo Madrid. Historia y ciudad.",
-              "body": "El Museo de Historia de Madrid acoge una conmemoración especial por los 100 años de la exposición El Antiguo Madrid. Historia y ciudad. Es una oportunidad excelente para observar cómo ha evolucionado el urbanismo madrileño a lo largo de las décadas a través de planos, grabados y objetos cotidianos. La visita discurre con calma, ideal para escapar de la bajada térmica exterior que marca temperaturas de hasta 4°C. Las salas ofrecen un refugio cálido y silencioso donde detenerse ante los detalles del pasado municipal. Este homenaje museístico conecta directamente con la memoria tranquila de una ciudad que siempre guarda rincones por redescubrir en cualquier tarde fresca de otoño.",
-              "source": "saudade desk",
-              "source_date": "2026-11-24"
-            },
-            {
-              "n": "03",
-              "headline": "Un Cervantes virtual y aventurero inaugura el nuevo espacio expositivo.",
-              "lede": "La tecnología inmersiva y la realidad virtual transforman la experiencia literaria en la capital.",
-              "body": "La agenda cultural madrileña suma un espacio innovador con el estreno de una experiencia dedicada a Cervantes. La propuesta combina la realidad virtual y recursos inmersivos para acercar la figura del célebre escritor de una manera diferente. Se trata de un recorrido arriesgado y cercano que busca conectar al visitante con las vivencias del autor a través de entornos digitales muy cuidados. Esta iniciativa complementa la oferta de museos tradicionales y se disfruta especialmente en semanas de climatología adversa, cuando el atardecer se adelanta a las 17:51 y apetece refugiarse bajo techo. Los horarios de visita se adaptarán conforme se acerquen los festivos nacionales de principios de diciembre.",
-              "source": "saudade desk",
-              "source_date": "2026-11-24"
-            }
-          ]
-        },
-        {
-          "city": "Barcelona",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Barcelona disfruta de temperaturas suaves y una ligera lluvia vespertina.",
-              "lede": "El mercurio oscila entre los 11 y los 17°C con una precipitación de 0.5mm.",
-              "body": "La capital catalana presenta un clima templado con mínimas de 11 y máximas de 17°C en este tramo final de noviembre. Una fina lluvia de 0.5mm acompaña el día de manera casi imperceptible hasta el atardecer, fijado a las 17:25. La calidad del aire se sitúa en un nivel moderado con PM2.5 en 16, permitiendo recorrer los paseos marítimos y parques con absoluta tranquilidad. El tipo de cambio se mantiene invariable en 1 USD por 0.91 EUR para los visitantes internacionales. Conviene tener presente que el Día de la Constitución el 6 de diciembre y la Inmaculada Concepción el 8 de diciembre traerán cierres comerciales y administrativos parciales en toda la ciudad.",
-              "source": "saudade desk",
-              "source_date": "2026-11-24"
-            },
-            {
-              "n": "02",
-              "headline": "La cinematografía española expone cuatro décadas de diseño de producción.",
-              "lede": "La muestra sobre los Premios Goya llega a Barcelona para repasar el oficio artesanal del cine.",
-              "body": "La sala barcelonesa recibe la exposición que celebra los 40 años de Diseño de Producción en los Premios Goya. Esta muestra propone un recorrido detallado por los escenarios y la trastienda visual que han definido el cine nacional durante cuatro décadas. Es una parada obligatoria para los amantes del detalle técnico, el dibujo arquitectónico y la recreación histórica en la gran pantalla. Las piezas expuestas revelan el minucioso trabajo de maquetistas y decoradores alejados de los focos principales. La visita ofrece un respiro cultural idóneo para las tardes de otoño en las que la temperatura exterior ronda los 17°C.",
-              "source": "saudade desk",
-              "source_date": "2026-11-24"
-            },
-            {
-              "n": "03",
-              "headline": "El Winter Festival 2026 activa la temporada de escalada en Climbat La Foixarda.",
-              "lede": "El centro de La Foixarda acoge el evento anual de escalada deportiva en la montaña de Montjuïc.",
-              "body": "El rocódromo Climbat La Foixarda se convierte en el epicentro deportivo con la llegada del Winter Festival 2026. Este encuentro reúne a aficionados y profesionales en un entorno natural y urbano único dentro de la montaña de Montjuïc. Las instalaciones acogen competiciones y talleres prácticos diseñados para todos los niveles de experiencia en el recinto. La ubicación permite combinar la actividad física con un paseo por los jardines circundantes, beneficiándose de la agradable temperatura diurna de 17°C. Es una propuesta dinámica que dinamiza el fin de semana deportivo barcelonés antes de la llegada de los festivos de diciembre.",
-              "source": "saudade desk",
-              "source_date": "2026-11-24"
-            }
-          ]
-        },
-        {
-          "city": "Buenos Aires",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Buenos Aires registra una jornada plenamente veraniega con cielos cubiertos.",
-              "lede": "La temperatura alcanza los 30°C con un índice UV muy alto situado en el nivel 9.",
-              "body": "El clima porteño impone un registro cálido con temperaturas que se mueven entre los 20 y los 30°C bajo un cielo totalmente cubierto. El índice ultravioleta alcanza el nivel 9, considerado muy alto, por lo que se aconseja protección solar incluso con nubosidad persistente. La calidad del aire se mantiene en un rango justo con 9 de PM2.5, favoreciendo la circulación peatonal por los barrios tradicionales. El atardecer se demora hasta las 19:45, regalando largas horas de luz diurna para la observación urbana. Tras el reciente feriado del Día de la Soberanía Nacional, la ciudad ya planifica la próxima pausa oficial con la Inmaculada Concepción de María programada para el 8 de diciembre.",
-              "source": "saudade desk",
-              "source_date": "2026-11-24"
-            },
-            {
-              "n": "02",
-              "headline": "El universo gráfico de Quino y Mafalda abre sus puertas a la memoria porteña.",
-              "lede": "La exitosa muestra sobre Mafalda permite caminar físicamente entre las viñetas originales.",
-              "body": "La exposición dedicada a Mafalda continúa atrayendo a numerosos visitantes tras el paso de figuras ilustres por sus salas. La muestra recrea con precisión el trazo de Quino, permitiendo a los asistentes adentrarse literalmente en las viñetas y escenarios de los personajes. Este homenaje gráfico es un ejercicio de nostalgia y reflexión sobre la identidad urbana que define a Buenos Aires. Las instalaciones interiores ofrecen un respiro climatizado frente al calor exterior que alcanza los 30°C en las calles. Es un recorrido pausado que invita a la lectura reposada y a la sonrisa cómplice en pleno corazón de la capital.",
-              "source": "saudade desk",
-              "source_date": "2026-11-24"
-            },
-            {
-              "n": "03",
-              "headline": "El festival República Folklore celebra la música de raíz en los espacios porteños.",
-              "lede": "El ciclo cultural reúne el folclore tradicional y las nuevas expresiones acústicas de la región.",
-              "body": "La música de raíz encuentra su espacio protagonista con el desarrollo del festival República Folklore en Buenos Aires. Este evento pone en valor las tradiciones sonoras del país mediante conciertos íntimos y encuentros de payadores y bailarines. La programación destaca por su autenticidad y su capacidad de conectar el cancionero clásico con sonoridades contemporáneas. Con un atardecer que se estira hasta las 19:45, las jornadas musicales al aire libre disfrutan de una temperatura nocturna muy agradable tras los 30°C de máxima diurna. La agenda cultural sigue muy activa en este cierre de noviembre previo a las festividades de diciembre.",
-              "source": "saudade desk",
-              "source_date": "2026-11-24"
             }
           ]
         }
