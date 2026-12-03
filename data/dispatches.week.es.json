@@ -1,9 +1,101 @@
 {
   "edition": "es",
-  "updated": "2026-12-03T06:00:00+09:00",
+  "updated": "2026-12-04T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2026-12-04T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "Madrid",
+          "items": [
+            {
+              "n": "01",
+              "headline": "El Palacio de los Duques de Osuna abre sus puertas.",
+              "lede": "El Ayuntamiento inaugura el nuevo museo madrileño con obras inéditas y más de 300 piezas recuperadas.",
+              "body": "El Palacio del Capricho estrena al fin su museización permanente tras años de meticulosa restauración en la capital. Los visitantes pueden recorrer sus salas para descubrir óleos firmados por Goya y otras valiosas colecciones históricas. La bruma matinal de diciembre envuelve los jardines circundantes mientras la ciudad se prepara para los festejos invernales. Conviene recordar que el próximo 6 de diciembre y el 8 de diciembre son festivos nacionales. Las oficinas administrativas, bancos y oficinas postales permanecerán cerradas durante ambas jornadas festivas. La temperatura oscila entre 6 y 12°C bajo un cielo densamente nublado y gris. Las tardes se acortan notablemente con la puesta de sol prevista puntualmente a las 17:48.",
+              "source": "saudade desk",
+              "source_date": "2026-12-04"
+            },
+            {
+              "n": "02",
+              "headline": "Uniqlo amplía su presencia comercial en Madrid.",
+              "lede": "La marca japonesa abrirá la próxima primavera un espacio de casi 1.000 metros cuadrados.",
+              "body": "El tejido comercial madrileño continúa su expansión con la llegada de grandes superficies textiles al centro urbano. La nueva tienda ocupará una ubicación privilegiada para recibir a madrileños y viajeros durante todo el año. Mientras tanto, las cadenas de alimentación como Dia consolidan su red logística con aperturas recientes en localidades cercanas como Coslada. Los turistas extranjeros que visitan la ciudad aprovechan un tipo de cambio favorable situado en 1 USD equivalente a 0.92 EUR. El ambiente exterior se mantiene fresco con temperaturas que no superan los 12°C y mínimas matinales de 6°C. El fenómeno de la niebla persiste en las principales avenidas y paseos arbolados durante las primeras horas de la mañana. La oscuridad llega pronto a las 17:48, invitando a buscar refugio en cafés tranquilos.",
+              "source": "saudade desk",
+              "source_date": "2026-12-04"
+            },
+            {
+              "n": "03",
+              "headline": "Madrid afronta el puente festivo con nieblas matinales.",
+              "lede": "El Día de la Constitución y la Inmaculada alteran el ritmo administrativo de la ciudad.",
+              "body": "El calendario laboral de diciembre trae consigo dos jornadas consecutivas de descanso para los residentes madrileños. El 6 de diciembre se celebra el Día de la Constitución, seguido de cerca por la festividad de la Inmaculada Concepción el 8 de diciembre. Los servicios públicos esenciales funcionarán con mínimos mientras que las administraciones y entidades bancarias cerrarán sus puertas. El clima acompaña los paseos abrigados con temperaturas que se mueven entre 6 y 12°C a lo largo de la jornada. La espesa niebla característica de estas fechas domina el paisaje urbano antes de que el sol se oculte a las 17:48. Los viajeros deben planificar sus compras con antelación debido a los horarios especiales de apertura comercial. El tipo de cambio actual se mantiene estable en 1 USD por cada 0.92 EUR para quienes operan con divisa extranjera.",
+              "source": "saudade desk",
+              "source_date": "2026-12-04"
+            }
+          ]
+        },
+        {
+          "city": "Barcelona",
+          "items": [
+            {
+              "n": "01",
+              "headline": "La línea L2 del metro recupera su normalidad.",
+              "lede": "Finalizan las obras de mejora entre las estaciones de La Pau y Gorg tras un mes de trabajos.",
+              "body": "Los usuarios habituales de la red suburbana barcelonesa ya pueden transitar sin transbordos por el tramo recientemente renovado. Esta intervención mejora sustancialmente la movilidad urbana en vísperas de las celebraciones de diciembre en la ciudad condal. Los desplazamientos resultan especialmente útiles en un contexto de cielos cubiertos y temperaturas suaves que rondan entre 11 y 16°C. Conviene prestar atención a la calidad del aire debido a niveles moderadamente altos de partículas PM2.5 registradas en el ambiente. El tipo de cambio financiero se sitúa en 1 USD equivalente a 0.92 EUR para los visitantes internacionales. Las horas de luz se reducen progresivamente con la puesta de sol fijada a las 17:21 en el horizonte mediterráneo. La ciudad combina estos pequeños alivios de transporte con el cierre temporal de oficinas debido a los próximos días festivos.",
+              "source": "saudade desk",
+              "source_date": "2026-12-04"
+            },
+            {
+              "n": "02",
+              "headline": "El arte culinario despide el festival IF Barcelona.",
+              "lede": "La poesía visual de David Ymbernon clausura el encuentro con propuestas insólitas.",
+              "body": "El Vermut de fin de festival reunió a creadores y curiosos en torno a una experiencia sensorial única e irrepetible. Las actividades culturales conviven estos días con debates abiertos sobre la gestión turística y la presencia de grandes cruceros en el puerto. El panorama meteorológico muestra una atmósfera densa, con el cielo completamente overcast y registros térmicos entre 11 y 16°C. Los índices de calidad del aire señalan un nivel pobre de PM2.5, alcanzando 24 unidades en las estaciones de medición. Se recuerda a los residentes que el 6 de diciembre y el 8 de diciembre son festivos oficiales en toda la región. Durante estas jornadas festivas, las oficinas públicas, bancos y oficinas postales suspenderán su atención presencial habitual. La noche cae con puntualidad sobre las calles del Eixample a las 17:21.",
+              "source": "saudade desk",
+              "source_date": "2026-12-04"
+            },
+            {
+              "n": "03",
+              "headline": "Barcelona se prepara para las jornadas festivas de diciembre.",
+              "lede": "El Día de la Constitución y la Inmaculada modifican la rutina de oficinas y comercios.",
+              "body": "La llegada del 6 de diciembre y del 8 de diciembre marca una pausa obligada en la actividad laboral de la capital catalana. Las instituciones oficiales, entidades bancarias y oficinas postales permanecerán cerradas durante ambas fechas señaladas del calendario festivo. Las temperaturas se mantienen estables entre 11 y 16°C bajo un cielo persistentemente cubierto y sin precipitaciones previstas. El aire presenta un índice de PM2.5 en 24, reflejando condiciones de calidad atmosférica deficiente en varios barrios. Quienes visiten la ciudad encontrarán un tipo de cambio monetario fijado en 1 USD por 0.92 EUR. El atardecer llega de manera temprana a las 17:21, dando paso a unas noches urbanas apacibles y propicias para el descanso. El transporte público opera con normalidad tras la reapertura del tramo ferroviario en la zona este.",
+              "source": "saudade desk",
+              "source_date": "2026-12-04"
+            }
+          ]
+        },
+        {
+          "city": "Buenos Aires",
+          "items": [
+            {
+              "n": "01",
+              "headline": "El Festival Lumière llega al Teatro Colón.",
+              "lede": "Thierry Frémaux presenta personalmente la muestra cinematográfica en el coliseo porteño.",
+              "body": "La programación cultural de Buenos Aires suma un hito internacional con la visita de figuras clave del cine mundial. Paralelamente, la ciudad acoge el Festival de Cocina Italiana y muestras temáticas dedicadas a la naturaleza en diversos espacios culturales. El clima porteño se muestra cálido y denso con temperaturas que varían entre 16 y 29°C bajo un cielo overcast. El índice UV alcanza un nivel muy alto de 9, exigiendo precaución ante la exposición solar directa durante las horas centrales. La calidad del aire se mantiene en parámetros considerados justos, con un registro de PM2.5 en 15 unidades. Se avecina un descanso administrativo debido al festivo del 8 de diciembre por la Inmaculada Concepción de María. Las oficinas gubernamentales y los bancos cerrarán sus puertas ese día, alterando los trámites cotidianos.",
+              "source": "saudade desk",
+              "source_date": "2026-12-04"
+            },
+            {
+              "n": "02",
+              "headline": "Buenos Aires combina gastronomía y arte en diciembre.",
+              "lede": "La agenda cultural incluye desde muestras sobre fauna hasta grandes encuentros musicales.",
+              "body": "Los espacios expositivos de la capital argentina albergan propuestas diversas como la muestra sobre el lobo y ciclos de música electrónica. Los barrios tradicionales disfrutan de un ambiente animado a pesar de la cobertura nubosa que domina el firmamento porteño. Los termómetros marcan valores veraniegos entre 16 y 29°C, acompañados por un nivel de radiación ultravioleta muy alto de 9. La atmósfera registra una calidad de aire justa con valores de PM2.5 en 15, habituales en grandes metrópolis. Es importante tener en cuenta que el próximo 8 de diciembre se celebra la Inmaculada Concepción de María en todo el país. Esta festividad nacional implicará el cierre general de bancos, oficinas públicas y dependencias postales durante esa jornada. Las horas de luz se extienden generosamente hasta la puesta de sol a las 19:54.",
+              "source": "saudade desk",
+              "source_date": "2026-12-04"
+            },
+            {
+              "n": "03",
+              "headline": "Jornadas cálidas y nubladas en la capital argentina.",
+              "lede": "El termómetro alcanza los 29°C mientras la ciudad anticipa el fin de semana largo.",
+              "body": "El ambiente en Buenos Aires transcurre entre actividades artísticas, festivales gastronómicos y una densa capa de nubes altas. La temperatura mínima nocturna se sitúa en 16°C antes de escalar hasta una máxima diurna de 29°C. La radiación ultravioleta alcanza un valor crítico de 9, catalogado como muy alto para paseos al aire libre. La contaminación atmosférica se mantiene moderada con partículas PM2.5 en 15, ofreciendo una calidad de aire justa. Los residentes se preparan para el feriado del 8 de diciembre por la Inmaculada Concepción de María, jornada sin actividad bancaria. Las oficinas gubernamentales y postales permanecerán cerradas en observance de dicha festividad oficial. El día concluye de forma muy dilatada con el ocaso registrado exactamente a las 19:54.",
+              "source": "saudade desk",
+              "source_date": "2026-12-04"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2026-12-03T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "El próximo feriado nacional del Día de la Inmaculada Concepción de María, fijado para el 2026-12-08, alterará el funcionamiento de los bancos y las oficinas gubernamentales en la capital argentina. Conviene programar con antelación cualquier trámite oficial antes de que llegue esta jornada de descanso obligatorio. Los comercios de barrio y los espacios culturales ajustarán sus horarios de apertura según la afluencia prevista para el fin de semana largo. La puesta de sol a las 19:47 marcará el cierre de estos días de tregua en la dinámica urbana.",
               "source": "saudade desk",
               "source_date": "2026-11-26"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-11-25T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "Madrid",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Madrid registra 6 a 12°C con chubascos dispersos bajo una buena calidad del aire.",
-              "lede": "Los parques de la capital reciben la humedad de los 2mm de precipitación previstos.",
-              "body": "La jornada en Madrid transcurre con temperaturas que oscilan entre los 6 y los 12°C y una leve marca de 2mm de precipitación en forma de chubascos intermitentes que mojan las aceras del centro. El aire se mantiene limpio con un registro de PM2.5 de 4, ideal para pasear antes de que caiga el sol a las 17:51. La moneda extranjera se cambia a 1 USD por 0.91 EUR en las oficinas financieras del paseo de Recoletos. Los espacios culturales de la ciudad adaptan sus horarios a la caída anticipada de la luz otoñal. Conviene llevar abrigo impermeable y calzado cómodo para recorrer las calles húmedas.",
-              "source": "saudade desk",
-              "source_date": "2026-11-25"
-            },
-            {
-              "n": "02",
-              "headline": "CaixaForum Madrid inaugura su gran muestra dedicada a la faceta más íntima del cineasta Berlanga.",
-              "lede": "El centro cultural repasa la trayectoria del director con documentos inéditos y objetos personales.",
-              "body": "Los visitantes que busquen refugio frente a los 6 a 12°C de este martes encuentran en CaixaForum una amplia propuesta expositiva. La muestra dedicada al cineasta Berlanga descubre su archivo más íntimo, complementado por la exposición inmersiva de realidad virtual sobre Cervantes y el festival OpenLAB de culturas tecnológicas. Estas propuestas ofrecen alternativas en recintos cerrados mientras fuera caen los 2mm de precipitación de la tarde madrileña. La parada de metro más cercana facilita el acceso sin depender del coche particular. Se recomienda consultar los horarios específicos de cada sala antes de planificar la visita vespertina.",
-              "source": "saudade desk",
-              "source_date": "2026-11-25"
-            },
-            {
-              "n": "03",
-              "headline": "Las oficinas públicas cerrarán el próximo Día de la Constitución y por la Inmaculada Concepción.",
-              "lede": "Los madrileños organizan sus gestiones administrativas teniendo en cuenta los festivos de diciembre.",
-              "body": "El calendario laboral de la Comunidad de Madrid señala las próximas festividades del Día de la Constitución el 2026-12-06 y de la Inmaculada Concepción el 2026-12-08. Las administraciones públicas, bancos y oficinas de correos permanecerán cerradas durante ambas jornadas festivas consecutivas. Conviene adelantar los trámites necesarios antes de que comience el puente oficial en la capital. Los comercios del centro mantendrán turnos especiales para atender la demanda de compras propias de estas fechas. Los servicios de transporte público ajustarán sus frecuencias a los horarios habituales de días festivos.",
-              "source": "saudade desk",
-              "source_date": "2026-11-25"
-            }
-          ]
-        },
-        {
-          "city": "Barcelona",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Barcelona amanece con 11 a 15°C y lluvia ligera bajo un cielo gris.",
-              "lede": "La ciudad registra 2.3mm de precipitación y una óptima calidad del aire con PM2.5 en 3.",
-              "body": "El ambiente en Barcelona se mueve entre los 11 y los 15°C con una suave lluvia ligera que deja 2.3mm de precipitación sobre los adoquines del Barrio Gótico. La puesta de sol se adelanta a las 17:24, marcando el ritmo pausado de la tarde mediterránea. La calidad del aire se mantiene en niveles muy favorables con un índice PM2.5 de 3. En el plano financiero, el cambio de divisas se sitúa en 1 USD por 0.91 EUR en las entidades bancarias locales. Los paseos marítimos reducen su afluencia debido a la humedad ambiental y la brisa fresca del mar.",
-              "source": "saudade desk",
-              "source_date": "2026-11-25"
-            },
-            {
-              "n": "02",
-              "headline": "La primera Bienal de Artes Digitales debuta en Barcelona con obras de 33 creadores.",
-              "lede": "Los espacios urbanos acogen instalaciones tecnológicas mientras continúan exposiciones como Art of the Brick.",
-              "body": "La agenda cultural de la capital catalana suma esta semana la inauguración de su primera Bienal de Artes Digitales, reuniendo las propuestas de 33 artistas contemporáneos. Paralelamente, la exposición Art of the Brick continúa recibiendo visitantes en su recinto habitual. Estas opciones de interior resultan idóneas para capear los 2.3mm de lluvia ligera y los 11 a 15°C de temperatura exterior. Los espacios expositivos aprovechan la luz artificial para destacar las piezas multimedia. Conviene adquirir las entradas de forma anticipada para evitar esperas bajo el cielo cubierto de la tarde.",
-              "source": "saudade desk",
-              "source_date": "2026-11-25"
-            },
-            {
-              "n": "03",
-              "headline": "Los festivos de diciembre modificarán la apertura de servicios administrativos en la ciudad.",
-              "lede": "Residentes y comercios planifican la semana ante el Día de la Constitución y la Inmaculada.",
-              "body": "El próximo puente festivo afectará al funcionamiento ordinario de las oficinas municipales, entidades bancarias y notarías en Barcelona. Las fechas señaladas corresponden al Día de la Constitución el 2026-12-06 y a la Inmaculada Concepción el 2026-12-08. Los residentes aprovechan los días previos para realizar gestiones pendientes en los registros públicos. El transporte metropolitano funcionará con los horarios habituales de días festivos durante ambas jornadas. La actividad comercial del centro mantendrá aperturas adaptadas a la afluencia de visitantes propios de estas festividades.",
-              "source": "saudade desk",
-              "source_date": "2026-11-25"
-            }
-          ]
-        },
-        {
-          "city": "Buenos Aires",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Buenos Aires alcanza los 30°C con cielo parcialmente nublado y alta radiación solar.",
-              "lede": "La jornada porteña registra un índice UV muy alto y una excelente calidad del aire.",
-              "body": "El clima en Buenos Aires presenta hoy temperaturas que varían entre los 18 y los 30°C bajo un cielo parcialmente nublado. El sol se ocultará a las 19:46, prolongando las horas de luz en plazas y parques de la ciudad. El índice UV alcanza un nivel 9, considerado muy alto, por lo que se aconseja protección solar adecuada durante las horas centrales. La calidad del aire es excelente con un registro de PM2.5 en 4. Los vecinos disfrutan de los espacios arbolados aprovechando la brisa previa al atardecer porteño.",
-              "source": "saudade desk",
-              "source_date": "2026-11-25"
-            },
-            {
-              "n": "02",
-              "headline": "El Centro Cultural San Martín y los barrios acogen muestras sobre Mafalda y folclore.",
-              "lede": "La programación cultural destaca el legado de Quino y las nuevas ediciones del Festival La Porteña.",
-              "body": "La agenda de Buenos Aires combina homenajes al historietista Quino mediante la conocida muestra sobre Mafalda, junto a celebraciones musicales como el Festival La Porteña y el ciclo República. Estas actividades llenan los espacios culturales de la ciudad con propuestas gratuitas y abiertas a todo público. Con temperaturas que trepan hasta los 30°C, los asistentes buscan los espacios climatizados o las actividades al aire libre al caer la tarde. Los centros barriales organizan talleres y encuentros artísticos coincidiendo con la temporada de festivales urbanos.",
-              "source": "saudade desk",
-              "source_date": "2026-11-25"
-            },
-            {
-              "n": "03",
-              "headline": "El feriado de la Inmaculada Concepción marcará el calendario administrativo de diciembre.",
-              "lede": "Las dependencias oficiales y bancarias de Buenos Aires cerrarán sus puertas el próximo 8 de diciembre.",
-              "body": "El próximo feriado nacional en Argentina corresponderá al Día de la Inmaculada Concepción de María, fijado para el 2026-12-08. Durante esta jornada festiva, la administración pública, las sucursales bancarias y las oficinas postales permanecerán cerradas en toda la ciudad. Los porteños organizan sus pagos y trámites con antelación para evitar inconvenientes en el inicio de la semana. Los servicios de transporte público operarán con cronograma especial adaptado a los días feriados. La hostelería local mantendrá sus puertas abiertas para recibir a quienes disfruten del fin de semana largo.",
-              "source": "saudade desk",
-              "source_date": "2026-11-25"
             }
           ]
         }
