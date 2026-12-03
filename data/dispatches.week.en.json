@@ -1,9 +1,101 @@
 {
   "edition": "en",
-  "updated": "2026-12-03T06:00:00+09:00",
+  "updated": "2026-12-04T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2026-12-04T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "SEOUL",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Clear winter skies arrive over Seoul today.",
+              "lede": "Temperatures settle between 0 and 10°C as sunset occurs early at 17:13.",
+              "body": "Clear winter skies arrive over Seoul today, bringing crisp morning air and steady daytime sunshine. Temperatures settle between 0 and 10°C as sunset occurs early at 17:13, shortening the afternoon for outdoor walks. Travelers should note the poor air quality with PM2.5 at 69, making masks practical for long strolls along the Han River. Financial transactions settle smoothly at 1 USD to 1322 KRW in local markets. Meanwhile, civic life hums quietly as the city adjusts its rhythm. The local currency exchange remains stable for visitors settling hotel bills or purchasing small crafts in Insadong. Dress warmly in layers to block the dry chill.",
+              "source": "saudade desk",
+              "source_date": "2026-12-04"
+            },
+            {
+              "n": "02",
+              "headline": "Sound art and design define the current cultural calendar.",
+              "lede": "The WeSA electronic music festival returns alongside landmark creative exhibitions.",
+              "body": "Sound art and design define the current cultural calendar across the capital. The WeSA electronic music festival returns to Seoul with sounds that defy definition, marking its 13th edition with experimental performances. At the same time, design enthusiasts can explore how Hyundai Card transformed financial services into a global design powerhouse through curated gallery spaces. These exhibitions offer quiet indoor refuge from the cold streets. Visitors will find thoughtful curation in local museums and cultural hubs. It is an ideal week for exploring indoor galleries while the city transitions fully into its winter season.",
+              "source": "saudade desk",
+              "source_date": "2026-12-04"
+            },
+            {
+              "n": "03",
+              "headline": "Urban pacing shifts as local authorities adjust event schedules.",
+              "lede": "Too many marathons prompt Seoul to hit the brakes on large street races.",
+              "body": "Urban pacing shifts as local authorities adjust event schedules across major districts. Too many marathons prompt Seoul to hit the brakes, clearing neighborhood streets for quieter pedestrian movement this weekend. Residents can enjoy uncrowded sidewalks in historic quarters like Bukchon and Seochon without temporary traffic barricades. Public parks remain open for brisk walks under clear skies, though the morning air requires heavy coats. This deliberate slowdown allows travelers to experience daily life at a more contemplative pace. Sidewalk cafes offer warm tea and a view of the changing urban landscape.",
+              "source": "saudade desk",
+              "source_date": "2026-12-04"
+            }
+          ]
+        },
+        {
+          "city": "TOKYO",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Clear skies and gentle cold define Tokyo's afternoon hours.",
+              "lede": "Temperatures range from 8 to 14°C with sunset arriving sharply at 16:27.",
+              "body": "Clear skies and gentle cold define Tokyo's afternoon hours. Temperatures range from 8 to 14°C with sunset arriving sharply at 16:27, casting long shadows across the gardens. Air quality remains fair with PM2.5 at 2, offering exceptionally crisp visibility for tower viewings. Currency exchange holds steady at 1 USD to 160 JPY in commercial districts. Visitors navigating the subway system will find trains running with customary precision. It is a pleasant week for long walks through the Imperial Palace East Gardens or Ueno Park. Bring a light scarf as the temperature drops quickly once the sun dips.",
+              "source": "saudade desk",
+              "source_date": "2026-12-04"
+            },
+            {
+              "n": "02",
+              "headline": "Museums showcase nature and literary milestones this month.",
+              "lede": "The Utagawa Hiroshige Exhibition reveals natural observations at the Tokyo National Museum.",
+              "body": "Museums showcase nature and literary milestones across the city. The Utagawa Hiroshige Exhibition at the Tokyo National Museum reveals nature as a neighbor through delicate woodblock prints of birds and flowers. Nearby, the Little Prince marks 80 years with an exhibition above Tokyo, offering whimsical views alongside cherished manuscripts. Art lovers can also visit the Funakoshi Naoki Exhibition to observe modern techniques shaping the invisible. These cultural spaces provide warm sanctuary during the brisk December afternoons. Advance ticket reservations are recommended for weekend gallery slots.",
+              "source": "saudade desk",
+              "source_date": "2026-12-04"
+            },
+            {
+              "n": "03",
+              "headline": "Novelty shopping expands within major theme parks.",
+              "lede": "Tokyo Disney Sea opens an all-capsule toy machine shop inside the grounds.",
+              "body": "Novelty shopping expands within major theme parks for visiting families and collectors. Tokyo Disney Sea is going to open an all-capsule toy machine shop inside the theme park, offering curated miniatures and seasonal souvenirs. This dedicated space provides a fun indoor stop between outdoor rides in the cool air. Visitors should check park maps for exact location details upon arrival. The new attraction complements the seasonal holiday decorations now adorning the resort plazas. Evening light displays begin promptly as twilight settles over Tokyo Bay.",
+              "source": "saudade desk",
+              "source_date": "2026-12-04"
+            }
+          ]
+        },
+        {
+          "city": "LISBON",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Overcast skies hang low over Lisbon's stone plazas.",
+              "lede": "Temperatures hover between 8 and 14°C while sunset settles at 17:15.",
+              "body": "Overcast skies hang low over Lisbon's stone plazas today. Temperatures hover between 8 and 14°C while sunset settles at 17:15, muting the Atlantic light across the Tagus River. Air quality remains moderate with PM2.5 at 27, posing no concern for outdoor explorers. Financial transactions calculate smoothly at 1 USD to 0.92 EUR in local shops. Travelers should prepare for Imaculada Conceição on 2026-12-08, a public holiday when government offices, banks, and post offices will close. Neighborhood grocery stores may also operate on reduced holiday hours. Plan your administrative errands and postal needs before the weekend closure begins.",
+              "source": "saudade desk",
+              "source_date": "2026-12-04"
+            },
+            {
+              "n": "02",
+              "headline": "Health festivals and hospitality expansions animate the capital.",
+              "lede": "The Lisbon International Health Festival returns for its 10th edition.",
+              "body": "Health festivals and hospitality expansions animate the capital's professional circles. The Lisbon International Health Festival returns for its 10th edition, and early-bird entries are now open for medical practitioners and researchers. Simultaneously, the Park Hyatt brand looks to Lisbon for its next iconic address, planning a new hotel and residences that will blend contemporary design with historic architecture. These developments signal continued growth in the city's cultural and hospitality sectors. Visitors interested in urban planning will notice new construction hoardings in prime districts. The city balances modern development with its enduring maritime heritage.",
+              "source": "saudade desk",
+              "source_date": "2026-12-04"
+            },
+            {
+              "n": "03",
+              "headline": "Cultural programming expands into late-night entertainment.",
+              "lede": "Tribeca launches a live late-night celebrity talk show at the Portugal Film Festival.",
+              "body": "Cultural programming expands into late-night entertainment for cinema enthusiasts. Tribeca is launching a live late-night celebrity talk show at the Portugal Film Festival, bringing dynamic panel discussions and artist interviews to local venues. This new addition offers evening audiences a fresh way to engage with international filmmakers. Historic cinemas in Baixa and Chiado are hosting special screenings throughout the week. Visitors can enjoy a leisurely Portuguese dinner before attending these late cultural events. Streetcars continue their steady climbs up the steep hills under the grey evening sky.",
+              "source": "saudade desk",
+              "source_date": "2026-12-04"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2026-12-03T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "Coastal fog lingers over the hills as the mild afternoon unfolds. The mercury reaches 18°C after a cool 11°C dawn under fair air quality conditions marked by 7 PM2.5. Daylight recedes by 17:16, leaving the neighborhoods bathed in a soft twilight. Financial markets operate at an exchange rate of 1 USD to 0.91 EUR. As December approaches, residents prepare for the upcoming national holidays of Restauração da Independência on 2026-12-01 and Imaculada Conceição on 2026-12-08, planning quiet domestic routines around the public office closures.",
               "source": "saudade desk",
               "source_date": "2026-11-27"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-11-26T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "Seoul",
-          "items": [
-            {
-              "n": "01",
-              "headline": "The overcast skies settle over Seoul at 5 to 14 degrees Celsius.",
-              "lede": "Moderate air with a PM2.5 reading of 37 lingers across the avenues as the sun sets by 17:15.",
-              "body": "The late autumn chill takes hold of the city as temperatures hover between 5 and 14 degrees Celsius under a persistent grey canopy. Moderate air quality registers a PM2.5 measure of 37, encouraging residents to seek indoor warmth early. The exchange rate holds steady at 1 USD to 1345 KRW for travelers exchanging currency today. As dusk arrives by 17:15, the streets quiet down before the evening commute. It is a steady rhythm for those walking the older neighborhoods.",
-              "source": "saudade desk",
-              "source_date": "2026-11-26"
-            },
-            {
-              "n": "02",
-              "headline": "Seung Ah Paik's Floating Islands exhibition remains open at Gladstone Seoul.",
-              "lede": "The solo exhibition continues through January 9, 2027, offering a quiet indoor retreat from the overcast weather.",
-              "body": "Art observers looking to escape the 5 to 14 degrees Celsius chill can find quiet refuge inside Gladstone Seoul. Seung Ah Paik's solo exhibition titled Floating Islands remains on view through January 9, 2027. The works offer a measured contemplation on space and architecture that suits the muted light of the season. Visitors can pair the gallery visit with a walk through the surrounding district. It provides a grounded, indoor afternoon away from the moderate PM2.5 air quality outside.",
-              "source": "saudade desk",
-              "source_date": "2026-11-26"
-            },
-            {
-              "n": "03",
-              "headline": "Preparations begin as the Seoul Winter Festival returns on December 11.",
-              "lede": "Sauna visits, outdoor skates, and traditional lanterns will soon mark the seasonal transition across the city.",
-              "body": "The city looks ahead to the upcoming Seoul Winter Festival, which officially returns on December 11. Residents are already planning visits to local saunas, outdoor ice skates, and the traditional lantern displays that define the winter calendar. These seasonal traditions offer warmth against the dropping temperatures that currently range between 5 and 14 degrees Celsius. Meanwhile, the Seoul Model Festival continues to showcase diverse cultures and styles across public venues. It is a gentle reminder of the city's ongoing cultural exchange as the year winds down toward its final month.",
-              "source": "saudade desk",
-              "source_date": "2026-11-26"
-            }
-          ]
-        },
-        {
-          "city": "Tokyo",
-          "items": [
-            {
-              "n": "01",
-              "headline": "An overcast sky blankets Tokyo with temperatures between 4 and 14 degrees Celsius.",
-              "lede": "Moderate air quality with a PM2.5 reading of 31 accompanies the early sunset at 16:29.",
-              "body": "The late November weather brings steady, overcast conditions to the capital as temperatures settle between 4 and 14 degrees Celsius. The moderate air quality index records a PM2.5 level of 31, typical for a quiet midweek in the metropolis. Travelers will find the exchange rate steady at 1 USD to 159 JPY when managing travel expenses today. With the sun setting early at 16:29, the city transitions quickly into its evening lighting. It is an ideal afternoon for indoor explorations and quiet observation.",
-              "source": "saudade desk",
-              "source_date": "2026-11-26"
-            },
-            {
-              "n": "02",
-              "headline": "The Indiana Jones Adventure returns to Tokyo DisneySea this November.",
-              "lede": "The classic attraction reopens its doors just as autumn temperatures drop across the bay.",
-              "body": "Visitors heading to Tokyo DisneySea this month will find the popular Indiana Jones Adventure officially back in operation. The reopening coincides with crisp autumn weather, where temperatures range from 4 to 14 degrees Celsius under overcast skies. The moderate air with a PM2.5 count of 31 makes for comfortable park walking without the harsh glare of summer sun. Guests are advised to check operational hours as the early sunset at 16:29 brings nightfall swiftly. It remains a welcome return for those revisiting the park's classic pathways.",
-              "source": "saudade desk",
-              "source_date": "2026-11-26"
-            },
-            {
-              "n": "03",
-              "headline": "A 38th-floor bar in Tokyo offers a library of Japanese craft gin.",
-              "lede": "A quiet high-altitude retreat pairs local spirits with views beneath the overcast afternoon skies.",
-              "body": "Travelers seeking shelter from the 4 to 14 degrees Celsius chill can retreat to a notable 38th-floor bar in Tokyo. The venue features an extensive library of Japanese craft gin, curated for quiet tastings above the city streets. Elsewhere in the arts district, Assemble covers miniature agricultural buildings in intense blue pigment for the Building Blue exhibition. Both destinations offer thoughtful indoor itineraries while the moderate PM2.5 air of 31 lingers outside. As daylight fades by 16:29, these high-rise and gallery spaces provide a measured pause from the urban rush.",
-              "source": "saudade desk",
-              "source_date": "2026-11-26"
-            }
-          ]
-        },
-        {
-          "city": "Lisbon",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Overcast skies hold over Lisbon with temperatures reaching 10 to 17 degrees Celsius.",
-              "lede": "Fair air quality with a PM2.5 level of 13 welcomes walkers as the sun sets at 17:17.",
-              "body": "Mild autumn weather settles over the capital with temperatures moving between 10 and 17 degrees Celsius beneath an overcast canopy. The fair air quality registers a clean PM2.5 reading of 13, making long walks along the riverfront especially pleasant. Visitors can exchange currency at a stable rate of 1 USD to 0.91 EUR at local institutions. Daylight fades by 17:17, casting a soft, silvery light across the historic limestone facades. It is a calm, restorative atmosphere for residents and observant travelers alike.",
-              "source": "saudade desk",
-              "source_date": "2026-11-26"
-            },
-            {
-              "n": "02",
-              "headline": "Upcoming December public holidays will affect government offices and banks.",
-              "lede": "Residents prepare for Restauração da Independência on December 1 and Imaculada Conceição on December 8.",
-              "body": "As the calendar turns toward December, residents note the approach of two upcoming public holidays across the country. Restauração da Independência falls on December 1, followed closely by Imaculada Conceição on December 8. Travelers should anticipate standard closures at government offices, banks, and post offices on both dates. Public transport may also operate on reduced holiday schedules during these days of national observance. Planning ahead ensures that administrative errands are handled well before the holiday closures take effect.",
-              "source": "saudade desk",
-              "source_date": "2026-11-26"
-            },
-            {
-              "n": "03",
-              "headline": "The GIMM Festival 2026 and cultural exhibitions animate Lisbon's autumn days.",
-              "lede": "Galleries and cultural spaces host thoughtful programming as the city transitions toward the festive month.",
-              "body": "Cultural observers can explore the ongoing GIMM Festival 2026 alongside the thought-provoking What Are Things For exhibition currently on view in the city. These events offer enriching indoor itineraries during the mild 10 to 17 degrees Celsius weather. The fair air quality, marked by a PM2.5 of 13, encourages lingering outside between gallery visits. Meanwhile, schools like the United Lisbon International School are hosting their annual TOK exhibitions to encourage quiet academic reflection. It all unfolds under the overcast skies that define Lisbon's late autumn mood before dusk arrives at 17:17.",
-              "source": "saudade desk",
-              "source_date": "2026-11-26"
             }
           ]
         }
