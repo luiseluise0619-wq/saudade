@@ -1,9 +1,101 @@
 {
   "edition": "pt",
-  "updated": "2026-12-04T06:00:00+09:00",
+  "updated": "2026-12-05T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2026-12-05T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "LISBOA",
+          "items": [
+            {
+              "n": "01",
+              "headline": "A luz cinzenta cobre o Tejo.",
+              "lede": "Os dias pedem abrigo sob a pedra antiga.",
+              "body": "A temperatura oscila entre 9 e 15°C sob um céu totalmente encoberto. O sol despede-se pelas 17:14. As ruas absorvem a humidade típica de dezembro. A taxa de câmbio fixa-se em 1 USD para 0.93 EUR. O silêncio matutino convida a longas caminhadas pela Ribeira. A cidade abriga-se nos cafés aquecidos.",
+              "source": "saudade desk",
+              "source_date": "2026-12-05"
+            },
+            {
+              "n": "02",
+              "headline": "O festival de zarzuelas anima a agenda.",
+              "lede": "A cultura ocupa os espaços tradicionais da cidade.",
+              "body": "O Festival de Zarzuelas decorre esta semana. Em paralelo, o InShadow – Lisbon Screendance Festival prolonga-se até 18 de dezembro. A Universidade Politécnica de Lisboa reabre a Cave no ISCAL. As exposições de dezembro marcam o roteiro essencial da capital. Os espaços culturais mantêm portas abertas aos curiosos e residentes.",
+              "source": "saudade desk",
+              "source_date": "2026-12-05"
+            },
+            {
+              "n": "03",
+              "headline": "A Imaculada Conceição aproxima-se com fechos.",
+              "lede": "O feriado de 8 de dezembro altera o ritmo habitual.",
+              "body": "O feriado da Imaculada Conceição celebra-se a 8 de dezembro de 2026. Os serviços públicos, repartições e bancos suspendem o atendimento. Os correios encerram portas durante a data festiva. Os residentes planeiam as compras essenciais com antecedência. A cidade prepara-se para uma pausa curta no meio da semana.",
+              "source": "saudade desk",
+              "source_date": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "city": "PORTO",
+          "items": [
+            {
+              "n": "01",
+              "headline": "O céu limpo revela o granito.",
+              "lede": "A manhã começa fria mas luminosa.",
+              "body": "A temperatura varia entre 6 e 15°C com atmosfera predominantemente limpa. O sol põe-se às 17:05. A qualidade do ar regista níveis moderados, com PM2.5 a 40. A taxa de câmbio mantém-se em 1 USD para 0.93 EUR. O cascalho das ruas reflete o brilho matinal. A Ribeira respira um ar calmo e nítido.",
+              "source": "saudade desk",
+              "source_date": "2026-12-05"
+            },
+            {
+              "n": "02",
+              "headline": "A baixa convida a um ritmo lento.",
+              "lede": "Os cafés tradicionais acolhem quem foge do vento.",
+              "body": "As esplanadas reduzem o serviço devido ao frio matinal. A circulação pedestre flui sem pressas pelas artérias históricas. O comércio local exibe montras preparadas para o inverno. Os elétricos circulam com pontualidade exemplar. A cidade mantém a sua sobriedade característica nesta época.",
+              "source": "saudade desk",
+              "source_date": "2026-12-05"
+            },
+            {
+              "n": "03",
+              "headline": "O feriado altera o funcionamento administrativo.",
+              "lede": "A chegada de 8 de dezembro exige precaução.",
+              "body": "O dia 8 de dezembro marca a celebração da Imaculada Conceição. Os serviços do estado e as instituições bancárias fecham. O comércio de rua ajusta horários para o descanso festivo. Os viajantes devem antecipar trâmites urgentes. A cidade desacelera em respeito pela data festiva.",
+              "source": "saudade desk",
+              "source_date": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "city": "SINTRA",
+          "items": [
+            {
+              "n": "01",
+              "headline": "A serra veste-se de nevoeiro cerrado.",
+              "lede": "A atmosfera húmida abraça os palácios históricos.",
+              "body": "O termómetro marca entre 8 e 16°C sob nuvens persistentes. O sol oculta-se às 17:15. A qualidade do ar apresenta valores moderados de PM2.5 a 17. A taxa de câmbio opera a 1 USD para 0.93 EUR. A vegetação exuberante absorve a humidade da manhã. A serra respira o silêncio típico do inverno.",
+              "source": "saudade desk",
+              "source_date": "2026-12-05"
+            },
+            {
+              "n": "02",
+              "headline": "O parque natural celebra décadas de proteção.",
+              "lede": "A cultura local destaca a identidade da região.",
+              "body": "O Parque Natural de Sintra-Cascais assinala 45 anos de existência. Os menores de 18 anos beneficiam de entrada gratuita nos monumentos da Parques de Sintra. O Festival das Sopas na Sociedade de Odrinhas aquece os visitantes. Estas iniciativas reforçam o património natural e gastronómico. A comunidade local participa ativamente nas comemorações.",
+              "source": "saudade desk",
+              "source_date": "2026-12-05"
+            },
+            {
+              "n": "03",
+              "headline": "A Imaculada Conceição impõe fechos na serra.",
+              "lede": "O feriado de 8 de dezembro altera o quotidiano.",
+              "body": "A proximidade do dia 8 de dezembro traz o feriado da Imaculada Conceição. Os serviços públicos e secretarias locais suspendem o expediente. Os visitantes devem confirmar os horários monumentais. A vila abriga-se para um fim de semana prolongado e tranquilo. O descanso impõe-se nas encostas verdejantes.",
+              "source": "saudade desk",
+              "source_date": "2026-12-05"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2026-12-04T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "Os caminhos arborizados que serpenteiam a encosta revelam recantos onde a pedra calcária repousa coberta de musgo. A ausência de sol direto acentua o mistério secular que caracteriza a paisagem cultural de Sintra. Com a chegada próxima da Restauração da Independência e da Imaculada Conceição, os residentes aproveitam estes dias de calma para caminhar sem pressas. O câmbio monetário favorável de 1 USD para 0.91 EUR apoia o comércio local de artesanato e pastelaria tradicional. É um tempo de escuta atenta, onde cada folha caída marca a passagem pausada do tempo.",
               "source": "saudade desk",
               "source_date": "2026-12-01"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-11-27T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "LISBOA",
-          "items": [
-            {
-              "n": "01",
-              "headline": "O nevoeiro matinal cobre a baixa enquanto o termómetro marca 11 a 18°C.",
-              "lede": "A tarde exige agasalho leve antes do pôr do sol às 17:16.",
-              "body": "A cidade desperta envolta numa neblina persistente que suaviza os contornos da Baixa e do Tejo. Com temperaturas a oscilar entre os 11 e os 18°C, o ambiente convida a caminhadas lentas pelas ruas empedradas. A luz desvanece cedo, fixando o pôr do sol pelas 17:16, altura em que os cafés ganham um calor particular. Para quem chega de fora, a taxa de câmbio pratica-se nos 1 USD para 0.91 EUR. Os espaços públicos adaptam-se ao ritmo lento de final de novembro, preparando a transição para os dias mais curtos do ano. É o momento ideal para observar o Tejo cinzento das janelas abrigadas.",
-              "source": "saudade desk",
-              "source_date": "2026-11-27"
-            },
-            {
-              "n": "02",
-              "headline": "O Mercado da Ribeira estreia provas de vinho e o festival de cinema ocupa salas.",
-              "lede": "A agenda cultural oferece dezenas de filmes e vinhos da região.",
-              "body": "As iniciativas culturais marcam os dias frios na capital com propostas abertas a residentes e curiosos. O Festival Olhares do Mediterrâneo traz a Lisboa a exibição de 81 filmes em várias salas da cidade. Paralelamente, o Mercado da Ribeira estreia um festival com mais de 50 vinhos de Lisboa à prova por 2 EUR. No plano institucional, aproxima-se o feriado da Restauração da Independência a 1 de dezembro, seguido pelo dia da Imaculada Conceição a 8 de dezembro, datas que alteram ligeiramente o funcionamento de serviços e repartições públicas. A cidade equilibra a animação de salão com a serenidade dos dias nublados.",
-              "source": "saudade desk",
-              "source_date": "2026-11-27"
-            },
-            {
-              "n": "03",
-              "headline": "A EMEL oferece estacionamento em sete parques na inauguração das luzes de Natal.",
-              "lede": "A circulação automóvel ganha tréguas nos parques municipais designados.",
-              "body": "A chegada oficial da época festiva altera a dinâmica urbana com medidas pontuais de mobilidade. A EMEL oferece estacionamento em sete parques na inauguração das luzes de Natal em Lisboa, facilitando o acesso ao centro a pé. Quem procura o Mercado da Ribeira encontra também o Lisboa Wines Festival em plena atividade. Perante os próximos feriados de 1 de dezembro e 8 de dezembro, os serviços bancários e postais fecham as portas, recomendando antecipar burocracias. A atmosfera nas ruas mistura a expectativa festiva com a contenção típica das tardes de outono avançado, sob um céu permanentemente velado.",
-              "source": "saudade desk",
-              "source_date": "2026-11-27"
-            }
-          ]
-        },
-        {
-          "city": "PORTO",
-          "items": [
-            {
-              "n": "01",
-              "headline": "A chuva leve deixa o asfalto brilhante sob uma temperatura de 13 a 17°C.",
-              "lede": "O ar mantém qualidade justa com PM2.5 a 11 e o dia termina às 17:08.",
-              "body": "O Porto respira com a humidade típica de final de novembro, registando apenas 0.1mm de precipitação e uma brisa suave. A amplitude térmica situa-se entre os 13 e os 17°C, mantendo a atmosfera fresca mas suportável para quem caminha pela Ribeira. O ar apresenta qualidade justa, com o índice PM2.5 nos 11, garantindo clareza nas vistas sobre o rio Douro. A noite antecipa-se com o pôr do sol marcado para as 17:08. A cotação de câmbio fixa-se em 1 USD para 0.91 EUR para os viajantes internacionais. As ruas de granito ganham um reflexo espelhado que convida a pausas prolongadas sob os arcados.",
-              "source": "saudade desk",
-              "source_date": "2026-11-27"
-            },
-            {
-              "n": "02",
-              "headline": "O festival aéreo regressa à Ribeira enquanto o planeamento cultural olha para o futuro.",
-              "lede": "A programação avança com novidades para o próximo ano e debates locais.",
-              "body": "A atividade cultural na Invicta mantém-se dinâmica com eventos que cruzam o rio e os espaços urbanos. O festival aéreo regressa este sábado à zona da Ribeira, mobilizando olhares para o céu duriense. No horizonte musical, o Primavera Sound Porto 2027 já revelou que Fontaines D.C. e Hayley Williams integram o cartaz. Paralelamente, a Casa da Esquina promove uma extensão do festival Porto Femme em Coimbra. O município lançou também o concurso para a construção do Parque da Quinta de Salgueiros, alargando as zonas verdes locais. Para a próxima semana, os feriados de 1 de dezembro e 8 de dezembro trarão encerramentos nos serviços públicos e bancos.",
-              "source": "saudade desk",
-              "source_date": "2026-11-27"
-            },
-            {
-              "n": "03",
-              "headline": "Os espaços verdes ganham novos projetos e os feriados aproximam-se do calendário.",
-              "lede": "A cidade prepara o descanso institucional da Restauração da Independência.",
-              "body": "O ritmo urbano abranda ligeiramente à medida que se aproximam as datas festivas nacionais. A construção do Parque da Quinta de Salgueiros avança no concurso público, prometendo novos pulmões verdes para os habitantes. O descanso aproxima-se com o feriado da Restauração da Independência a 1 de dezembro e o da Imaculada Conceição a 8 de dezembro, implicando o fecho de repartições públicas, bancos e correios nestes dias específicos. O câmbio permanece estável a 1 USD para 0.91 EUR. Os cafés do centro mantêm o vapor nas máquinas de espresso e acolhem quem procura refúgio da humidade exterior.",
-              "source": "saudade desk",
-              "source_date": "2026-11-27"
-            }
-          ]
-        },
-        {
-          "city": "SINTRA",
-          "items": [
-            {
-              "n": "01",
-              "headline": "O nevoeiro matinal abraça a serra com 12 a 17°C e 0.1mm de precipitação.",
-              "lede": "A qualidade do ar é favorável com PM2.5 a 6 e o sol despede-se às 17:17.",
-              "body": "A serra de Sintra veste-se de nevoeiro cerrado nas primeiras horas do dia, criando uma moldura poética em torno dos palácios. Os termómetros registam valores entre os 12 e os 17°C, acompanhados por uns residuais 0.1mm de precipitação que apenas humedecem o musgo. A qualidade do ar é classificada como fair, com PM2.5 a fixar-se em 6. A noite cai pontualmente às 17:17, silenciando as encostas arborizadas. Para os visitantes estrangeiros, a taxa de câmbio é de 1 USD para 0.91 EUR. É o cenário ideal para deambular pelos caminhos sombrios sem pressas, escutando o gotejar da água nas fontes antigas.",
-              "source": "saudade desk",
-              "source_date": "2026-11-27"
-            },
-            {
-              "n": "02",
-              "headline": "Sintra Mágica inaugura o programa natalício para os residentes e visitantes.",
-              "lede": "A vila veste-se de festividade com iniciativas culturais e exposições agendadas.",
-              "body": "A programação cultural da vila adapta-se à chegada dos meses frios com propostas direcionadas à comunidade. A iniciativa Sintra Mágica traz o Natal aos Sintrenses, animando recintos históricos com luzes e pequenas atuações. Além disso, a exposição Onde Os Mundos Se Cruzam inaugura a 6 de dezembro em Sintra, prometendo cruzar várias perspetivas artísticas. Com a proximidade dos feriados nacionais de 1 de dezembro, dedicado à Restauração da Independência, e de 8 de dezembro, Imaculada Conceição, os serviços administrativos e bancários encerrarão as portas ao público. Recomenda-se prudência nas deslocações devido ao nevoério frequente nas estradas da serra.",
-              "source": "saudade desk",
-              "source_date": "2026-11-27"
-            },
-            {
-              "n": "03",
-              "headline": "O calendário de feriados altera o funcionamento local antes das exibições de dezembro.",
-              "lede": "Os serviços públicos suspendem atividade nos dias festivos de início de mês.",
-              "body": "A transição para o último mês do ano traz alterações práticas na rotina da vila histórica. Os feriados de 1 de dezembro e 8 de dezembro impõem o encerramento de repartições públicas, postos de correio e instituições bancárias. No entanto, a atividade cultural não abranda, destacando-se a preparação da exposição de 6 de dezembro e o ciclo Sintra Mágica. A taxa de câmbio para turistas mantém-se em 1 USD para 0.91 EUR, enquanto o ar puro da serra, com PM2.5 nos 6, convida a passeios longos pelas quintas e jardins antes que a noite caia irremediavelmente pelas 17:17.",
-              "source": "saudade desk",
-              "source_date": "2026-11-27"
             }
           ]
         }
