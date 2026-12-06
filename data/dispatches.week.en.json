@@ -1,9 +1,101 @@
 {
   "edition": "en",
-  "updated": "2026-12-05T06:00:00+09:00",
+  "updated": "2026-12-06T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2026-12-06T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "SEOUL",
+          "items": [
+            {
+              "n": "01",
+              "headline": "A light drizzle touches the city as the Winter Festival Map debuts.",
+              "lede": "Temperatures hover between 9 and 11°C under 2mm of steady rain.",
+              "body": "The afternoon air carries a trace of moisture, registering a moderate air quality with PM2.5 at 8. As dusk arrives early at 17:13, the newly released Winter Festival Map guides residents through 15 seasonal events across the districts. Meanwhile, travelers exchanging currency will find rates holding near 1 USD to 1320 KRW. Hyundai Card turns its focus toward preservation, putting its design legacy on display at a dedicated festival space. It is a quiet time to walk the pavements, keeping an umbrella close while the city transitions into its winter calendar.",
+              "source": "saudade desk",
+              "source_date": "2026-12-06"
+            },
+            {
+              "n": "02",
+              "headline": "Electronic music fills subterranean venues while the lantern festival opens.",
+              "lede": "Devsisters anchors the Seoul Lantern Festival with a distinctive CookieRun exhibition.",
+              "body": "The WeSA electronic music festival returns to Seoul this weekend, offering soundscapes that consistently defy easy categorization. Not far away, along the waterways, Devsisters presents its familiar characters within the illuminated framework of the Seoul Lantern Festival. The afternoon drizzle dampens the stone walkways slightly, but pedestrian traffic remains steady under hoods and umbrellas. Visitors navigating the urban transit lines can easily move between the exhibitions and the central design showcases. It is a weekend where digital art, sound design, and traditional lantern craft share the same foggy evening air.",
+              "source": "saudade desk",
+              "source_date": "2026-12-06"
+            },
+            {
+              "n": "03",
+              "headline": "Design retrospectives open indoors as the damp cold settles over the alleys.",
+              "lede": "Hyundai Card opens its archives to the public during a brief seasonal festival.",
+              "body": "Inside the exhibition halls, Hyundai Card puts its design legacy on display at a Seoul festival that explores decades of corporate aesthetics. The moderate air quality keeps outdoor lingering brief, prompting locals to seek warmth inside galleries and cultural hubs. Currency exchange kiosks reflect stable rates at 1320 KRW per USD for those planning longer winter stays. With the sunset arriving sharply at 17:13, evening plans naturally shift toward enclosed spaces and warm tea. The subtle 2mm of precipitation leaves the asphalt slick, mirroring the neon lights of the commercial districts as night falls.",
+              "source": "saudade desk",
+              "source_date": "2026-12-06"
+            }
+          ]
+        },
+        {
+          "city": "TOKYO",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Mild afternoon warmth gives way to a persistent evening drizzle.",
+              "lede": "Temperatures range from 9 to 20°C with 1.5mm of light precipitation.",
+              "body": "The wide thermal spread brings a surprisingly mild afternoon before the damp chill sets in. Air quality reads as moderate, with PM2.5 measuring at 45 across the wards. Currency exchange counters record rates around 161 JPY to 1 USD as travelers settle into their accommodations. Sunset arrives sharply at 16:27, cutting the afternoon short and turning attention toward indoor galleries. A 1.5mm drizzle slickens the asphalt near the station plazas, encouraging commuters to step quickly beneath the covered shopping arcades. It is a transitional evening suited for quiet gallery visits rather than long park strolls.",
+              "source": "saudade desk",
+              "source_date": "2026-12-06"
+            },
+            {
+              "n": "02",
+              "headline": "Hiroshige prints reveal natural landscapes at the Tokyo National Museum.",
+              "lede": "The Utagawa Hiroshige Exhibition highlights the artist's lifelong study of nature as a neighbor.",
+              "body": "At the Tokyo National Museum, the Utagawa Hiroshige Exhibition offers a contemplative look at historical views of the Japanese countryside. Visitors stepping out of the museum find a moderate air quality with PM2.5 standing at 45. Meanwhile, Tokyo Disney Sea opens an all-capsule toy machine shop inside the theme park, offering a small diversion for afternoon visitors. Fans of contemporary animation can also view the Girls Band Cry special exhibition hosted at Anime Tokyo Station. The day's 1.5mm of rain creates quiet reflections on the stone paths surrounding Ueno Park as evening approaches.",
+              "source": "saudade desk",
+              "source_date": "2026-12-06"
+            },
+            {
+              "n": "03",
+              "headline": "Digital art installations peer into the invisible universe in Toranomon.",
+              "lede": "Toranomon hosts a digital exhibition that translates complex cosmic phenomena into light.",
+              "body": "In the Toranomon district, a stunning digital art exhibition invites observers to peek into the invisible universe through immersive projections. Outside, the weather shifts between a mild 20°C high and a cooler 9°C evening low under a 1.5mm drizzle. Currency exchange remains steady at 161 JPY to 1 USD for international visitors settling holiday expenses. As the sun sets early at 16:27, the illuminated towers of the business district provide a sharp contrast to the grey skies. The moderate air quality persists, keeping the urban horizon softly blurred until the late-night hours.",
+              "source": "saudade desk",
+              "source_date": "2026-12-06"
+            }
+          ]
+        },
+        {
+          "city": "LISBON",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Overcast skies stretch across the river as the city approaches a holiday.",
+              "lede": "Temperatures span from 8 to 12°C under steady gray cloud cover.",
+              "body": "The lower Tagus reflects a muted, silver light as overcast skies persist through the afternoon. Temperatures remain cool, moving between 8 and 12°C without significant precipitation. Air quality is moderate, registering a PM2.5 level of 26 across the historic neighborhoods. Financial markets and currency exchanges settle at 0.93 EUR per USD. Residents are preparing for the upcoming public holiday of Imaculada Conceição on 2026-12-08, noting that government offices, banks, and post offices will close. It is a quiet Sunday to walk the calçada without haste, watching the river traffic disappear into the mist.",
+              "source": "saudade desk",
+              "source_date": "2026-12-06"
+            },
+            {
+              "n": "02",
+              "headline": "International health experts look toward Lisbon for the upcoming festival.",
+              "lede": "Early-bird entries open for the 10th edition of the Lisbon International Health Festival.",
+              "body": "Academic and clinical communities are turning their attention to the capital as early-bird entries open for the 10th Lisbon International Health Festival. The event highlights Lisbon's growing role in global dialogue, mirroring recent commercial announcements regarding new hotel properties in the city. Under an overcast sky and a calm 8 to 12°C temperature band, locals enjoy uncrowded belvederes. Air quality remains moderate with a PM2.5 reading of 26, and the exchange rate holds at 0.93 EUR to 1 USD. With the Imaculada Conceição holiday arriving on 2026-12-08, neighborhood commerce is slowing down in anticipation of the Monday closure.",
+              "source": "saudade desk",
+              "source_date": "2026-12-06"
+            },
+            {
+              "n": "03",
+              "headline": "New hotel developments shape the skyline as public holiday preparations begin.",
+              "lede": "The Park Hyatt brand announces plans for a prominent new Lisbon address and residences.",
+              "body": "Urban development news finds a quiet footing this week as the Park Hyatt brand looks to Lisbon for its next iconic address. The hotel and residence plans join a wave of hospitality investments extending across Southern Europe. Outside, the weather stays overcast with temperatures ranging from 8 to 12°C, and sunset arrives reliably at 17:14. Air quality is moderate at 26 for PM2.5, while currency traders calculate rates near 0.93 EUR per USD. As the city prepares for the Imaculada Conceição holiday on 2026-12-08, residents complete essential errands before government offices and banks close for the observance.",
+              "source": "saudade desk",
+              "source_date": "2026-12-06"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2026-12-05T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "Travelers should prepare for upcoming administrative closures across the city. Government offices, banks, and post offices will observe Restauração da Independência on 2026-12-01, and again for Imaculada Conceição on 2026-12-08. Public transport will run on adjusted holiday schedules, so checking local timetables is advised. The financial rate stays steady at 1 USD to 0.91 EUR, while air quality registers a moderate PM2.5 of 33. Bakeries and small grocery shops in Alfama will maintain limited morning hours for neighborhood residents.",
               "source": "saudade desk",
               "source_date": "2026-11-29"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-11-28T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "SEOUL",
-          "items": [
-            {
-              "n": "01",
-              "headline": "The 1 to 8°C air stays overcast as November closes across the capital.",
-              "lede": "Fine PM2.5 levels at 10 keep the outdoor air remarkably clear despite the gray cover.",
-              "body": "The late autumn chill settles into the city with temperatures hovering between 1 and 8°C under a persistently gray sky. Air quality remains notably fair today, with PM2.5 readings resting softly at 10. For those exchanging currency before the weekend, the rate stands at 1 USD to 1335 KRW. Sunset arrives early at 17:14, cutting the afternoon short and turning streetlamps on well before commuters reach home. It is a quiet time to walk the stone paths of old neighborhoods before the winter frost sets in permanently. The seasonal transition is quiet, measured, and entirely unhurried.",
-              "source": "saudade desk",
-              "source_date": "2026-11-28"
-            },
-            {
-              "n": "02",
-              "headline": "Seoul Botanic Park prepares evening greenhouse reservations for December.",
-              "lede": "Evening tickets for the indoor plant pavilion open for booking on the first of next month.",
-              "body": "The Seoul Botanic Park announces that evening greenhouse reservations will officially open for booking on Dec. 1. Visitors seeking refuge from the 1 to 8°C outdoor chill can soon wander the humid, tropical corridors after dark. This civic program offers a rare nighttime perspective of rare flora housed within the giant glass dome. Booking ahead is essential as slots are limited for the evening sessions. Pair the greenhouse visit with a hot tea from nearby Magok-dong teahouses. It remains one of the quietest civic escapes available within the western edge of the city.",
-              "source": "saudade desk",
-              "source_date": "2026-11-28"
-            },
-            {
-              "n": "03",
-              "headline": "Design festivals and winter celebrations arrive as December approaches.",
-              "lede": "Wadiz joins the Seoul Design Festival as official partner ahead of the winter events.",
-              "body": "Cultural calendars fill quickly as Wadiz steps in as an official partner for the upcoming Seoul Design Festival. Meanwhile, preparations continue for the broader Seoul Winter Festival scheduled to begin on Dec. 11. These gatherings celebrate local craftsmanship and quiet innovation rather than loud spectacle. Visitors navigating the city can rely on stable exchange rates of 1 USD to 1335 KRW while purchasing tickets or exhibition guides. Sunset arrives by 17:14, casting long shadows across the design pavilions and exhibition halls. It is an ideal season for slow observation of contemporary Korean aesthetics.",
-              "source": "saudade desk",
-              "source_date": "2026-11-28"
-            }
-          ]
-        },
-        {
-          "city": "TOKYO",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Rain and 12.6mm of precipitation accompany unusually mild temperatures today.",
-              "lede": "The thermometer reads up to 19°C while steady rain falls through the afternoon.",
-              "body": "A surprisingly mild temperature range of 8 to 19°C greets Tokyo today, though accompanied by 12.6mm of steady precipitation. Air quality registers as moderate with PM2.5 at 32 under the persistent gray rain. Travelers exchanging funds will find rates hovering around 1 USD to 160 JPY. Sunset occurs early at 16:28, plunging the damp streets into early evening darkness. The rain slows pedestrian traffic across the Yamanote line stations, lending the city a hushed, reflective atmosphere. Waterproof footwear and sturdy umbrellas are essential for navigating the slick asphalt.",
-              "source": "saudade desk",
-              "source_date": "2026-11-28"
-            },
-            {
-              "n": "02",
-              "headline": "Over 400 dinosaur sculptures take over a local park for autumn visitors.",
-              "lede": "Unusual art installations transform familiar green spaces into prehistoric landscapes.",
-              "body": "Over 400 dinosaur installations have temporarily transformed a Tokyo park into a surreal prehistoric landscape. This whimsical exhibition offers families and quiet observers a playful detour from standard autumn walks. Despite the damp conditions and 12.6mm of rainfall today, the figures stand resiliently among the turning leaves. Visitors can easily combine the park stroll with seasonal holiday preparations at nearby spots like the Shiba Park Hotel. Temperatures remain quite mild at up to 19°C, making outdoor wandering comfortable if one is properly shielded from the rain. It is a curious and unexpected sight for those wandering off the main tourist tracks.",
-              "source": "saudade desk",
-              "source_date": "2026-11-28"
-            },
-            {
-              "n": "03",
-              "headline": "The GT Experience prepares for Yoyogi Park as December events approach.",
-              "lede": "Yoyogi Park gets ready to host racing demonstrations and awards early next month.",
-              "body": "Preparations are underway for the GT Experience, part of INSPIRE TOKYO, scheduled for 4-6 December at Yoyogi Park. The event features 'Spec IV' - Part 2 demos alongside Japan's first ever GT Awards. Car enthusiasts and curious observers alike can expect a bustling weekend in the heart of Shibuya. Travelers can fund their transit and tickets with the current exchange rate of 1 USD to 160 JPY. Sunset arrives sharply at 16:28, ensuring evening events unfold under deep twilight skies. The mild 8 to 19°C range makes late-autumn outdoor festival attendance much kinder than usual.",
-              "source": "saudade desk",
-              "source_date": "2026-11-28"
-            }
-          ]
-        },
-        {
-          "city": "LISBON",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Thick fog blankets the Tagus riverbanks under a mild autumn sky.",
-              "lede": "Temperatures span 12 to 17°C while maritime fog softens the historic limestone facades.",
-              "body": "A soft blanket of fog rolls off the Tagus River today, veiling Lisbon's hills in a quiet mist. Temperatures remain mild, ranging from 12 to 17°C with fair air quality anchored by a clean PM2.5 level of 8. For financial transactions, the exchange rate sits steadily at 1 USD to 0.91 EUR. Sunset occurs at 17:16, casting a pale, diffused glow over the damp calçada stones. Government offices and banks will close on Monday, Dec. 1, for Restauração da Independência, followed by another closure on Dec. 8 for Imaculada Conceição. Residents are advised to complete administrative errands well before the upcoming holiday long weekends.",
-              "source": "saudade desk",
-              "source_date": "2026-11-28"
-            },
-            {
-              "n": "02",
-              "headline": "The Christmas Station opens at Cais do Sodré with free admission.",
-              "lede": "Festive lights and a choir performance mark the seasonal opening by the riverside.",
-              "body": "This Friday marks the grand opening of the Christmas Station at Cais do Sodré, offering free admission through Dec. 27. The opening evening features a special concert by the Lisbon Film Orchestra choir inside the transit hub. Visitors stepping out of the fog can enjoy the indoor warmth and festive installations without purchasing a ticket. Government offices and banks remain open today but will observe the upcoming Restauração da Independência holiday on Dec. 1. Sunset at 17:16 arrives just as the station lights flicker on against the evening mist. It is a warm, community-focused addition to the city's winter transit landscape.",
-              "source": "saudade desk",
-              "source_date": "2026-11-28"
-            },
-            {
-              "n": "03",
-              "headline": "A historic military palace opens its doors to the public for free visits.",
-              "lede": "Eighty years after becoming military headquarters, the grand palace welcomes quiet observers.",
-              "body": "In 1946, this historic palace became the headquarters of the Lisbon Military Government, and now, 80 years later, you can visit it for free. The exhibition pairs nicely with architectural reviews of the newly opened Herzog & de Meuron Memphis Museum and the Lisbon Triennale CO-OP. Visitors should note that public services will pause on Monday, Dec. 1, for Restauração da Independência, and again on Dec. 8 for Imaculada Conceição. The exchange rate holds at 1 USD to 0.91 EUR for travelers settling cafe bills nearby. With the thermometer reading between 12 and 17°C under persistent fog, indoor cultural spaces offer an ideal retreat.",
-              "source": "saudade desk",
-              "source_date": "2026-11-28"
             }
           ]
         }
