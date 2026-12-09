@@ -1,9 +1,101 @@
 {
   "edition": "en",
-  "updated": "2026-12-08T06:00:00+09:00",
+  "updated": "2026-12-09T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2026-12-09T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "SEOUL",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Light drizzle settles across Seoul as temperatures hover between 5°C and 7°C.",
+              "lede": "The afternoon brings 0.8mm of precipitation and moderate air quality marked by a PM2.5 reading of 7.",
+              "body": "The afternoon brings 0.8mm of precipitation and moderate air quality marked by a PM2.5 reading of 7. Travelers navigating the city should keep an eye on the exchange rate, currently holding at 1 USD to 1319 KRW. The streets remain calm despite the light dampness in the air. Visitors often find refuge inside cultural spaces, such as the ongoing design legacy exhibition hosted by Hyundai Card. Meanwhile, urban thinkers look toward the upcoming 6th Seoul Biennale, where architects like Carlo Ratti will explore the intersection of AI and urban design. It is a quiet week for outdoor lingering, but an ideal time to observe the city's indoor creative pulses from a distance.",
+              "source": "saudade desk",
+              "source_date": "2026-12-09"
+            },
+            {
+              "n": "02",
+              "headline": "Design exhibitions draw quiet crowds while the city navigates a chilly afternoon.",
+              "lede": "Hyundai Card puts its design legacy on display at a dedicated Seoul festival this season.",
+              "body": "Hyundai Card puts its design legacy on display at a dedicated Seoul festival this season. The exhibition offers a warm interior retreat as the temperature outside ranges from 5°C to 7°C with light drizzle. Residents bundle up against the damp chill, moving between minimalist galleries and neighborhood teahouses. The broader civic rhythm feels measured, balancing commercial design retrospectives with forward-looking urban symposia. This week also sees preparations for the 6th Seoul Biennale, where figures like Carlo Ratti will examine AI and architecture. For travelers, the spaces offer a glimpse into how contemporary Seoul curates its visual identity while the weather stays persistently grey and cool.",
+              "source": "saudade desk",
+              "source_date": "2026-12-09"
+            },
+            {
+              "n": "03",
+              "headline": "Urban thinkers gather as preparations for the 6th Seoul Biennale take shape.",
+              "lede": "Carlo Ratti prepares to explore artificial intelligence and architecture in the upcoming biennale discussions.",
+              "body": "Carlo Ratti prepares to explore artificial intelligence and architecture in the upcoming biennale discussions. As Seoul experiences temperatures between 5°C and 7°C with 0.8mm of light drizzle, the intellectual climate inside the city's lecture halls warms up. Air quality sits at a moderate PM2.5 level of 7, making it comfortable to walk between downtown venues. The financial backdrop remains steady at 1 USD to 1319 KRW for visiting researchers and observers. Farther across the cultural landscape, pop-culture moments like Park Byung-eun and Lomon striking hip-hop poses at local events remind residents of the city's lighter side. It is a week where technology, design, and quiet observation comfortably intersect beneath grey skies.",
+              "source": "saudade desk",
+              "source_date": "2026-12-09"
+            }
+          ]
+        },
+        {
+          "city": "TOKYO",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Light rain falls over Tokyo as temperatures settle between 8°C and 12°C.",
+              "lede": "The afternoon records 5.5mm of precipitation under moderate air quality with a PM2.5 reading of 17.",
+              "body": "The afternoon records 5.5mm of precipitation under moderate air quality with a PM2.5 reading of 17. Navigational planning requires attention to the exchange rate, which stands at 1 USD to 161 JPY. Komazawa Olympic Park becomes a primary destination for climbers as Climbing returns to Tokyo sports programming. Film enthusiasts seek shelter as Stephen King's adaptation, The Dedication, screens at the World Film Festival Tokyo 2026. Meanwhile, financial districts process corporate updates, noting Tokio Marine's recent share buyback activity. The damp weather keeps park paths relatively empty, save for dedicated runners and those seeking quiet corners beneath umbrellas.",
+              "source": "saudade desk",
+              "source_date": "2026-12-09"
+            },
+            {
+              "n": "02",
+              "headline": "Climbing enthusiasts head to Komazawa Olympic Park for sports programming returns.",
+              "lede": "Komazawa Olympic Park becomes the destination for Climbing's return to Tokyo this week.",
+              "body": "Komazawa Olympic Park becomes the destination for Climbing's return to Tokyo this week. Visitors should note the wet conditions, with 5.5mm of light rain and temperatures ranging from 8°C to 12°C. The air quality registers a moderate PM2.5 level of 17, and the exchange rate holds at 1 USD to 161 JPY. Away from the athletic grounds, cultural events draw crowds indoors, including screenings of The Dedication at the World Film Festival Tokyo 2026. Bizarre urban art also catches the eye of wandering pedestrians, where a giant face of a total stranger floats above Tokyo, prompting quiet speculation. It is a week of contrasting indoor cinema and resilient outdoor athletics.",
+              "source": "saudade desk",
+              "source_date": "2026-12-09"
+            },
+            {
+              "n": "03",
+              "headline": "Cinematic adaptations and surreal public art frame a damp Tokyo week.",
+              "lede": "The Dedication screens at the World Film Festival Tokyo 2026 while strange public sights captivate locals.",
+              "body": "The Dedication screens at the World Film Festival Tokyo 2026 while strange public sights captivate locals. Overhead, a giant face of a total stranger floats above Tokyo, reminding observers of the city's penchant for surreal public installations. Temperatures remain cool at 8°C to 12°C alongside 5.5mm of light rain, keeping air quality at a moderate PM2.5 measurement of 17. Financial trackers note that Tokio Marine recently spent ¥27.5bn on shares in the opening stretch of a ¥280bn buyback. The currency exchange sits at 1 USD to 161 JPY for international visitors settling hotel bills. It is an atmospheric week to wander between festival screenings and rain-slicked city plazas.",
+              "source": "saudade desk",
+              "source_date": "2026-12-09"
+            }
+          ]
+        },
+        {
+          "city": "LISBON",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Clear skies grace Lisbon as temperatures range from a mild 7°C to 16°C.",
+              "lede": "Following the recent Imaculada Conceição public holiday on 2026-12-08, the city returns to its steady rhythm.",
+              "body": "Following the recent Imaculada Conceição public holiday on 2026-12-08, the city returns to its steady rhythm. Clear skies provide ample sunlight despite a moderate air quality reading with a PM2.5 level of 26. Travelers will find the financial conversion steady at 1 USD to 0.92 EUR. Civic celebrations linger in conversation, noting that Bruna Goularte from Agência NOVA won Bronze at the Guiding Stars 2026 during the Lisbon Festival. Meanwhile, hospitality news highlights the Park Hyatt brand looking to Lisbon for its next iconic address. Early-bird entries are also open for the 10th edition of the Lisbon International Health Festival, drawing global academic attention. It is an ideal week for walking the cobbled hills under bright winter sun.",
+              "source": "saudade desk",
+              "source_date": "2026-12-09"
+            },
+            {
+              "n": "02",
+              "headline": "Hospitality expansions and festival accolades mark Lisbon's post-holiday week.",
+              "lede": "The Park Hyatt brand looks to Lisbon for its next iconic address as the city enjoys clear weather.",
+              "body": "The Park Hyatt brand looks to Lisbon for its next iconic address as the city enjoys clear weather. Temperatures span from 7°C to 16°C under bright skies, following the closures of the Imaculada Conceição holiday on 2026-12-08. Air quality remains moderate with a PM2.5 value of 26, and the exchange rate holds at 1 USD to 0.92 EUR. Cultural energy remains high following the recent Lisbon Festival, where Bruna Goularte from Agência NOVA earned a Bronze award at the Guiding Stars 2026. Additionally, the Lisbon International Health Festival prepares for its 10th edition with early-bird entries now open. Residents enjoy the sunshine along the Tagus while the city prepares for upcoming winter cultural assemblies.",
+              "source": "saudade desk",
+              "source_date": "2026-12-09"
+            },
+            {
+              "n": "03",
+              "headline": "Early entries open for the Lisbon International Health Festival's milestone edition.",
+              "lede": "The Lisbon International Health Festival returns for its 10th edition, inviting global participants to register early.",
+              "body": "The Lisbon International Health Festival returns for its 10th edition, inviting global participants to register early. The announcement follows the quiet closures of the Imaculada Conceição holiday on 2026-12-08. Today brings clear skies and temperatures reaching from 7°C to 16°C, offering perfect conditions for outdoor strolling. Air quality registers a moderate PM2.5 of 26, while currency conversion holds at 1 USD to 0.92 EUR. Cultural discussions also celebrate local talent, such as Bruna Goularte from Agência NOVA winning Bronze at the Guiding Stars 2026 during the Lisbon Festival. Travelers moving through the Baixa will notice a harmonious blend of festival reflections and new architectural hospitality planning.",
+              "source": "saudade desk",
+              "source_date": "2026-12-09"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2026-12-08T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "Estrela Garden's towering palms sway gently against an overcast Atlantic sky, offering a shaded sanctuary from the busy avenues outside. Holiday closures approach as the city prepares for a long weekend centered around the Imaculada Conceição observances on 2026-12-08. Civic life moves at a deliberate pace, occasionally noting urban updates like the upcoming Park Hyatt address slated for the capital. Travelers settling their accounts will apply the prevailing conversion rate of 1 USD to 0.92 EUR. Benches along the duck pond are damp with morning dew, inviting only the most dedicated readers wrapped in heavy wool coats. The basilica dome looms large and stone-grey through the bare branches, anchoring the neighborhood in timeless routine.",
               "source": "saudade desk",
               "source_date": "2026-12-03"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-12-01T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "SEOUL",
-          "items": [
-            {
-              "n": "01",
-              "headline": "The winter haze settles over the Han River as particulate counts rise.",
-              "lede": "Fine dust levels register at 24 for PM2.5, keeping morning walkers close to indoor galleries.",
-              "body": "The winter haze settles over the Han River as particulate counts rise, with PM2.5 concentrations hovering near 24. Residents adjust their daily routines, trading long morning walks along the embankment for indoor gallery spaces. This quiet atmosphere frames current cultural notes, such as Oh Youkyeong taking the grand prize at the 3rd Seoul Sculpture Prize. Visitors should keep an eye on ticket announcements for the upcoming Final Fantasy XIV Fan Festival 2027 in Seoul set for March 2027. Meanwhile, university translators continue their scholarly work on local history, and baseball officials prepare discussions regarding the league. Currency exchanges sit steadily at 1 USD to 1331 KRW. It is a contemplative week for quiet observation indoors.",
-              "source": "saudade desk",
-              "source_date": "2026-12-01"
-            },
-            {
-              "n": "02",
-              "headline": "Sculpture exhibition spaces offer quiet shelter from the cold Seoul air.",
-              "lede": "Award-winning works invite slow contemplation as visitors seek warmth in district museums.",
-              "body": "Sculpture exhibition spaces offer quiet shelter from the cold Seoul air. Following the recent recognition of Oh Youkyeong as the grand prize winner of the 3rd Seoul Sculpture Prize, local art venues have experienced a gentle wave of thoughtful visitors. The currency rate stands at 1 USD to 1331 KRW, making museum gift shops and neighborhood bookbinderies accessible. While civic attention turns toward early preparations for the 2027 KBO season and the announced Final Fantasy XIV Fan Festival 2027 in Seoul, the galleries themselves remain serene. Observers appreciate the minimalist installations and the deliberate use of negative space in these indoor sanctuaries. It is a season for lingering beside bronze and stone.",
-              "source": "saudade desk",
-              "source_date": "2026-12-01"
-            },
-            {
-              "n": "03",
-              "headline": "Planning ahead defines the early winter mood across the South Korean capital.",
-              "lede": "Travelers and fans prepare for spring conventions while financial exchanges hold steady.",
-              "body": "Planning ahead defines the early winter mood across the South Korean capital. Announcements for the Final Fantasy XIV Fan Festival 2027 in Seoul set for March 2027 have already begun circulating among enthusiast communities. At the same time, sports administrators look forward to league changes for the 2027 season, and academic projects like the Chipyong-ni Battle translations draw quiet scholarly interest. The currency exchange rate holds at 1 USD to 1331 KRW, while air quality readings show PM2.5 at 24. Travelers navigating the city find that neighborhood cafes offer a warm respite from the seasonal chill. It is an understated week of anticipation and careful indoor focus.",
-              "source": "saudade desk",
-              "source_date": "2026-12-01"
-            }
-          ]
-        },
-        {
-          "city": "TOKYO",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Heavy atmospheric haze mutes the skyline across the Tokyo districts.",
-              "lede": "PM2.5 readings reach 97, prompting quiet travelers to seek refuge in shaded hotel courtyards.",
-              "body": "Heavy atmospheric haze mutes the skyline across the Tokyo districts. Particulate matter readings show PM2.5 at 97, encouraging residents to choose indoor itineraries over open-air walks. The exchange rate holds at 1 USD to 160 JPY, influencing spending habits for incoming visitors. Neighborhood hotels adapt to the conditions by offering localized experiences, such as the Shiba Park Hotel introducing rickshaw tours exploring Tokyo’s Shiba neighbourhood. Meanwhile, advance notices for the Final Fantasy 40th Anniversary Exhibition in Tokyo and the upcoming Ghibli Park exhibition draw quiet curiosity from design lovers. Pilots sharing 48 hours in Tokyo with airline guides suggest slow neighborhood explorations. It is a time for indoor reflection and careful pacing.",
-              "source": "saudade desk",
-              "source_date": "2026-12-01"
-            },
-            {
-              "n": "02",
-              "headline": "Traditional transport links weave through the historical Shiba neighborhood.",
-              "lede": "Rickshaw tours offer a grounded perspective of old streets despite the dense morning mist.",
-              "body": "Traditional transport links weave through the historical Shiba neighborhood. The Shiba Park Hotel has introduced rickshaw tours exploring Tokyo’s Shiba neighbourhood, giving visitors a tactile connection to the district's past. Atmospheric conditions remain hazy with PM2.5 at 97, but the slow pace of a pull-carriage suits the quiet afternoon mood. The currency exchange rate rests at 1 USD to 160 JPY. Cultural calendars look ahead to the Final Fantasy 40th Anniversary Exhibition in Tokyo and the forthcoming Ghibli Park exhibition in the wider Tokyo area. Experienced travelers flying in often consult pilot guides for navigating the metropolis at a gentle tempo. Every corner reveals a quiet detail untouched by the usual rush.",
-              "source": "saudade desk",
-              "source_date": "2026-12-01"
-            },
-            {
-              "n": "03",
-              "headline": "Exhibition previews draw quiet attention as winter settles over the metropolis.",
-              "lede": "Design fans anticipate upcoming anniversary showcases while navigating hazy neighborhood streets.",
-              "body": "Exhibition previews draw quiet attention as winter settles over the metropolis. Anticipation builds for the Final Fantasy 40th Anniversary Exhibition in Tokyo and the beautiful Ghibli Park exhibition coming to the Tokyo area. Outside, the air quality index notes a PM2.5 level of 97, keeping the atmosphere veiled and somber. The financial exchange rate remains steady at 1 USD to 160 JPY. Travelers seeking refuge from the haze find comfort in hotel libraries and curated city guides, including pilot recommendations for spending 48 hours in Tokyo. Neighborhood walks past ancient temples take on a meditative quality in the muted light. It is a season for quiet observation and patience.",
-              "source": "saudade desk",
-              "source_date": "2026-12-01"
-            }
-          ]
-        },
-        {
-          "city": "LISBON",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Restoration Day closes government offices as the capital observes its national holiday.",
-              "lede": "Streets remain quiet on 2026-12-01 while travelers note upcoming closures for Imaculada Conceição.",
-              "body": "Restoration Day closes government offices as the capital observes its national holiday on 2026-12-01. Banks, post offices, and administrative buildings remain shut today, inviting a slower pace across the historic neighborhoods. Travelers should also note that Imaculada Conceição on 2026-12-08 will bring similar holiday closures next week. The currency exchange rate sits at 1 USD to 0.92 EUR. Architectural developments continue quietly in the background, highlighted by news that the Park Hyatt brand looks to Lisbon for its next iconic address, including plans for a hotel in two historic palaces by 2030. The Tagus riverfront reflects a pale winter sun as locals pause for coffee in the shuttered quarters. It is a day of restful observance.",
-              "source": "saudade desk",
-              "source_date": "2026-12-01"
-            },
-            {
-              "n": "02",
-              "headline": "Historic palaces prepare for careful restoration as new hospitality projects take shape.",
-              "lede": "The Park Hyatt brand announces future plans for Lisbon spaces while holiday quiet settles in.",
-              "body": "Historic palaces prepare for careful restoration as new hospitality projects take shape across the city. Plans confirm that the Park Hyatt brand looks to Lisbon for its next iconic address, with Hyatt planning a hotel and residences by 2030 across two historic palaces. Today marks the Restauração da Independência public holiday on 2026-12-01, meaning government offices and banks are closed for the observance. A second holiday approaches with Imaculada Conceição on 2026-12-08, requiring advance planning for official errands. The financial exchange rate holds at 1 USD to 0.92 EUR. Cobblestone walkways gleam under the mild winter light as residents enjoy the holiday stillness. Urban preservation remains the quiet theme of the week.",
-              "source": "saudade desk",
-              "source_date": "2026-12-01"
-            },
-            {
-              "n": "03",
-              "headline": "December begins with national reflection and shuttered administrative doors.",
-              "lede": "Restauração da Independência halts routine business before the second holiday arrives next week.",
-              "body": "December begins with national reflection and shuttered administrative doors. Today is Restauração da Independência on 2026-12-01, a public holiday when government bureaus, banks, and post offices suspend their services. Residents are reminded that Imaculada Conceição on 2026-12-08 will introduce another set of closures next week. The exchange rate is steady at 1 USD to 0.92 EUR. Amidst the holiday rest, long-term urban discussions focus on heritage preservation, such as Hyatt planning Lisbon hotel and residences for 2030 within two historic palaces. Travelers wandering through Baixa and Chiado find local cafes operating on reduced hours. It is an unhurried week that invites contemplation of the city's architectural layers.",
-              "source": "saudade desk",
-              "source_date": "2026-12-01"
             }
           ]
         }
