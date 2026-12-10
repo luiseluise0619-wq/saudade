@@ -1,9 +1,101 @@
 {
   "edition": "es",
-  "updated": "2026-12-09T06:00:00+09:00",
+  "updated": "2026-12-10T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2026-12-10T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "Madrid",
+          "items": [
+            {
+              "n": "01",
+              "headline": "La niebla matinal persiste en la capital con temperaturas de -1 a 11°C.",
+              "lede": "El termómetro desciende en las primeras horas y exige abrigo denso en los paseos urbanos.",
+              "body": "La niebla densa cubre los espacios abiertos de Madrid durante las primeras horas del día. Las temperaturas oscilan entre -1 y 11°C, marcando un ambiente típicamente invernal en la meseta. Los paseos por el Parque del Retiro requieren prendas térmicas y calzado adecuado para la humedad. El atardecer llega puntual a las 17:48, acortando las horas de luz natural para la lectura al aire libre. Conviene planificar los trayectos a pie antes de que la bruma nocturna enfríe de nuevo las calles y plazas.",
+              "source": "saudade desk",
+              "source_date": "2026-12-10"
+            },
+            {
+              "n": "02",
+              "headline": "La calidad del aire registra niveles de PM2.5 en 18 en el centro.",
+              "lede": "Los medidores ambientales aconsejan precaución en la movilidad urbana para los colectivos sensibles.",
+              "body": "Las partículas finas PM2.5 se sitúan en 18 en las estaciones de medición de la almendra central. Este registro indica una calidad del aire pobre que aconseja moderar el esfuerzo físico intenso en la vía pública. Los ciclistas habituales optan por rutas secundarias o combinan sus desplazamientos con la red de metro subterráneo. La atmósfera densa retiene los gases de la circulación urbana debido a la inversión térmica matinal. Es preferible elegir las horas centrales del día para transitar por las grandes avenidas de la ciudad.",
+              "source": "saudade desk",
+              "source_date": "2026-12-10"
+            },
+            {
+              "n": "03",
+              "headline": "El tipo de cambio oficial se sitúa en 1 USD equivalente a 0.92 EUR.",
+              "lede": "Las transacciones internacionales reflejan esta cotización en los mercados financieros de la zona euro.",
+              "body": "La cotización monetaria establece que 1 USD equivale a 0.92 EUR en las operaciones de cambio actuales. Esta proporción influye en el presupuesto de los viajeros procedentes de Norteamérica que visitan los comercios tradicionales madrileños. Las librerías de viejo y los cafés históricos mantienen sus tarifas habituales pese a las fluctuaciones de divisa. Conviene revisar las comisiones bancarias antes de realizar pagos con tarjeta en los mercados municipales. Los cajeros automáticos operan con normalidad bajo el tipo de cambio fijado para la jornada.",
+              "source": "saudade desk",
+              "source_date": "2026-12-10"
+            }
+          ]
+        },
+        {
+          "city": "Barcelona",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Barcelona registra cielos parcialmente nublados con temperaturas entre 9 y 14°C.",
+              "lede": "El clima mediterráneo ofrece una tregua templada ideal para caminar sin prisa por el frente marítimo.",
+              "body": "El litoral barcelonés amanece con nubes dispersas y un ambiente fresco que oscila entre los 9 y 14°C. La nubosidad parcial suaviza la luz sobre los espigones y los paseos marítimos del Poblenou. El poniente deja una tarde tranquila con ocaso previsto a las 17:21 frente al puerto. Los cafés con terraza mantienen mantas ligeras para los clientes que prefieren la lectura exterior. Es un momento propicio para recorrer los jardines históricos sin la masificación de los meses estivales.",
+              "source": "saudade desk",
+              "source_date": "2026-12-10"
+            },
+            {
+              "n": "02",
+              "headline": "El índice PM2.5 marca 17 con calidad de aire moderada en los barrios.",
+              "lede": "Las mediciones atmosféricas muestran estabilidad en los distritos colindantes con las rondas de circunvalación.",
+              "body": "Los registros de calidad del aire sitúan el PM2.5 en 17, un valor considerado moderado para la capital catalana. La brisa marina ayuda a dispersar los contaminantes acumulados durante las horas punta de tráfico rodado. Los peatones que cruzan el Eixample apenas perciben restricciones en su deambular cotidiano por las aceras anchas. Las zonas verdes urbanas actúan como pequeños pulmones que equilibran el entorno metropolitano. Conviene disfrutar de los parques públicos con la tranquilidad de una atmósfera estable y sin sobresaltos.",
+              "source": "saudade desk",
+              "source_date": "2026-12-10"
+            },
+            {
+              "n": "03",
+              "headline": "La paridad monetaria opera a 1 USD por cada 0.92 EUR en ventanilla.",
+              "lede": "Los visitantes extranjeros calculan sus gastos cotidianos bajo este valor de referencia europeo.",
+              "body": "El cambio de moneda mantiene la proporción de 1 USD igual a 0.92 EUR en las oficinas financieras locales. Esta estabilidad favorece la adquisición de libros, entradas para museos y artesanía en el Barrio Gótico. Los mercados de abastos aceptan pagos electrónicos adaptados automáticamente a esta tasa internacional. Los viajeros pueden planificar sus compras con previsión en los establecimientos adheridos al sistema de devolución de impuestos. Las entidades bancarias operan con su horario habitual en toda la red urbana.",
+              "source": "saudade desk",
+              "source_date": "2026-12-10"
+            }
+          ]
+        },
+        {
+          "city": "Buenos Aires",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Tormentas y 16mm de precipitación marcan la jornada porteña con 17 a 28°C.",
+              "lede": "El calor húmedo cede temporalmente ante el paso de chaparrones intensos en los barrios del sur.",
+              "body": "La atmósfera porteña se agita con un registro de 16mm de precipitación y tormentas aisladas durante el día. Los termómetros se mueven entre los 17 y 28°C, configurando un escenario de humedad elevada típica de diciembre. El agua de lluvia limpia las veredas de baldosa calcárea en San Telmo y en el barrio de Palermo. Conviene llevar paraguas resistente y calzado impermeable para sortear los charcos en las esquinas sin semáforo. La caída del sol a las 19:59 devuelve una luz plomiza sobre las cúpulas de la Avenida de Mayo.",
+              "source": "saudade desk",
+              "source_date": "2026-12-10"
+            },
+            {
+              "n": "02",
+              "headline": "El índice UV alcanza el nivel 9 muy alto bajo la nubosidad.",
+              "lede": "Los especialistas recuerdan la necesidad de proteger la piel ante la radiación solar filtrada.",
+              "body": "A pesar de la inestabilidad climática, el índice UV se eleva hasta el nivel 9, considerado muy alto para la región. Las nubes de tormenta no impiden el paso de la radiación ultravioleta en los momentos de claridad intermitente. Los caminantes que recorren los Bosques de Palermo deben extremar las precauciones si deciden sentarse al aire libre. Las farmacias del barrio atienden consultas sobre protectores solares adecuados para esta época estival. Es prudente buscar la sombra de los ombúes centenarios durante las horas de mayor insolación.",
+              "source": "saudade desk",
+              "source_date": "2026-12-10"
+            },
+            {
+              "n": "03",
+              "headline": "La calidad del aire se mantiene en niveles de PM2.5 en 2.",
+              "lede": "Los vientos y la lluvia garantizan una atmósfera limpia y despejada de partículas contaminantes.",
+              "body": "El nivel de PM2.5 se sitúa en 2, reflejando una calidad del aire excelente en toda la geografía urbana. Las tormentas recientes han barrido el polvo en suspensión, dejando un horizonte diáfano hacia el Río de la Plata. Los corredores matutinos aprovechan los espacios verdes sin rastro de polución en el ambiente. Las librerías de la Avenida Corrientes abren sus puertas con el aroma fresco que deja la lluvia en la calle. Es un día óptimo para observar la arquitectura de la ciudad con total nitidez visual.",
+              "source": "saudade desk",
+              "source_date": "2026-12-10"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2026-12-09T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "La agenda cultural ofrece contrastes interesantes para este mes de diciembre. Por un lado, el Festival de Cocina Italiana reúne a los amantes de la buena mesa; por otro, la llegada de eventos masivos como Rave3000 moviliza a los seguidores de la música electrónica con fechas y lineups definidos. Las condiciones meteorológicas muestran registros de 16 a 29°C bajo cielos cubiertos, con una radiación UV de 9 que aconseja protección solar constante. El sol se oculta a las 19:54, extendiendo las horas diurnas. Con la proximidad del festivo del 8 de diciembre dedicado a la Inmaculada Concepción de María, la ciudad invita a disfrutar de su vitalidad urbana antes del cese de la actividad administrativa.",
               "source": "saudade desk",
               "source_date": "2026-12-04"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-12-03T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "Madrid",
-          "items": [
-            {
-              "n": "01",
-              "headline": "La niebla matinal cubre el parque y la temperatura oscila entre 3 y 10°C.",
-              "lede": "El amanecer en Madrid se oculta pronto tras la neblina invernal, exigiendo abrigo hasta el atardecer de las 17:48.",
-              "body": "El ambiente en la capital se mantiene fresco con temperaturas que van de los 3 a los 10°C bajo un cielo persistentemente nublado por la niebla. El sol se despide temprano, marcando la puesta a las 17:48 y dando paso a noches largas ideales para el resguardo en espacios culturales. Los visitantes que planean sus compras o transacciones deben recordar que el tipo de cambio oficial se sitúa en 1 USD equivalente a 0.92 EUR. Es un momento propicio para caminar con calma por los paseos arbolados, abrigados con bufandas de lana, mientras la ciudad adopta la quietud propia de los meses previos al invierno profundo.",
-              "source": "saudade desk",
-              "source_date": "2026-12-03"
-            },
-            {
-              "n": "02",
-              "headline": "El Museo de San Isidro retira temporalmente algunas piezas para su correcta conservación.",
-              "lede": "Las salas del museo municipal ajustan su recorrido habitual para garantizar la preservación de su patrimonio arqueológico.",
-              "body": "Durante estos días de diciembre, el Museo de San Isidro acomete trabajos internos de mantenimiento preventivo, retirando de forma temporal varias piezas de sus vitrinas habituales. Esta intervención técnica busca salvaguardar los fondos históricos frente al paso del tiempo y las variaciones ambientales del exterior. Los visitantes aún pueden recorrer la mayor parte de la colección permanente, centrada en los vestigios más antiguos de la villa madrileña. La institución aconseja consultar su programación actualizada antes de planificar la visita, asegurando así una experiencia completa que respete los tiempos pausados que exige la conservación del arte antiguo.",
-              "source": "saudade desk",
-              "source_date": "2026-12-03"
-            },
-            {
-              "n": "03",
-              "headline": "El puente festivo de diciembre modifica la apertura de oficinas públicas y comercios locales.",
-              "lede": "Las festividades del Día de la Constitución y la Inmaculada Concepción alteran el ritmo habitual de la administración.",
-              "body": "Con la llegada de las celebraciones del Día de la Constitución el 2026-12-06 y la Inmaculada Concepción el 2026-12-08, los servicios administrativos, bancos y oficinas postales permanecerán cerrados durante las jornadas festivas. Los viajeros y residentes deben anticipar cualquier gestión oficial para evitar inconvenientes en los días laborables intercalados. El comercio tradicional ajusta sus horarios, abriendo de manera intermitente según el barrio, mientras los espacios públicos invitan al paseo reposado. Las calles iluminadas anticipan el ambiente navideño sin perder la sobriedad característica de las primeras semanas invernales en la meseta.",
-              "source": "saudade desk",
-              "source_date": "2026-12-03"
-            }
-          ]
-        },
-        {
-          "city": "Barcelona",
-          "items": [
-            {
-              "n": "01",
-              "headline": "El cielo cubierto define las jornadas en Barcelona con temperaturas entre 11 y 15°C.",
-              "lede": "La brisa marítima y los cielos grises acompañan los paseos otoñales junto a un mar Mediterráneo en calma.",
-              "body": "El clima barcelonés se mantiene templado pero sin sol directo, registrando marcas térmicas que oscilan entre los 11 y los 15°C durante las horas centrales del día. La calidad del aire se mantiene en niveles moderados, con un registro de PM2.5 de 8, propiciando caminatas tranquilas por los barrios históricos y los paseos marítimos. El sol se oculta puntualmente a las 17:21, invitando a buscar refugio en cafés discretos o librerías de barrio. Para quienes llegan desde fuera, el tipo de cambio oficial se mantiene estable en 1 USD por 0.92 EUR, facilitando las transacciones cotidianas en comercios locales y librerías independientes.",
-              "source": "saudade desk",
-              "source_date": "2026-12-03"
-            },
-            {
-              "n": "02",
-              "headline": "Cultura y poesía visual ocupan los espacios urbanos en el cierre de la agenda cultural.",
-              "lede": "La ciudad despide sus ciclos artísticos con muestras de poesía visual culinaria y encuentros dedicados al cine de animación.",
-              "body": "La programación cultural de la ciudad ofrece propuestas reposadas, destacando clausuras de ciclos artísticos que exploran la relación entre la gastronomía y la creación visual. Estos encuentros permiten a los observadores atentos disfrutar de propuestas experimentales en pequeños recintos culturales alejados de los circuitos masivos. El debate sobre la gestión del turismo y la convivencia ciudadana sigue presente en las conversaciones de los residentes, quienes prefieren los mercados tradicionales y los atardeceres frente al puerto. La atmósfera urbana invita a la lectura en bancos de piedra y a la contemplación silenciosa de la arquitectura modernista bajo la luz difusa del mes.",
-              "source": "saudade desk",
-              "source_date": "2026-12-03"
-            },
-            {
-              "n": "03",
-              "headline": "Los festejos constitucionales del 2026-12-06 y 2026-12-08 pausan la actividad administrativa.",
-              "lede": "La administración pública y las entidades bancarias cierran sus puertas durante las jornadas festivas de la próxima semana.",
-              "body": "Ante la cercanía de las festividades del Día de la Constitución el 2026-12-06 y la Inmaculada Concepción el 2026-12-08, los servicios gubernamentales y las oficinas bancarias suspenderán su atención al público. Conviene planificar cualquier trámite con antelación para no coincidir con los días de cierre generalizado en toda Cataluña. El transporte público funcionará con los horarios habituales de día festivo, adaptándose a los desplazamientos cortos de los residentes. Los museos y centros cívicos mantendrán aperturas especiales que conviene verificar individualmente, asegurando así un recorrido sin contratiempos por la oferta cultural de la ciudad.",
-              "source": "saudade desk",
-              "source_date": "2026-12-03"
-            }
-          ]
-        },
-        {
-          "city": "Buenos Aires",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Cielos despejados y alta radiación solar marcan las jornadas porteñas con máximas de 23°C.",
-              "lede": "El termómetro alcanza los 23°C bajo un sol intenso que exige protección frente a un índice UV muy alto.",
-              "body": "Buenos Aires recibe diciembre con una atmósfera luminosa y despejada, donde las temperaturas se mueven cómodamente entre los 11 y los 23°C. La calidad del aire es óptima, registrando un valor de PM2.5 de 5, ideal para recorrer los espacios verdes de la ciudad a pie. No obstante, el índice UV alcanza un nivel de 9 considerado muy alto, por lo que se recomienda el uso de protección solar adecuada durante las caminatas diurnas. El sol prolonga la tarde hasta su ocaso a las 19:53, regalando crepúsculos dorados sobre las diagonales arboladas y las tradicionales esquinas porteñas.",
-              "source": "saudade desk",
-              "source_date": "2026-12-03"
-            },
-            {
-              "n": "02",
-              "headline": "La agenda cultural de la ciudad celebra el cine internacional y los sabores de Italia.",
-              "lede": "Los ciclos cinematográficos y las muestras gastronómicas ocupan los espacios públicos con propuestas para el reencuentro.",
-              "body": "La actividad cultural porteña ofrece semanas temáticas dedicadas al cine europeo y a la gastronomía italiana, atrayendo a espectadores que buscan propuestas de calidad en salas independientes. Estos encuentros fomentan la charla pausada en las tradicionales veredas de los cafés notables tras las proyecciones o conferencias. Los parques y plazas urbanas se llenan de vegetación en plena floración estacional, ofreciendo sombra fresca bajo los tipas y jacarandás. Es un tiempo de transición apacible antes del receso estival, donde los vecinos disfrutan del ritmo barrial y de la brisa que llega desde el Río de la Plata al atardecer.",
-              "source": "saudade desk",
-              "source_date": "2026-12-03"
-            },
-            {
-              "n": "03",
-              "headline": "El descanso oficial del 2026-12-08 altera el funcionamiento administrativo en la capital.",
-              "lede": "La festividad religiosa de la Inmaculada Concepción genera una pausa en las dependencias públicas y oficinas bancarias.",
-              "body": "Con motivo de la celebración del Día de la Inmaculada Concepción de María el 2026-12-08, las oficinas de la administración pública, los bancos y las instituciones oficiales permanecerán cerradas. Los residentes y visitantes deben tener en cuenta esta pausa obligatoria al planificar trámites o cambios de divisas en la ciudad. El comercio minorista ajustará sus persianas según la costumbre de cada barrio, mientras los espacios recreativos mantendrán sus puertas abiertas para recibir a quienes pasean durante el fin de semana largo. Las calles peatonales adoptan un compás más lento, propicio para la observación urbana sin prisas.",
-              "source": "saudade desk",
-              "source_date": "2026-12-03"
             }
           ]
         }
