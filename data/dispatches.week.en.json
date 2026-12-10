@@ -1,9 +1,101 @@
 {
   "edition": "en",
-  "updated": "2026-12-09T06:00:00+09:00",
+  "updated": "2026-12-10T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2026-12-10T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "SEOUL",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Light rain falls across the city streets.",
+              "lede": "The afternoon air carries 12.3mm of precipitation under heavy grey skies.",
+              "body": "The afternoon air carries 12.3mm of precipitation under heavy grey skies. Temperatures hover between 2 and 5°C as the sun sets early at 17:13. Air quality remains poor today, with PM2.5 readings settling around 16. The currency exchange sits steady at 1 USD to 1319 KRW. Sidewalks in Samcheong-dong slick over with a quiet sheen. Umbrellas bloom dark and identical across every crosswalk. Step inside a neighborhood tea house to let the chill lift from your coat.",
+              "source": "saudade desk",
+              "source_date": "2026-12-10"
+            },
+            {
+              "n": "02",
+              "headline": "Indoor markets offer warmth against the damp.",
+              "lede": "Vendors stack root vegetables high beneath heavy canvas awnings.",
+              "body": "Vendors stack root vegetables high beneath heavy canvas awnings. The damp chill drives locals into the subterranean stalls of Gwangjang Market. Steaming broths provide immediate relief from the 2 to 5°C afternoon. Poor air quality outdoors makes enclosed arcades the preferred route for transit today. Exchange your currency at official booths before heading underground. The 1319 KRW rate to the dollar remains standard across district kiosks. Pause for hot mung bean pancakes while the rain taps overhead.",
+              "source": "saudade desk",
+              "source_date": "2026-12-10"
+            },
+            {
+              "n": "03",
+              "headline": "Evening settles early over the frozen alleys.",
+              "lede": "Night arrives by 17:13 as the light rain continues its steady fall.",
+              "body": "Night arrives by 17:13 as the light rain continues its steady fall. The total precipitation reaches 12.3mm by the end of the evening commute. Street lamps reflect long yellow lines on asphalt dampened by the day's weather. Keep track of the 1319 KRW to 1 USD exchange rate for small transactions. Indoor spaces are warm, though PM2.5 levels at 16 suggest limiting prolonged exertion outside. Quiet corridors in residential districts invite slow, unhurried observation.",
+              "source": "saudade desk",
+              "source_date": "2026-12-10"
+            }
+          ]
+        },
+        {
+          "city": "TOKYO",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Light rain drifts through the quiet eastern neighborhoods.",
+              "lede": "A steady 13mm of precipitation dampens the stone pathways of Yanaka.",
+              "body": "A steady 13mm of precipitation dampens the stone pathways of Yanaka. Temperatures stay narrow between 7 and 8°C as daylight fades quickly. Sunset arrives at 16:27, casting long shadows across residential gates. Air quality is moderate, with PM2.5 levels resting at 19. The financial rate holds at 1 USD to 161 JPY for travelers managing expenses. Step beneath the eaves of local shrines to watch the water bead on ancient cedar wood.",
+              "source": "saudade desk",
+              "source_date": "2026-12-10"
+            },
+            {
+              "n": "02",
+              "headline": "Subway corridors shelter commuters from the damp chill.",
+              "lede": "Platform crowds move with disciplined restraint beneath the streets.",
+              "body": "Platform crowds move with disciplined restraint beneath the streets. The lingering rain outside brings 13mm of total moisture to the asphalt above. Temperatures range from 7 to 8°C, making subterranean passages the preferred walkways. Notice the current conversion rate of 1 USD to 161 JPY at station ticket desks. Moderate air quality with a PM2.5 measure of 19 keeps the city's atmosphere muted. Trains arrive precisely on schedule, matching the steady rhythm of the afternoon.",
+              "source": "saudade desk",
+              "source_date": "2026-12-10"
+            },
+            {
+              "n": "03",
+              "headline": "Early evening arrives as streetlamps ignite in the mist.",
+              "lede": "Darkness claims the skyline by 16:27 over the quiet harbor.",
+              "body": "Darkness claims the skyline by 16:27 over the quiet harbor. The day's 13mm of precipitation slows to a fine mist along the seawall. Temperatures maintain their 7 to 8°C range through the evening hours. Visitors will find the 161 JPY to 1 USD rate posted clearly in district banks. Moderate air quality with PM2.5 at 19 softens distant neon signs. Take shelter in a corner bookstore and let the damp evening pass unnoticed.",
+              "source": "saudade desk",
+              "source_date": "2026-12-10"
+            }
+          ]
+        },
+        {
+          "city": "LISBON",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Clear winter light illuminates the limestone facades.",
+              "lede": "Unbroken sunshine stretches across the riverfront through the afternoon.",
+              "body": "Unbroken sunshine stretches across the riverfront through the afternoon. Temperatures range comfortably between 7 and 14°C under entirely clear skies. Sunset arrives at 17:14, washing the old town in long golden angles. Air quality registers as moderate, with PM2.5 values sitting at 33. Financial transactions reflect the standard 1 USD to 0.92 EUR exchange rate. Cobblestones retain the faint warmth of the midday sun long after the shadows lengthen.",
+              "source": "saudade desk",
+              "source_date": "2026-12-10"
+            },
+            {
+              "n": "02",
+              "headline": "Miradouros offer uninterrupted views across the bright Tagus.",
+              "lede": "The crisp air carries no rain, only the clear light of December.",
+              "body": "The crisp air carries no rain, only the clear light of December. The thermometer reads between 7 and 14°C, requiring a light wool coat in the shade. PM2.5 levels at 33 indicate moderate air quality across the hills. Currency exchange holds steady at 1 USD to 0.92 EUR in local establishments. Sunset will peak precisely at 17:14, turning the river to silver and copper. Pause near the stone parapets to watch the ferry cross toward Cacilhas.",
+              "source": "saudade desk",
+              "source_date": "2026-12-10"
+            },
+            {
+              "n": "03",
+              "headline": "Shadows lengthen slowly across the historic plazas.",
+              "lede": "The clear day concludes with a quiet dusk over the lower districts.",
+              "body": "The clear day concludes with a quiet dusk over the lower districts. Daylight fades by 17:14, leaving the air at a cool 7 to 14°C. Moderate air quality with PM2.5 at 33 keeps the evening atmosphere transparent and calm. The financial conversion rate remains at 1 USD to 0.92 EUR for all daily purchases. Cafes set out wooden chairs on the pavement for those lingering in the late sunshine. Listen to the muffled chime of tram bells echoing through narrow residential lanes.",
+              "source": "saudade desk",
+              "source_date": "2026-12-10"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2026-12-09T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "The Portugal Film Festival prepares to launch live late-night celebrity talk shows via Tribeca. These events bring fresh creative energy to the city's historic venues. With overcast skies and 8 to 14°C temperatures, indoor cultural spaces provide a welcome sanctuary. The moderate air quality index of 20 ensures clear breathing during strolls through Alfama and Baixa. Financial transactions reflect the 1 USD to 0.92 EUR rate as the long holiday weekend approaches.",
               "source": "saudade desk",
               "source_date": "2026-12-04"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-12-03T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "SEOUL",
-          "items": [
-            {
-              "n": "01",
-              "headline": "The winter haze settles over the northern mountains with a grey permanence.",
-              "lede": "Fine dust readings linger at elevated levels, turning the city's silhouettes into muted ink washes.",
-              "body": "The winter haze settles over the northern mountains with a grey permanence, bringing stillness to the outdoor pavilions. Fine dust readings linger at elevated levels, turning the city's silhouettes into muted ink washes. Air quality registers a PM2.5 of 25, prompting many walkers to seek refuge inside the domed book halls of COEX. The atmosphere calls for slower steps and careful attention to indoor tea houses tucked away in Samcheong-dong. Currency exchanges stand at 1 USD to 1327 KRW for travelers sorting their winter spending. Alleyway vendors continue to ladle warm broth from heavy iron cauldrons, offering simple comfort against the chill.",
-              "source": "saudade desk",
-              "source_date": "2026-12-03"
-            },
-            {
-              "n": "02",
-              "headline": "Changdeokgung's secret garden paths crunch beneath crisp, frozen layers of fallen foliage.",
-              "lede": "Bare branches frame the grey December sky as seasonal shifts slow the pace of the capital.",
-              "body": "Changdeokgung's secret garden paths crunch beneath crisp, frozen layers of fallen foliage, revealing the clean lines of Joseon architecture. Bare branches frame the grey December sky as seasonal shifts slow the pace of the capital. Visitors navigating the alleys of Seochon find shelter behind heavy fabric curtains of small ceramic studios. The air carries the distinct scent of dried pine needles and woodsmoke drifting down from Inwangsan. Regular walkers adjust their scarves against the lingering haze while tracing the quiet stone walls of the old fortress. Street lamps flicker on earlier now, casting long shadows across the empty courtyards.",
-              "source": "saudade desk",
-              "source_date": "2026-12-03"
-            },
-            {
-              "n": "03",
-              "headline": "Hanok eaves drip slowly as the midday sun offers a brief thaw to tiled roofs.",
-              "lede": "Quiet courtyards in Bukchon provide a welcome buffer from the persistent city smog outside.",
-              "body": "Hanok eaves drip slowly as the midday sun offers a brief thaw to tiled roofs, catching the light in quiet stillness. Quiet courtyards in Bukchon provide a welcome buffer from the persistent city smog outside, keeping the air inside the timber rooms remarkably serene. Visitors lingering near the traditional gates can hear the distant hum of traffic softened by heavy winter coats. The market stalls in Gwangjang remain packed with diners seeking hot mung bean pancakes and steaming dumplings. Travelers managing their accounts will note the rate sits steady at 1 USD to 1327 KRW across local banks. Evening arrives quickly, wrapping the low-slung neighborhoods in an amber glow.",
-              "source": "saudade desk",
-              "source_date": "2026-12-03"
-            }
-          ]
-        },
-        {
-          "city": "TOKYO",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Odaiba prepares its winter landscape as the new anime sanctuary opens at DiverCity.",
-              "lede": "The waterfront district welcomes massive crowds for grand openings, interactive collabs, and seasonal countdown events.",
-              "body": "Odaiba prepares its winter landscape as the new anime sanctuary opens at DiverCity Tokyo Plaza with massive giveaways and Love Live! collabs. The waterfront district welcomes visitors with fresh cultural installations following the expansive creativity of recent design exhibitions across the capital. Air quality registers a PM2.5 of 35, leaving a hazy outline over the steel trusses of Rainbow Bridge. Travelers exchanging currency will find rates holding at 1 USD to 161 JPY at major terminals. Meanwhile, planners are already finalizing details for the year-end countdown event TOKYO NEW YEAR'S EVE '26/27. The city hums with quiet anticipation as winter illuminations begin to test their circuits along the bay.",
-              "source": "saudade desk",
-              "source_date": "2026-12-03"
-            },
-            {
-              "n": "02",
-              "headline": "Ueno Park's bare Zelkova trees frame the slate sky above quiet morning joggers.",
-              "lede": "The changing season strips the branches bare, turning public plazas into minimalist arrangements of concrete and steel.",
-              "body": "Ueno Park's bare Zelkova trees frame the slate sky above quiet morning joggers, marking the quiet transition into deep December. The changing season strips the branches bare, turning public plazas into minimalist arrangements of concrete and steel. Visitors exploring the grounds can still reflect on the recent cultural momentum of the Final Fantasy 40th Anniversary Exhibition. The air carries a slight haze with a PM2.5 reading of 35, smoothing out the distant silhouettes of museums. Currency exchange desks operate smoothly at 1 USD to 161 JPY for those settling hotel accounts. Pigeons gather thickly around the frozen fountains, waiting for handouts from bundled-up residents.",
-              "source": "saudade desk",
-              "source_date": "2026-12-03"
-            },
-            {
-              "n": "03",
-              "headline": "The Sumida River reflects the early evening lights as the city prepares for winter celebrations.",
-              "lede": "Waterfront walkways offer a sharp, crisp breeze for evening strollers watching the ferries drift past.",
-              "body": "The Sumida River reflects the early evening lights as the city prepares for winter celebrations and major countdowns like TOKYO NEW YEAR'S EVE '26/27. Waterfront walkways offer a sharp, crisp breeze for evening strollers watching the ferries drift past old bridge pylons. The broader metropolitan area balances ongoing seasonal events, from district art installations to the grand opening of Odaiba's new anime sanctuary at DiverCity. Fine dust measurements hover near a PM2.5 of 35, casting a soft veil over the upper floors of skyscrapers. Foreign visitors settling transactions will note the current exchange rate of 1 USD to 161 JPY. Neighborhood bakeries pull warm melon pan from ovens as dusk settles over the low rooftops.",
-              "source": "saudade desk",
-              "source_date": "2026-12-03"
-            }
-          ]
-        },
-        {
-          "city": "LISBON",
-          "items": [
-            {
-              "n": "01",
-              "headline": "The Tagus riverfront catches the pale December light as historic trams climb Graça.",
-              "lede": "Preparations begin for the upcoming Imaculada Conceição holiday, bringing a gentle hush to government offices and banks.",
-              "body": "The Tagus riverfront catches the pale December light as historic trams climb Graça, their wooden panels creaking in the Atlantic wind. Preparations begin for the upcoming Imaculada Conceição holiday on 2026-12-08, bringing a gentle hush to government offices and banks across the capital. Urban neighborhoods are also discussing recent civic milestones, including the announcement of the new Park Hyatt project anchoring a prominent local address. Financial transactions for travelers process smoothly at a steady exchange rate of 1 USD to 0.92 EUR. Cafes in Alfama smell of roasting chestnuts and espresso, drawing locals away from the cooling breeze coming off the estuary. Sidewalk calcada stones remain slick from overnight mist, demanding steady steps from every passerby.",
-              "source": "saudade desk",
-              "source_date": "2026-12-03"
-            },
-            {
-              "n": "02",
-              "headline": "Miradouro de Santa Catarina offers a wide, grey view over container ships heading out to sea.",
-              "lede": "The approaching feast day slows down administrative routines while residential streets enjoy a peaceful lull.",
-              "body": "Miradouro de Santa Catarina offers a wide, grey view over container ships heading out to sea, framed by pine trees and stone parapets. The approaching Imaculada Conceição holiday on 2026-12-08 means residents are finishing postal and banking errands before the scheduled closures. Urban conversations quietly touch upon the expansion of luxury hospitality, noting the latest Park Hyatt signing in the city. Visitors converting funds will find the standard commercial rate resting at 1 USD to 0.92 EUR. Laundry hangs loosely from wrought-iron balconies in Bairro Alto, fluttering softly in the damp air. Pigeons cluster around the stone poet Adamastor, undisturbed by the occasional distant rumble of the 28 tram.",
-              "source": "saudade desk",
-              "source_date": "2026-12-03"
-            },
-            {
-              "n": "03",
-              "headline": "Estrela Garden's towering palms sway gently against an overcast Atlantic sky.",
-              "lede": "Holiday closures approach as the city prepares for a long weekend centered around the Imaculada Conceição observances.",
-              "body": "Estrela Garden's towering palms sway gently against an overcast Atlantic sky, offering a shaded sanctuary from the busy avenues outside. Holiday closures approach as the city prepares for a long weekend centered around the Imaculada Conceição observances on 2026-12-08. Civic life moves at a deliberate pace, occasionally noting urban updates like the upcoming Park Hyatt address slated for the capital. Travelers settling their accounts will apply the prevailing conversion rate of 1 USD to 0.92 EUR. Benches along the duck pond are damp with morning dew, inviting only the most dedicated readers wrapped in heavy wool coats. The basilica dome looms large and stone-grey through the bare branches, anchoring the neighborhood in timeless routine.",
-              "source": "saudade desk",
-              "source_date": "2026-12-03"
             }
           ]
         }
