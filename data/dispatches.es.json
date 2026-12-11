@@ -1,95 +1,95 @@
 {
   "edition": "es",
-  "filed_at": "2026-12-10T06:00:00+09:00",
-  "next_filing": "2026-12-10T21:00:00+00:00",
+  "filed_at": "2026-12-11T06:00:00+09:00",
+  "next_filing": "2026-12-11T21:00:00+00:00",
   "ai_assisted": true,
   "ai_reviewed": true,
   "ai_disclosure": "Grounded in real public data (weather via Open-Meteo, public holidays via Nager.Date) where available, phrased by AI (Gemini) and AI copy-reviewed against the saudade editorial rules. Written for this edition's readers — not translated from English. No human rewrite.",
   "cities": [
     {
-      "city": "Madrid",
+      "city": "MADRID",
       "items": [
         {
           "n": "01",
-          "headline": "La niebla matinal persiste en la capital con temperaturas de -1 a 11°C.",
-          "lede": "El termómetro desciende en las primeras horas y exige abrigo denso en los paseos urbanos.",
-          "body": "La niebla densa cubre los espacios abiertos de Madrid durante las primeras horas del día. Las temperaturas oscilan entre -1 y 11°C, marcando un ambiente típicamente invernal en la meseta. Los paseos por el Parque del Retiro requieren prendas térmicas y calzado adecuado para la humedad. El atardecer llega puntual a las 17:48, acortando las horas de luz natural para la lectura al aire libre. Conviene planificar los trayectos a pie antes de que la bruma nocturna enfríe de nuevo las calles y plazas.",
+          "headline": "El Museo de Historia celebra un siglo con sus fondos fundacionales.",
+          "lede": "La pinacoteca conmemora los 100 años de la exposición El Antiguo Madrid.",
+          "body": "El Museo de Historia de Madrid conmemora sus 100 años de la exposición El Antiguo Madrid.Historia y ciudad con una muestra que revisa la evolución urbana de la capital. Con temperaturas oscilantes entre los -2°C y los 13°C y niebla matinal, la visita interior ofrece un respiro abrigado. El atardecer llega puntual a las 17:48, acortando las horas de luz en la calle. Para los viajeros que cambian moneda, el tipo de cambio oficial se sitúa en 1 USD = 0.92 EUR. Es una ocasión propicia para observar cartografía antigua y planos que explican el trazado actual de las calles madrileñas.",
           "source": "saudade desk",
-          "source_date": "2026-12-10"
+          "source_date": "2026-12-11"
         },
         {
           "n": "02",
-          "headline": "La calidad del aire registra niveles de PM2.5 en 18 en el centro.",
-          "lede": "Los medidores ambientales aconsejan precaución en la movilidad urbana para los colectivos sensibles.",
-          "body": "Las partículas finas PM2.5 se sitúan en 18 en las estaciones de medición de la almendra central. Este registro indica una calidad del aire pobre que aconseja moderar el esfuerzo físico intenso en la vía pública. Los ciclistas habituales optan por rutas secundarias o combinan sus desplazamientos con la red de metro subterráneo. La atmósfera densa retiene los gases de la circulación urbana debido a la inversión térmica matinal. Es preferible elegir las horas centrales del día para transitar por las grandes avenidas de la ciudad.",
+          "headline": "El Parque Santander estrena su nueva iluminación navideña.",
+          "lede": "El hechizo de la Reina del Hielo ilumina las tardes de diciembre en Chamberí.",
+          "body": "El Parque Santander estrena ‘El hechizo de la Reina del Hielo’, su nueva iluminación navideña. Las mañanas frías, con mínimas de -2°C y máximas de 13°C, dan paso a una densa niebla al caer la tarde. Con el sol ocultándose a las 17:48, los paseos vespertinos por los jardines del norte de la ciudad ganan un atractivo visual renovado. La calidad del aire se mantiene en niveles moderados, con un registro de PM2.5 de 14. Se recomienda caminar con calzado cómodo y abrigo de lana mientras se recorren las instalaciones lumínicas preparadas para estas semanas previas a las festividades de invierno.",
           "source": "saudade desk",
-          "source_date": "2026-12-10"
+          "source_date": "2026-12-11"
         },
         {
           "n": "03",
-          "headline": "El tipo de cambio oficial se sitúa en 1 USD equivalente a 0.92 EUR.",
-          "lede": "Las transacciones internacionales reflejan esta cotización en los mercados financieros de la zona euro.",
-          "body": "La cotización monetaria establece que 1 USD equivale a 0.92 EUR en las operaciones de cambio actuales. Esta proporción influye en el presupuesto de los viajeros procedentes de Norteamérica que visitan los comercios tradicionales madrileños. Las librerías de viejo y los cafés históricos mantienen sus tarifas habituales pese a las fluctuaciones de divisa. Conviene revisar las comisiones bancarias antes de realizar pagos con tarjeta en los mercados municipales. Los cajeros automáticos operan con normalidad bajo el tipo de cambio fijado para la jornada.",
+          "headline": "Las oficinas públicas cerrarán por el festivo de Navidad.",
+          "lede": "La festividad del 25 de diciembre modificará los horarios administrativos habituales.",
+          "body": "De cara al próximo festivo de Navidad el 2026-12-25, los viajeros deben prever el cierre temporal de oficinas gubernamentales, bancos y sucursales postales en todo el municipio. La atmósfera urbana se adentra en el invierno con aire moderado, marcado por un valor de PM2.5 de 14 y una persistente niebla matutina. Las temperaturas se mueven entre los -2°C y los 13°C, obligando a usar prendas térmicas durante los trayectos a pie. Quienes necesiten realizar gestiones financieras o administrativas deben resolverlas con antelación, dado que la actividad institucional se reducirá al mínimo durante las jornadas festivas que se avecinan en el calendario.",
           "source": "saudade desk",
-          "source_date": "2026-12-10"
+          "source_date": "2026-12-11"
         }
       ]
     },
     {
-      "city": "Barcelona",
+      "city": "BARCELONA",
       "items": [
         {
           "n": "01",
-          "headline": "Barcelona registra cielos parcialmente nublados con temperaturas entre 9 y 14°C.",
-          "lede": "El clima mediterráneo ofrece una tregua templada ideal para caminar sin prisa por el frente marítimo.",
-          "body": "El litoral barcelonés amanece con nubes dispersas y un ambiente fresco que oscila entre los 9 y 14°C. La nubosidad parcial suaviza la luz sobre los espigones y los paseos marítimos del Poblenou. El poniente deja una tarde tranquila con ocaso previsto a las 17:21 frente al puerto. Los cafés con terraza mantienen mantas ligeras para los clientes que prefieren la lectura exterior. Es un momento propicio para recorrer los jardines históricos sin la masificación de los meses estivales.",
+          "headline": "El Festival de la Infancia regresa con más de 40 propuestas.",
+          "lede": "Fira de Barcelona acoge actividades lúdicas y educativas para los más jóvenes.",
+          "body": "El Festival de la Infancia vuelve con más de 40 actividades destinadas al público familiar durante este periodo invernal. Bajo un cielo completamente overcast y temperaturas que oscilan entre los 9°C y los 16°C, la ciudad mantiene una atmósfera templada junto al mar. La calidad del aire es moderada, con un índice PM2.5 de 6 que favorece los desplazamientos a pie por los recintos feriales. Con el ocaso fijado a las 17:21, las tardes invitan a resguardarse en espacios culturales cerrados. El tipo de cambio actual se mantiene estable en 1 USD = 0.92 EUR para los visitantes internacionales que lleguen a Cataluña.",
           "source": "saudade desk",
-          "source_date": "2026-12-10"
+          "source_date": "2026-12-11"
         },
         {
           "n": "02",
-          "headline": "El índice PM2.5 marca 17 con calidad de aire moderada en los barrios.",
-          "lede": "Las mediciones atmosféricas muestran estabilidad en los distritos colindantes con las rondas de circunvalación.",
-          "body": "Los registros de calidad del aire sitúan el PM2.5 en 17, un valor considerado moderado para la capital catalana. La brisa marina ayuda a dispersar los contaminantes acumulados durante las horas punta de tráfico rodado. Los peatones que cruzan el Eixample apenas perciben restricciones en su deambular cotidiano por las aceras anchas. Las zonas verdes urbanas actúan como pequeños pulmones que equilibran el entorno metropolitano. Conviene disfrutar de los parques públicos con la tranquilidad de una atmósfera estable y sin sobresaltos.",
+          "headline": "La literatura de la diáspora se cita en Barcelona.",
+          "lede": "La librería La Malinche acoge un festival literario de carácter internacional.",
+          "body": "La librería La Malinche celebra en Barcelona el primer Festival de Literatura de la Diáspora, un encuentro de voces y editoriales independientes. La jornada transcurre bajo nubes persistentes y un termómetro que marca entre 9°C y 16°C. El atardecer a las 17:21 marca el cierre de los comercios de proximidad en el Eixample. La calidad del aire es buena, con un nivel de PM2.5 de 6, ideal para caminar sin prisas entre librerías y cafés históricos. Para los viajeros procedentes de fuera de la eurozona, el cambio monetario se sitúa en 1 USD = 0.92 EUR, facilitando la adquisición de volúmenes y publicaciones de autor.",
           "source": "saudade desk",
-          "source_date": "2026-12-10"
+          "source_date": "2026-12-11"
         },
         {
           "n": "03",
-          "headline": "La paridad monetaria opera a 1 USD por cada 0.92 EUR en ventanilla.",
-          "lede": "Los visitantes extranjeros calculan sus gastos cotidianos bajo este valor de referencia europeo.",
-          "body": "El cambio de moneda mantiene la proporción de 1 USD igual a 0.92 EUR en las oficinas financieras locales. Esta estabilidad favorece la adquisición de libros, entradas para museos y artesanía en el Barrio Gótico. Los mercados de abastos aceptan pagos electrónicos adaptados automáticamente a esta tasa internacional. Los viajeros pueden planificar sus compras con previsión en los establecimientos adheridos al sistema de devolución de impuestos. Las entidades bancarias operan con su horario habitual en toda la red urbana.",
+          "headline": "Aviso de cierres por la festividad de Navidad en la ciudad.",
+          "lede": "La administración local recuerda los festivos oficiales de finales de mes.",
+          "body": "Ante la llegada de Navidad el 2026-12-25, las dependencias oficiales, oficinas bancarias y servicios postales permanecerán cerrados en toda Barcelona. Las condiciones meteorológicas actuales presentan cielos cubiertos, con temperaturas templadas entre 9°C y 16°C y una atmósfera limpia gracias a un PM2.5 de 6. El sol se oculta temprano, a las 17:21, acortando las horas de luz natural para cualquier trámite exterior. Se aconseja a los residentes temporales planificar cualquier diligencia bancaria antes de las jornadas festivas oficiales para evitar contratiempos durante su estancia en la capital catalana.",
           "source": "saudade desk",
-          "source_date": "2026-12-10"
+          "source_date": "2026-12-11"
         }
       ]
     },
     {
-      "city": "Buenos Aires",
+      "city": "BUENOS AIRES",
       "items": [
         {
           "n": "01",
-          "headline": "Tormentas y 16mm de precipitación marcan la jornada porteña con 17 a 28°C.",
-          "lede": "El calor húmedo cede temporalmente ante el paso de chaparrones intensos en los barrios del sur.",
-          "body": "La atmósfera porteña se agita con un registro de 16mm de precipitación y tormentas aisladas durante el día. Los termómetros se mueven entre los 17 y 28°C, configurando un escenario de humedad elevada típica de diciembre. El agua de lluvia limpia las veredas de baldosa calcárea en San Telmo y en el barrio de Palermo. Conviene llevar paraguas resistente y calzado impermeable para sortear los charcos en las esquinas sin semáforo. La caída del sol a las 19:59 devuelve una luz plomiza sobre las cúpulas de la Avenida de Mayo.",
+          "headline": "El arte queer toma las sedes culturales porteñas.",
+          "lede": "Comienza el Festival Internacional de Arte Queer 2026 con una amplia programación.",
+          "body": "El Festival Internacional de Arte Queer (FAQ) 2026 en Buenos Aires despliega su programación por diversas salas y centros culturales de la ciudad. Con una temperatura cálida de 20°C a 24°C bajo un cielo overcast, el ambiente resulta propicio para recorrer las distintas sedes. El índice UV alcanza un nivel de 9, considerado muy alto, por lo que se recomienda usar protección solar adecuada durante los traslados diurnos. La calidad del aire es fair, registrando un valor de PM2.5 de 6. El atardecer se retrasa hasta las 19:59, regalando largas horas de luz crepuscular en los barrios tradicionales.",
           "source": "saudade desk",
-          "source_date": "2026-12-10"
+          "source_date": "2026-12-11"
         },
         {
           "n": "02",
-          "headline": "El índice UV alcanza el nivel 9 muy alto bajo la nubosidad.",
-          "lede": "Los especialistas recuerdan la necesidad de proteger la piel ante la radiación solar filtrada.",
-          "body": "A pesar de la inestabilidad climática, el índice UV se eleva hasta el nivel 9, considerado muy alto para la región. Las nubes de tormenta no impiden el paso de la radiación ultravioleta en los momentos de claridad intermitente. Los caminantes que recorren los Bosques de Palermo deben extremar las precauciones si deciden sentarse al aire libre. Las farmacias del barrio atienden consultas sobre protectores solares adecuados para esta época estival. Es prudente buscar la sombra de los ombúes centenarios durante las horas de mayor insolación.",
+          "headline": "El Hipódromo de Palermo acoge una nueva edición del Festival La Porteña.",
+          "lede": "La música y la gastronomía se combinan en los espacios abiertos del predio.",
+          "body": "El Festival La Porteña en Hipódromo de Palermo convoca al público en una de las zonas verdes más emblemáticas de la ciudad. El clima se mantiene templado y nublado, con registros que van desde los 20°C hasta los 24°C. Debido al índice UV de 9, muy alto, es indispensable extremar los cuidados en exteriores a pesar de la cobertura nubosa. La calidad del aire se mantiene en niveles fair con un PM2.5 de 6. La puesta de sol ocurre tarde, a las 19:59, permitiendo disfrutar de actividades al aire libre hasta entrada la noche porteña sin necesidad de abrigos pesados.",
           "source": "saudade desk",
-          "source_date": "2026-12-10"
+          "source_date": "2026-12-11"
         },
         {
           "n": "03",
-          "headline": "La calidad del aire se mantiene en niveles de PM2.5 en 2.",
-          "lede": "Los vientos y la lluvia garantizan una atmósfera limpia y despejada de partículas contaminantes.",
-          "body": "El nivel de PM2.5 se sitúa en 2, reflejando una calidad del aire excelente en toda la geografía urbana. Las tormentas recientes han barrido el polvo en suspensión, dejando un horizonte diáfano hacia el Río de la Plata. Los corredores matutinos aprovechan los espacios verdes sin rastro de polución en el ambiente. Las librerías de la Avenida Corrientes abren sus puertas con el aroma fresco que deja la lluvia en la calle. Es un día óptimo para observar la arquitectura de la ciudad con total nitidez visual.",
+          "headline": "Cierres administrativos previstos para las fiestas navideñas.",
+          "lede": "Las oficinas públicas y entidades bancarias suspenderán atención el 25 de diciembre.",
+          "body": "Con motivo de la celebración de Navidad el 2026-12-25, las oficinas gubernamentales, bancos y dependencias postales de Buenos Aires suspenderán su actividad habitual. Las condiciones meteorológicas actuales muestran un cielo overcast con temperaturas que se mueven entre los 20°C y los 24°C. El índice UV se sitúa en un nivel de 9, muy alto, mientras que la calidad del aire permanece fair con un PM2.5 de 6. El sol se despide a las 19:59, dejando una noche cálida. Se recomienda resolver trámites bancarios con suficiente antelación ante el inminente cese de servicios administrativos por el descanso festivo.",
           "source": "saudade desk",
-          "source_date": "2026-12-10"
+          "source_date": "2026-12-11"
         }
       ]
     }
