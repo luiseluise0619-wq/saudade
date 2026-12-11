@@ -1,9 +1,101 @@
 {
   "edition": "pt",
-  "updated": "2026-12-10T06:00:00+09:00",
+  "updated": "2026-12-11T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2026-12-11T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "Lisboa",
+          "items": [
+            {
+              "n": "01",
+              "headline": "A luz amacia-se sobre o rio enquanto o termómetro desce.",
+              "lede": "Entre os 6 e os 15°C de dezembro, a cidade pede agasalho e passos firmes pela ribeira.",
+              "body": "As tardes de dezembro trazem uma claridade difusa que convir a longas caminhadas pela baixa. Com temperaturas oscilando entre os 6 e os 15°C e o pôr do sol marcado para as 17:15, a atmosfera torna-se propícia para desfrutar do espaço público sem pressas. A qualidade do ar regista níveis moderados, com PM2.5 a 25, mantendo o céu parcialmente nublado mas limpo o suficiente para observar o Tejo. Nas ruas, o câmbio oficial fixa-se em 1 USD para 0.92 EUR, facilitando as trocas comerciais quotidianas para quem chega de fora. O espírito cultural continua vivo, ecoando o recente sucesso do Tribeca Festival Lisboa, onde a sétima arte encontrou palco e debate na capital, antecipando o futuro Festival Django Portugal que regressará em maio.",
+              "source": "saudade desk",
+              "source_date": "2026-12-11"
+            },
+            {
+              "n": "02",
+              "headline": "O reflexo do cinema prolonga-se para além dos ecrãs.",
+              "lede": "A cidade debateu o futuro artístico e prepara agora as festividades de fim de ano.",
+              "body": "A reverberação cultural do Tribeca Festival Lisboa ainda se faz sentir nos cafés e salas de espetáculo da cidade, onde recentemente se discutiram os limites da criação artística e o papel da tecnologia. Enquanto a programação cultural se reorganiza para o próximo ano — incluindo o regresso anunciado do Festival Django Portugal a Lisboa e Coimbra —, o quotidiano avança com serenidade. O câmbio de 1 USD para 0.92 EUR mantém-se estável para transações correntes. Com o Natal de 2026-12-25 a aproximar-se, os serviços públicos e bancários começam a afixar os avisos de encerramento habitual para a quadra festiva. É o momento ideal para tratar de burocracias pendentes antes que a cidade abrande o ritmo e mergulhe no silêncio das celebrações familiares.",
+              "source": "saudade desk",
+              "source_date": "2026-12-25"
+            },
+            {
+              "n": "03",
+              "headline": "O ar fresco da tarde convida a cruzar os jardins ribeirinhos.",
+              "lede": "Com qualidade moderada e céu nublado, a cidade respira o ritmo lento do inverno.",
+              "body": "Caminhar pelos jardins e praças da capital exige apenas um casaco leve para contrariar os 15°C máximos do dia. A temperatura mínima de 6°C pela manhã cede lugar a um período de sol tímidas antes do ocaso às 17:15. A qualidade do ar apresenta valores moderados de PM2.5 a 25, assegurando passeios agradáveis junto ao rio. A taxa de câmbio de 1 USD para 0.92 EUR permanece inalterada nas casas de câmbio locais. Enquanto a cidade assimila o eco do Tribeca Festival Lisboa e aguarda a chegada do Natal a 2026-12-25, os residentes aproveitam a calmaria para redescobrir recantos urbanos e planear o calendário cultural que se avizinha para a próxima primavera.",
+              "source": "saudade desk",
+              "source_date": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "city": "Porto",
+          "items": [
+            {
+              "n": "01",
+              "headline": "A Invicta revela-se sob um céu limpo e manhãs frias.",
+              "lede": "Com mínimas de 4°C, o rio Douro amanhece envolto numa névoa passageira.",
+              "body": "O Porto acorda sob uma atmosfera cristalina e principalmente clara, onde o termómetro oscila entre os 4 e os 15°C. A qualidade do ar mantém-se em níveis moderados, registando PM2.5 a 17, o que favorece as caminhadas matinais pelas margens do Douro antes do pôr do sol às 17:05. A taxa de câmbio oficial encontra-se nos 0.92 EUR por 1 USD, facilitando o comércio local e a circulação de visitantes. Nos bairros, o espaço público renova-se com a promessa de um novo parque infantil desenhado com a participação comunitária, enquanto o Museu Nacional da Imprensa reabre portas após 4 anos de interrupção. A cidade equilibra a recuperação do seu património cultural com a preparação tranquila para o Natal de 2026-12-25.",
+              "source": "saudade desk",
+              "source_date": "2026-12-11"
+            },
+            {
+              "n": "02",
+              "headline": "A reabertura de espaços históricos devolve memórias à cidade.",
+              "lede": "O Museu Nacional da Imprensa volta a receber visitantes após 4 anos de fecho.",
+              "body": "A vida cultural portuense ganha novo fôlego com a muito esperada reabertura do Museu Nacional da Imprensa, consolidando quatro anos de ausência dos circuitos regulares da cidade. Paralelamente, as atenções viram-se para a exposição temporária dedicada a João Pinto e os seus 50 anos de ligação ao FC Porto, atraindo entusiastas e curiosos. Com o câmbio fixado em 1 USD para 0.92 EUR e o termómetro a descer até aos 4°C nas horas mais frescas, os residentes procuram o abrigo de espaços cobertos. As ruas mantêm-se limpas e calmas sob o céu limpo, enquanto se aproxima o Natal de 2026-12-25. É prudente antecipar o encerramento de repartições públicas e serviços bancários previstos para os dias festivos que se avizinham.",
+              "source": "saudade desk",
+              "source_date": "2026-12-25"
+            },
+            {
+              "n": "03",
+              "headline": "Os espaços infantis e as exposições redesenham o quotidiano urbano.",
+              "lede": "A participação cidadã molda os novos recantos verdes da cidade.",
+              "body": "O desenho urbano do Porto continua a evoluir através de iniciativas participativas, destacando-se o novo parque infantil concebido com o contributo direto dos moradores. Sob um céu principalmente claro e temperaturas entre os 4 e os 15°C, as famílias ocupam os jardins locais para aproveitar as últimas horas de luz antes das 17:05. A qualidade do ar permanece estável com PM2.5 em 17, e o câmbio de 1 USD para 0.92 EUR apoia as trocas comerciais. Com o Natal de 2026-12-25 a apenas duas semanas de distância, os preparativos festivos misturam-se com eventos como a mostra temporária de João Pinto e o eco das recentes exibições ligadas ao cinema nacional. A cidade respira um ritmo ponderado e acolhedor.",
+              "source": "saudade desk",
+              "source_date": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "city": "Sintra",
+          "items": [
+            {
+              "n": "01",
+              "headline": "A serra abriga-se na neblina suave de dezembro.",
+              "lede": "Entre os 7 e os 14°C, a vila histórica recupera o silêncio das suas ruas.",
+              "body": "A atmosfera serrana de Sintra reveste-se de uma serenidade própria do inverno, com temperaturas a variarem entre os 7 e os 14°C sob um céu parcialmente nublado. A qualidade do ar regista parâmetros moderados, com PM2.5 a 18, garantindo um ambiente puro para quem percorre os trilhos e os jardins românticos. O pôr do sol ocorre pontualmente às 17:15, antecipando noites frias. A taxa de câmbio de 1 USD para 0.92 EUR mantém-se estável para os visitantes estrangeiros que exploram o comércio tradicional. A agenda cultural destaca o festival literário e cultural MOSAICO 2026 na Tapada das Mercês, bem como o encontro desportivo Sintra FestGym, unindo clubes e atletas locais num espírito comunitário e pacífico.",
+              "source": "saudade desk",
+              "source_date": "2026-12-11"
+            },
+            {
+              "n": "02",
+              "headline": "A cultura e o desporto animam os recantos da Tapada das Mercês.",
+              "lede": "O festival MOSAICO 2026 e o Sintra FestGym trazem movimento à comunidade.",
+              "body": "A vida comunitária de Sintra encontra expressão em iniciativas diversificadas, desde o festival literário e cultural MOSAICO 2026 na Tapada das Mercês até ao evento Sintra FestGym, que reúne atletas e clubes do concelho. Com o termómetro a oscilar entre os 7 e os 14°C e o câmbio a situar-se em 1 USD para 0.92 EUR, a vila prepara-se para a chegada iminente do Natal de 2026-12-25. Os serviços administrativos, postos de atendimento e instituições bancárias já informam sobre os cortes de horário habituais para a quadra festiva. Recomenda-se aos residentes que concluam trâmites burocráticos e levantamentos postais com antecedência, aproveitando o céu parcialmente nublado e a qualidade do ar moderada para passeios tranquilos.",
+              "source": "saudade desk",
+              "source_date": "2026-12-25"
+            },
+            {
+              "n": "03",
+              "headline": "O ritmo da vila abranda à medida que a noite se adianta.",
+              "lede": "Com o ocaso às 17:15, a serra recolhe-se na penumbra fria de dezembro.",
+              "body": "As tardes curtas de dezembro convidam a recolher nos cafés históricos da vila logo após o pôr do sol às 17:15. A temperatura, variando entre os 7 e os 14°C, exige agasalho mas convida a caminhadas atentas pela vila e arredores. A qualidade do ar fixa-se em níveis moderados, com PM2.5 a 18, refletindo a tranquilidade ambiental da serra. O câmbio oficial permanece nos 0.92 EUR por 1 USD. Enquanto o festival MOSAICO 2026 e o Sintra FestGym encerram o ciclo de eventos do ano, a comunidade volta a sua atenção para o Natal de 2026-12-25. Sintra mantém o seu passo pausado, oferecendo ao visitante um refúgio de contemplação longe do bulício urbano.",
+              "source": "saudade desk",
+              "source_date": "2026-12-11"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2026-12-10T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "A proximidade do dia 8 de dezembro traz o feriado da Imaculada Conceição. Os serviços públicos e secretarias locais suspendem o expediente. Os visitantes devem confirmar os horários monumentais. A vila abriga-se para um fim de semana prolongado e tranquilo. O descanso impõe-se nas encostas verdejantes.",
               "source": "saudade desk",
               "source_date": "2026-12-05"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-12-04T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "LISBOA",
-          "items": [
-            {
-              "n": "01",
-              "headline": "O termómetro marca 8 a 14 graus sob céu encoberto na capital.",
-              "lede": "A tarde abranda cedo com o sol a descer às 17:15. O casaco de lã volta a ser indispensável nas ruas.",
-              "body": "A atmosfera lisboeta pede agasalho firme nestes dias de dezembro. Os termómetros oscilam entre os 8 e os 14 graus, num registo tipicamente invernal que convida a passeios lentos pela baixa. Com o sol a desaparecer pelas 17:15, a luz amarela da cidade ganha um tom melancólico e repousado. Para quem chega de fora, a taxa de câmbio fixa-se em 1 USD para 0.92 EUR. É o momento ideal para procurar abrigo nas livrarias tradicionais ou saborear uma bica bem quente enquanto a cidade se prepara para as celebrações que se avizinham.",
-              "source": "saudade desk",
-              "source_date": "2026-12-04"
-            },
-            {
-              "n": "02",
-              "headline": "O Elefante Branco reabre as portas como clube privado na cidade.",
-              "lede": "A agenda cultural traz ainda o festival de forró e o Lisboa Wines Festival.",
-              "body": "A vida cultural de Lisboa diversifica-se esta semana com propostas para todos os ritmos. O histórico espaço noturno Elefante Branco reabre hoje como clube privado, devolvendo à noite lisboeta uma referência antiga. Em paralelo, a cidade acolhe o festival de forró, concertos de Chico Chico e uma festa dedicada à obra de Djavan. Os apreciadores de vinho encontram o seu reduto no Lisboa Wines Festival, enquanto o Festival Olhares do Mediterrâneo – Women Film Festival continua a celebrar o cinema no feminino. É uma agenda rica que contrasta agradavelmente com a calma cinzenta dos dias frios.",
-              "source": "saudade desk",
-              "source_date": "2026-12-04"
-            },
-            {
-              "n": "03",
-              "headline": "A Imaculada Conceição traz encerramentos na próxima segunda-feira.",
-              "lede": "O feriado de 2026-12-08 altera o ritmo habitual dos serviços e repartições públicas.",
-              "body": "Os viajantes e residentes devem acautelar os afazeres práticos para o início da próxima semana. A 2026-12-08 celebra-se o feriado da Imaculada Conceição, data que impõe o encerramento de repartições públicas, bancos e serviços administrativos em toda a cidade. Os postos de correio param e o comércio tradicional ajusta os horários, privilegiando o descanso ou aberturas limitadas. É um excelente pretexto para abandonar a urgência burocrática e dedicar o fim de semana prolongado a longas caminhadas pelos miradouros vazios, observando o Tejo plácido sob o céu de inverno.",
-              "source": "saudade desk",
-              "source_date": "2026-12-04"
-            }
-          ]
-        },
-        {
-          "city": "PORTO",
-          "items": [
-            {
-              "n": "01",
-              "headline": "O ar da Invicta regista temperaturas entre 7 e 15 graus.",
-              "lede": "O céu permanece encoberto e a noite chega cedo, com o sol posto às 17:05.",
-              "body": "No Porto, o mês de dezembro instala-se com uma serenidade agreste. Os termómetros marcam entre 7 e 15 graus, acompanhados por um céu persistentemente encoberto que suaviza as cores graníticas da ribeira. A qualidade do ar apresenta-se em níveis moderados, registando um valor de PM2.5 de 17, o que convida a respirar fundo junto à foz do Douro. A conversão cambial mantém-se estável nos 1 USD para 0.92 EUR para os visitantes estrangeiros. Com o sol a extinguir-se às 17:05, as ruas iluminam-se cedo, criando uma atmosfera intimista nas pontes e ruelas da cidade.",
-              "source": "saudade desk",
-              "source_date": "2026-12-04"
-            },
-            {
-              "n": "02",
-              "headline": "O Museu do FC Porto acolhe a exposição de João Pinto.",
-              "lede": "A programação antecipa já o futuro com o anúncio do Festival Porta-Jazz.",
-              "body": "A agenda cultural portuense equilibra memória e antecipação. No Museu do FC Porto, a exposição dedicada aos 50 anos de percurso de João Pinto continua a atrair curiosos e adeptos da história local. Olhando para a frente, a organização já confirmou o regresso do prestigiado Festival Porta-Jazz para fevereiro de 2027, garantindo a vitalidade musical da Baixa. Quem procura escapadas breves fora da cidade pode também anotar o Festival do Bacalhau, Azeite e Broa em Porto de Mós. São marcos que revelam a constância cultural da região norte, longe das grandes correrias turísticas.",
-              "source": "saudade desk",
-              "source_date": "2026-12-04"
-            },
-            {
-              "n": "03",
-              "headline": "Os serviços param na próxima segunda-feira devido ao feriado.",
-              "lede": "O dia 2026-12-08 marca a pausa oficial da Imaculada Conceição na cidade.",
-              "body": "A chegada do feriado da Imaculada Conceição a 2026-12-08 exige alguma antecipação logística por parte de quem habita ou visita o Porto. Os balcões bancários, os serviços da administração pública e as conservatórias fecham portas, suspendendo o expediente habitual. Os correios também cumprem a interrupção dominical alargada ao feriado. É o momento perfeito para desacelerar o passo, cruzar a ponte Luís I a pé sem pressas e procurar um café quente onde se possa ver a neblina matinal dissipar-se lentamente sobre as margens do rio.",
-              "source": "saudade desk",
-              "source_date": "2026-12-04"
-            }
-          ]
-        },
-        {
-          "city": "SINTRA",
-          "items": [
-            {
-              "n": "01",
-              "headline": "A serra abriga-se sob 8 a 14 graus de temperatura invernal.",
-              "lede": "A humidade da serra intensifica-se com o céu encoberto e a noite às 17:15.",
-              "body": "Na serra de Sintra, o frio húmido molda a paisagem com subtileza. A temperatura oscila entre 8 e 14 graus, sob um céu densamente encoberto que parece fundir-se com a folhagem dos jardins seculares. A qualidade do ar mantém-se limpa e moderada, registando PM2.5 de 16, ideal para longas caminhadas pelas veredas arborizadas. A taxa de câmbio converte-se nos standard 1 USD para 0.92 EUR. Com o sol a recolher-se às 17:15, a atmosfera mística da serra ganha contornos de conto de fadas, convidando ao recolhimento nas antigas vilas e palácios.",
-              "source": "saudade desk",
-              "source_date": "2026-12-04"
-            },
-            {
-              "n": "02",
-              "headline": "Os monumentos da Parques de Sintra são gratuitos para menores de 18 anos.",
-              "lede": "O mercado Sintra Mágica e os concertos junto ao palácio marcam a quadra.",
-              "body": "A vila veste-se de festa com iniciativas pensadas para residentes e visitantes. A principal novidade institucional é a entrada gratuita nos monumentos da Parques de Sintra para menores de 18 anos, facilitando o acesso ao património familiar. Na praça, o novo mercado de Natal Sintra Mágica oferece entrada livre, contando com atrações pagas como a roda gigante e o bosque de gelo para patinagem. Em simultâneo, a programação natalícia traz concertos gratuitos mesmo à porta do palácio nacional. É uma excelente oportunidade para redescobrir os recantos históricos ao som de música clássica e coral.",
-              "source": "saudade desk",
-              "source_date": "2026-12-04"
-            },
-            {
-              "n": "03",
-              "headline": "O feriado de 2026-12-08 altera o funcionamento dos serviços na vila.",
-              "lede": "A Imaculada Conceição suspende a atividade burocrática na próxima segunda-feira.",
-              "body": "Com a aproximação do feriado de 2026-12-08 dedicado à Imaculada Conceição, a atividade institucional em Sintra suspende-se temporariamente. Os serviços municipais, as agências bancárias e os balcões de atendimento fecham na próxima segunda-feira, retomando a normalidade apenas no dia seguinte. O comércio local mantém-se ativo para receber os visitantes dos mercados festivos, mas os correios e repartições param. Aconselha-se a resolução de pendências financeiras e administrativas ainda antes do fim de semana, garantindo assim dias inteiros de total liberdade para explorar a serra.",
-              "source": "saudade desk",
-              "source_date": "2026-12-04"
             }
           ]
         }
