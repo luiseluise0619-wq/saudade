@@ -1,9 +1,101 @@
 {
   "edition": "es",
-  "updated": "2026-12-12T06:00:00+09:00",
+  "updated": "2026-12-13T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2026-12-13T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "Madrid",
+          "items": [
+            {
+              "n": "01",
+              "headline": "El Parque Santander estrena su paisaje navideño con un túnel de hielo accesible.",
+              "lede": "La transformación lumínica de este espacio público ofrece un recorrido gratuito sin alterar el ritmo cotidiano del barrio.",
+              "body": "El Parque Santander se ha transformado en un paisaje navideño iluminado que incluye un túnel de hielo accesible para todos los visitantes con entrada gratuita. Esta iniciativa redibuja el espacio público del distrito de Chamberí durante las tardes de diciembre. Con una temperatura oscilante entre 0 y 12°C y la habitual niebla madrileña que desciende antes del atardecer a las 17:48, el paseo nocturno requiere abrigo ligero pero constante. Los residentes locales aprovechan las horas previas al anochecer para caminar entre las instalaciones lumínicas sin aglomeraciones excesivas. Es un recordatorio de cómo los parques urbanos modifican su perfil estacional para ofrecer refugio visual a los transeúntes pausados. La intervención respeta los caminos habituales de los corredores y de quienes buscan silencio en medio de la ciudad.",
+              "source": "saudade desk",
+              "source_date": "2026-12-13"
+            },
+            {
+              "n": "02",
+              "headline": "Los Teatros del Canal acogen el festival Madrid en Danza.",
+              "lede": "La programación escénica contemporánea ocupa las salas de la capital mientras el frío invernal consolida las tardes de interior.",
+              "body": "Los Teatros del Canal albergan una nueva edición del festival Madrid en Danza, consolidando la agenda cultural de diciembre con propuestas coreográficas internacionales y locales. Esta cita artística coincide con los actos conmemorativos de los 100 años de la exposición El Antiguo Madrid en el Museo de Historia, que repasa la evolución urbana a través de fondos históricos. Para los viajeros que gestionan divisas extranjeras, el tipo de cambio oficial se mantiene estable en 1 USD frente a 0.92 EUR. Conviene recordar que las próximas festividades de Navidad el 2026-12-25 y el Feast of Saint Stephen el 2026-12-26 traerán los habituales cierres en oficinas administrativas y bancos. Las salas de exhibición y los teatros ajustarán sus horarios particulares durante esos días señalados, por lo que se recomienda consultar las taquillas con antelación.",
+              "source": "saudade desk",
+              "source_date": "2026-12-13"
+            },
+            {
+              "n": "03",
+              "headline": "La niebla invernal cubre los paseos urbanos al caer la tarde.",
+              "lede": "El termómetro desciende hasta los 0°C y la atmósfera matinal exige precaución en los desplazamientos a pie.",
+              "body": "Las mañanas de diciembre en la capital se caracterizan por una marcada bajada térmica que sitúa las mínimas en 0°C, mientras las máximas apenas alcanzan los 12°C. La niebla persistente reduce la visibilidad en plazas y bulevares, otorgando a la arquitectura histórica una pausa visual melancólica. Con el sol poniéndose de manera temprana a las 17:48, los cafés de barrio recuperan su papel como lugares de resguardo y lectura pausada. Los visitantes extranjeros observan que el tipo de cambio monetario se sitúa en 1 USD por cada 0.92 EUR al realizar transacciones cotidianas. La ciudad avanza hacia las festividades de Navidad el 2026-12-25 y el Feast of Saint Stephen el 2026-12-26, jornadas en las que el comercio tradicional y los servicios públicos reducirán drásticamente su actividad habitual.",
+              "source": "saudade desk",
+              "source_date": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "city": "Barcelona",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Las universidades que construyeron Barcelona exponen siete siglos de historia.",
+              "lede": "Una muestra imprescindible recorre el legado arquitectónico de la ciudad con obras firmadas por Gaudí, Bofill y Rogent.",
+              "body": "Una ambiciosa exposición instalada en la ciudad repasa siete siglos de historia a través de las universidades que construyeron Barcelona, reuniendo planos y maquetas originales. El itinerario incluye obras fundamentales firmadas por Antoni Gaudí, Ricardo Bofill y Elies Rogent, ofreciendo una perspectiva académica y estética del urbanismo catalán. En el ámbito financiero, el tipo de cambio para los viajeros internacionales se mantiene en 1 USD equivalente a 0.92 EUR. Esta propuesta cultural dialoga con el Festival de la Infància, donde la figura de Gaudí también ejerce como protagonista para los más jóvenes mediante talleres y actividades didácticas. Los residentes locales recuerdan que las próximas jornadas festivas de Navidad el 2026-12-25 y el Feast of Saint Stephen el 2026-12-26 modificarán los horarios comerciales habituales en toda la comunidad autónoma.",
+              "source": "saudade desk",
+              "source_date": "2026-12-13"
+            },
+            {
+              "n": "02",
+              "headline": "Una librería independiente abre un espacio dedicado a las voces de la diáspora.",
+              "lede": "El tejido cultural barcelonista suma un nuevo punto de encuentro literario para reflexionar sobre la movilidad y el exilio.",
+              "body": "Un establecimiento librero de la capital catalana ha inaugurado un festival temático centrado en las voces de la diáspora y la literatura de migraciones. Esta iniciativa fomenta el debate pausado en torno a la identidad, la lengua y el desplazamiento a través de lecturas públicas y presentaciones de editoriales independientes. La actividad cultural de la ciudad se complementa estos días con exposiciones históricas sobre el patrimonio universitario, donde el arquitecto Antoni Gaudí comparte protagonismo con otros creadores emblemáticos de los últimos siglos. Para quienes visitan la ciudad desde el extranjero, el tipo de cambio oficial permanece en 1 USD por 0.92 EUR. Es conveniente tener presente que las celebraciones de Navidad el 2026-12-25 y el Feast of Saint Stephen el 2026-12-26 implicarán el cierre generalizado de oficinas públicas y entidades bancarias.",
+              "source": "saudade desk",
+              "source_date": "2026-12-13"
+            },
+            {
+              "n": "03",
+              "headline": "El Festival de la Infància rinde homenaje al genio de Antoni Gaudí.",
+              "lede": "Los espacios lúdicos de la ciudad integran la arquitectura modernista en las actividades dedicadas al público familiar.",
+              "body": "El Festival de la Infància de Barcelona dedica este año un espacio especial a la figura de Antoni Gaudí, acercando sus formas orgánicas y su técnica constructiva a los niños mediante talleres creativos. Esta propuesta convive con el ciclo expositivo que repasa la historia de los edificios universitarios diseñados por maestros como Rogent y Bofill a lo largo de siete siglos. Los viajeros que planifican sus compras encuentran un tipo de cambio estable situado en 1 USD por cada 0.92 EUR. De cara al calendario festivo próximo, la Navidad el 2026-12-25 y el Feast of Saint Stephen el 2026-12-26 traerán consigo el cese temporal de la actividad administrativa ordinaria y el cierre de las administraciones públicas y oficinas postales en toda la región.",
+              "source": "saudade desk",
+              "source_date": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "city": "Buenos Aires",
+          "items": [
+            {
+              "n": "01",
+              "headline": "La ciudad acoge el Festival Internacional de Arte Queer con diversas sedes.",
+              "lede": "La programación cultural contemporánea despliega muestras y proyecciones en espacios alternativos de la capital.",
+              "body": "Buenos Aires se convierte en el epicentro del Festival Internacional de Arte Queer, reuniendo creadores y proyecciones en múltiples sedes distribuidas por la ciudad. Esta edición cuenta con invitados internacionales y un cuidado foco en la memoria audiovisual y las expresiones artísticas disidentes. En el plano meteorológico, la jornada registra una temperatura cálida de 22 a 26°C, acompañada por 7mm de precipitaciones y tormentas aisladas que refrescan brevemente las calles tras el paso de las nubes. La calidad del aire se mantiene en niveles buenos con un registro de PM2.5 de 5, ideal para caminar por los barrios arbolados una vez disipado el agua. Con el atardecer fijado tardíamente a las 20:01, las actividades culturales se extienden con luz natural hasta bien entrada la tarde. Se recuerda a los residentes que la festividad de Navidad el 2026-12-25 alterará el funcionamiento habitual de los servicios administrativos.",
+              "source": "saudade desk",
+              "source_date": "2026-12-13"
+            },
+            {
+              "n": "02",
+              "headline": "Tormentas estivales y buena calidad del aire en las calles porteñas.",
+              "lede": "El termómetro oscila entre los 22 y los 26°C mientras la ciudad transita las últimas semanas de diciembre.",
+              "body": "El clima porteño presenta hoy condiciones de inestabilidad con 7mm de precipitación acumulada y tormentas intermitentes que interrumpen la tarde. A pesar de la lluvia, los registros ambientales muestran una excelente calidad del aire con un índice PM2.5 de 5, permitiendo disfrutar de los espacios públicos sin molestias. La temperatura se mueve con suavidad entre los 22 y los 26°C, favoreciendo los desplazamientos a pie hacia los centros culturales y librerías del centro. El sol se ocultará de forma muy tardía a las 20:01, regalando largas horas de claridad crepuscular sobre las avenidas. La agenda urbana se completa con eventos destacados como el Festival Internacional de Arte Queer, que atrae a numeroso público interesado en las artes visuales y el cine independiente. Las oficinas bancarias y gubernamentales operarán con normalidad hasta la llegada de la Navidad el 2026-12-25.",
+              "source": "saudade desk",
+              "source_date": "2026-12-13"
+            },
+            {
+              "n": "03",
+              "headline": "El atardecer tardío ilumina los espacios culturales de la capital.",
+              "lede": "La puesta de sol a las 20:01 extiende las actividades al aire libre tras las precipitaciones de la jornada.",
+              "body": "Con el sol poniéndose a las 20:01, los paseos vespertinos por Buenos Aires ganan una extensión luminosa muy apreciada por los caminantes. Las recientes tormentas han dejado 7mm de agua en las calles, limpiando la atmósfera hasta situar el indicador PM2.5 en 5, un nivel óptimo para la salud urbana. El termómetro se sitúa en un rango cómodo de 22 a 26°C, propicio para asistir a las proyecciones y encuentros del Festival Internacional de Arte Queer en sus diferentes sedes. La cartelera también resuena con debates sobre el cine contemporáneo a raíz del paso de eventos cinematográficos internacionales por la ciudad. Los ciudadanos ya organizan sus agendas ante la proximidad de la Navidad el 2026-12-25, fecha señalada en la que los organismos oficiales y las entidades financieras suspenderán sus actividades.",
+              "source": "saudade desk",
+              "source_date": "2026-12-13"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2026-12-12T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "La vida cultural de Buenos Aires acoge diversas muestras como la Semana del Festival de Biarritz y el ciclo Pop 101.5 Fest. Asimismo, ya se anunciaron los preparativos para la primera edición del Festival Lumière fuera de Francia, prevista para febrero. Estas iniciativas reafirman el perfil cinéfilo y participativo de los espacios culturales de la ciudad. Los centros independientes y las salas tradicionales programan funciones especiales para los espectadores locales y visitantes. La oferta artística invita a descubrir propuestas cuidadas en distintos puntos de los barrios.",
               "source": "saudade desk",
               "source_date": "2026-12-07"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-12-06T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "Madrid",
-          "items": [
-            {
-              "n": "01",
-              "headline": "La niebla matinal cubre el invierno madrileño con temperaturas de 3 a 11 grados.",
-              "lede": "La ciudad se desplaza bajo cielos grises y un anochecer temprano a las 17:48.",
-              "body": "El termómetro se mantiene fresco en este inicio de diciembre, oscilando entre los 3 y los 11°C. La niebla característica de la meseta reduce la visibilidad en las avenidas periféricas durante las primeras horas de la mañana. Con el sol ocultándose a las 17:48, los paseos por los parques urbanos exigen abrigo denso y paso firme. Los cafés de barrio ofrecen refugio contra la humedad mientras los madrileños planifican la temporada cultural que se avecina. Entre los preparativos figuran ya citas esperadas como el Festival de las iniciativas artísticas y las proyecciones del Festival de Cine Italiano en su 19ª edición. La moneda de cambio se sitúa en 1 USD equivalente a 0.93 EUR para los visitantes extranjeros. Es un tiempo de ritmo pausado, donde la luz cenicienta invita a la contemplación interior y a la lectura tranquila en espacios cerrados.",
-              "source": "saudade desk",
-              "source_date": "2026-12-06"
-            },
-            {
-              "n": "02",
-              "headline": "El puente del Día de la Constitución y la Inmaculada modifica los servicios administrativos.",
-              "lede": "Las oficinas públicas y los bancos cierran sus puertas durante estas jornadas festivas.",
-              "body": "El calendario marca el Día de la Constitución el 6 de diciembre y la Inmaculada Concepción el 8 de diciembre. Durante estas fechas de puente festivo, las administraciones públicas, las sucursales bancarias y las oficinas de correos suspenden la atención al público. Los comercios del centro ajustan sus horarios habituales, aunque muchos abren sus puertas para recibir a los compradores de la temporada. Es recomendable consultar la disponibilidad de los servicios municipales antes de realizar gestiones presenciales en la capital. Los museos nacionales y las salas de exposiciones suelen mantener horarios especiales que conviene verificar previamente. Las calles comerciales registran un movimiento pausado de paseantes que aprovechan el descanso laboral para observar los escaparates navideños. La ciudad respira con una calma desacostumbrada mientras los residentes locales disfrutan de estos días de tregua en sus barrios.",
-              "source": "saudade desk",
-              "source_date": "2026-12-06"
-            },
-            {
-              "n": "03",
-              "headline": "La programación cultural avanza hacia las ediciones de 2027 en los escenarios de la ciudad.",
-              "lede": "Los espacios artísticos madrileños anuncian sus convocatorias futuras con antelación.",
-              "body": "Mientras la ciudad transita el mes de diciembre, los centros culturales ya perfilan las propuestas que marcarán la agenda del próximo año. Entre los anuncios recientes figuran las proyecciones y encuentros del Festival de Cine Italiano, que celebra su 19ª edición con una sólida acogida. Asimismo, los organizadores del Mad Cool by Zurich 2027 y del Festival Escenas de Verano preparan los primeros adelantos de sus carteles. Los espacios municipales recuerdan la vigencia de los tipos de cambio actuales para los turistas internacionales, fijados en 1 USD por cada 0.93 EUR. Las librerías independientes y los teatros de cámara complementan este panorama con ciclos de poesía y encuentros literarios vespertinos. La actividad cultural madrileña huye del ruido estridente y prefiere los formatos reposados que favorecen el encuentro cercano entre creadores y espectadores atentos a los detalles del arte contemporáneo.",
-              "source": "saudade desk",
-              "source_date": "2026-12-06"
-            }
-          ]
-        },
-        {
-          "city": "Barcelona",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Cielos cubiertos y temperaturas moderadas de 10 a 15 grados en el litoral catalán.",
-              "lede": "La atmósfera barcelonesa muestra un índice de PM2.5 en 25 con calidad del aire moderada.",
-              "body": "El ambiente en la ciudad se mueve entre los 10 y los 15°C bajo un manto persistente de nubes bajas. La puesta de sol ocurre puntualmente a las 17:21, acortando las horas de luz natural en las calles del Eixample y Ciutat Vella. Los sensores ambientales registran un nivel de PM2.5 en 25, situando la calidad del aire en parámetros moderados para la práctica de actividades al aire libre. El tipo de cambio actual se mantiene estable en 1 USD por 0.93 EUR para quienes operan con divisa extranjera. Los paseos marítimos y los parques urbanos reciben a caminantes que buscan la brisa marina bajo un cielo sin contrastes lumínicos. Es una jornada idónea para recorrer galerías de arte y exposiciones resguardadas del exterior. La ciudad mantiene su pulso comercial y cultural sin las aglomeraciones propias de los meses estivales, permitiendo una observación más detallada de su arquitectura.",
-              "source": "saudade desk",
-              "source_date": "2026-12-06"
-            },
-            {
-              "n": "02",
-              "headline": "Los supermercados adaptan sus aperturas durante el puente del 6 y el 8 de diciembre.",
-              "lede": "Cadenas como Carrefour, Lidl, Caprabo y Dia modifican sus horarios por las festividades.",
-              "body": "Las festividades del Día de la Constitución el 6 de diciembre y de la Inmaculada Concepción el 8 de diciembre alteran el funcionamiento comercial habitual. Las principales cadenas de distribución, incluyendo establecimientos de Carrefour, Lidl, Caprabo y Dia, publican carteles informativos con sus horarios especiales de apertura. Los residentes y visitantes deben revisar qué centros mantienen servicio durante estos días festivos del puente. Las oficinas gubernamentales y las entidades bancarias permanecerán cerradas por completo hasta la reanudación de la actividad ordinaria. Esta pausa administrativa contrasta con el trasiego de los mercados municipales y los pequeños comercios de barrio que abren media jornada. La movilidad urbana se desacelera notablemente, facilitando los trayectos a pie por los ejes peatonales y comerciales del Eixample y Gràcia, donde el ritmo vecinal recupera su protagonismo tradicional.",
-              "source": "saudade desk",
-              "source_date": "2026-12-06"
-            },
-            {
-              "n": "03",
-              "headline": "El cierre del PYR Júnior Festival y las muestras artísticas ocupan la agenda cultural.",
-              "lede": "La poesía visual culinaria de David Ymbernon despide el ciclo de otoño en los espacios locales.",
-              "body": "La agenda cultural barcelonesa despide estos días el PYR Júnior Festival 2026 con propuestas singulares como el vermut de fin de festival y la Poesía Visual Culinaria de David Ymbernon. Este encuentro, situado entre la sorpresa y el desconcierto, reúne a creadores y público en torno a formatos experimentales. Las mejores exposiciones de la temporada continúan abiertas al público en museos y fundaciones, destacando muestras dedicadas a la Catalunya abstracta. La moneda extranjera opera con una equivalencia de 1 USD por 0.93 EUR en las transacciones comerciales cotidianas. Los atardeceres tempranos invitan a prolongar las visitas a las salas cubiertas y a disfrutar de la gastronomía local en locales de atmósfera recogida. La oferta artística de la ciudad demuestra así su capacidad para ofrecer estímulos reflexivos a quienes buscan experiencias culturales pausadas y alejadas de los circuitos masivos habituales.",
-              "source": "saudade desk",
-              "source_date": "2026-12-06"
-            }
-          ]
-        },
-        {
-          "city": "Buenos Aires",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Calor intenso con 21 a 29 grados y radiación ultravioleta muy alta en la capital.",
-              "lede": "Una llovizna ligera de 0.6mm refresca brevemente las tardes porteñas bajo un índice UV 9.",
-              "body": "El clima porteño se presenta cálido y húmedo, con temperaturas que van desde los 21 hasta los 29°C. Una ligera precipitación de 0.6mm deja un breve rastro de humedad sobre las veredas antes de que el sol recupere su protagonismo. El índice UV alcanza un valor de 9, considerado muy alto, lo que aconseja el uso de protección solar adecuada durante los trayectos diurnos. El ocaso se demora hasta las 19:56, regalando largas horas de luz crepuscular sobre las cúpulas y los árboles de la ciudad. La calidad del aire se mantiene en niveles justos con un registro de PM2.5 en 11, propicio para caminar por los barrios tradicionales. Las plazas y los parques muestran una vegetación exuberante propia del inicio estival austral. Los cafés con mesas al aire libre son el refugio predilecto para observar el discurrir pausado de los transeúntes bajo la sombra protectora de los toldos.",
-              "source": "saudade desk",
-              "source_date": "2026-12-06"
-            },
-            {
-              "n": "02",
-              "headline": "El calendario se prepara para el festivo de la Inmaculada Concepción el 8 de diciembre.",
-              "lede": "La jornada festiva del martes próximo altera el funcionamiento de bancos y oficinas públicas.",
-              "body": "La proximidad del Día de la Inmaculada Concepción de María, que se celebrará el 8 de diciembre, modifica la dinámica semanal de la metrópoli. Las oficinas gubernamentales, las entidades financieras y los organismos oficiales suspenderán la atención al público durante dicha jornada festiva. Los comercios de los ejes céntricos organizan sus aperturas de acuerdo con el carácter feriado del próximo martes. Este paréntesis en la rutina laboral anima a los porteños a planificar escapadas breves hacia la costa o a disfrutar de los espacios verdes urbanos. El transporte público ajusta sus frecuencias a un esquema dominical o feriado, por lo que conviene verificar los horarios antes de emprender viajes largos. A pesar del cese administrativo, la actividad cultural en los centros independentistas y cines de barrio mantiene propuestas estivales para quienes permanecen en la ciudad durante el fin de semana largo.",
-              "source": "saudade desk",
-              "source_date": "2026-12-06"
-            },
-            {
-              "n": "03",
-              "headline": "La proyección internacional del cine francés consolida su vínculo con la escena porteña.",
-              "lede": "El Festival Lumière anuncia su primera edición fuera de Francia en Buenos Aires para 2027.",
-              "body": "La agenda cultural de Buenos Aires mira hacia adelante con el anuncio de la llegada del Festival Lumière, dirigido por Thierry Frémaux. Esta será la primera ocasión en que dicho festival se celebre fuera de territorio francés, eligiendo a la capital argentina como sede entre el 17 y el 22 de febrero de 2027. La noticia se suma a la reciente repercusión de la Semana del Festival de Biarritz y a la expectativa generada por el Pop 101.5 Fest. Estos acontecimientos reafirman el lugar de la ciudad como un punto de encuentro fundamental para el intercambio cinematográfico internacional. Los cinéfilos locales celebran la llegada de estas programaciones que enriquecen la cartelera de los espacios tradicionales. Con temperaturas veraniegas que invitan a disfrutar de las noches al aire libre, los ciclos de cine bajo las estrellas comienzan a estructurar las expectativas culturales para los próximos meses en los barrios.",
-              "source": "saudade desk",
-              "source_date": "2026-12-06"
             }
           ]
         }

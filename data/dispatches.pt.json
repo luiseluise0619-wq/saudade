@@ -1,95 +1,95 @@
 {
   "edition": "pt",
-  "filed_at": "2026-12-12T06:00:00+09:00",
-  "next_filing": "2026-12-12T21:00:00+00:00",
+  "filed_at": "2026-12-13T06:00:00+09:00",
+  "next_filing": "2026-12-13T21:00:00+00:00",
   "ai_assisted": true,
   "ai_reviewed": true,
   "ai_disclosure": "Grounded in real public data (weather via Open-Meteo, public holidays via Nager.Date) where available, phrased by AI (Gemini) and AI copy-reviewed against the saudade editorial rules. Written for this edition's readers — not translated from English. No human rewrite.",
   "cities": [
     {
-      "city": "Lisboa",
+      "city": "LISBOA",
       "items": [
         {
           "n": "01",
-          "headline": "O nevoeiro matinal cobre a baixa enquanto os termómetros marcam 6 a 14 graus.",
-          "lede": "A neblina persiste na capital. O pôr do sol ocorre cedo, pelas 17:15.",
-          "body": "A atmosfera lisboeta amanhece envolta numa névoa densa, típica de dezembro. Os termómetros registam uma variação entre 6 e 14°C ao longo do dia, exigindo agasalho firme para quem caminha ao ar livre. A qualidade do ar mantém-se em níveis moderados, com partículas PM2.5 a 22. A taxa de câmbio estabilizou nos mercados em 1 USD para 0.92 EUR. À medida que a tarde avança, a luz desvanece rapidamente com o pôr do sol fixado pelas 17:15. As ruas ganham um silêncio peculiar, propício à observação lenta da cidade.",
+          "headline": "O Tribeca Festival Lisboa deixa memórias de cinema na cidade.",
+          "lede": "A recente edição trouxe conversas sobre inteligência artificial e a passagem marcante de Kamau Bell pela cultura local.",
+          "body": "As salas de cinema e os espaços culturais da cidade acolheram conversas intensas sobre criatividade, perigos artificiais e elevação artística. Entre os momentos altos, a presença de Kamau Bell testou e celebrou a portugalidade com humor e improviso. O público acompanhou de perto os rostos que marcaram o terceiro dia do evento. A qualidade do ar regista hoje valores moderados, com PM2.5 a fixar-se em 21, permitindo passeios tranquilos pelas ruas da capital. Para quem realiza transações cambiais, a taxa de câmbio permanece estável em 1 USD para 0.92 EUR. É o momento ideal para revisitar os locais onde a sétima arte encontrou morada temporária.",
           "source": "saudade desk",
-          "source_date": "2026-12-12"
+          "source_date": "2026-12-13"
         },
         {
           "n": "02",
-          "headline": "O Museu Nacional do Teatro e da Dança reabre as suas portas com nova exposição.",
-          "lede": "O espaço cultural renova a programação. A cultura recupera protagonismo na cidade.",
-          "body": "As portas do Museu Nacional do Teatro e da Dança reabrem oficialmente ao público com uma exposição inédita. Esta novidade cultural soma-se à recente animação urbana deixada pelo Tribeca Festival Lisboa, que reuniu artistas nacionais e internacionais em dois dias de celebração artística. Para quem visita a cidade, o câmbio atual de 1 USD por 0.92 EUR facilita as entradas em museus e livrarias locais. O ambiente cultural respira uma calma revigorada, longe do bulgúrio estival, permitindo visitas pausadas e atentas.",
+          "headline": "A aproximação das festividades altera o ritmo administrativo da capital.",
+          "lede": "O Natal e a Primeira Oitava aproximam-se no calendário de dezembro.",
+          "body": "Com o Natal marcado para 25 de dezembro e a Primeira Oitava a 26 de dezembro, os serviços públicos, bancos e repartições governamentais preparam encerramentos temporários. Os residentes e viajantes devem antecipar burocracias e o levantamento de correspondência nos correios antes destas datas festivas. A atmosfera urbana desacelera subtilmente, dando lugar a encontros familiares e passeios calenhados pelas praças históricas. A taxa de câmbio oficial situa-se em 1 USD para 0.92 EUR. A qualidade do ar mantém-se moderada, com partículas PM2.5 em 21, acompanhando os dias calmos de dezembro.",
           "source": "saudade desk",
-          "source_date": "2026-12-12"
+          "source_date": "2026-12-13"
         },
         {
           "n": "03",
-          "headline": "As festividades de Natal aproximam-se com o encerramento previsível de serviços.",
-          "lede": "O Natal e a Primeira Oitava fecham repartições. Convirá antecipar trâmites burocráticos.",
-          "body": "Com a proximidade das comemorações natalícias em 2026-12-25 e o feriado imediato da Primeira Oitava em 2026-12-26, os serviços públicos e bancários prepararão encerramentos temporários. Os residentes aproveitam os dias de temperatura amena, entre 6 e 14°C, para resolver pendências burocráticas antes das interrupções festivas. A conversão de 1 USD a 0.92 EUR mantém-se estável nas trocas comerciais da época. A cidade desacelera o ritmo habitual, preparando-se para os dias de recolhimento familiar que encerram o ano civil.",
+          "headline": "O quotidiano lisboeta segue o compasso suave do final de outono.",
+          "lede": "A cidade respira entre o movimento habitual e a preparação para as festas.",
+          "body": "As ruas mantêm o seu ritmo habitual, pontuado por conversas de café e pelo pulsar discreto dos bairros históricos. A taxa de câmbio de 1 USD para 0.92 EUR facilita as trocas comerciais para quem visita a cidade nesta altura. Com a qualidade do ar a marcar PM2.5 em 21, as caminhadas ao longo do rio continuam a ser um exercício agradável e seguro. As conversas sobre o reciente Tribeca Festival Lisboa ainda ecoam nos cafés, recordando a passagem de Kamau Bell e os debates sobre o futuro da imagem. O horizonte permanece limpo, antecipando as celebrações do Natal a 25 de dezembro e da Primeira Oitava a 26 de dezembro.",
           "source": "saudade desk",
-          "source_date": "2026-12-12"
+          "source_date": "2026-12-13"
         }
       ]
     },
     {
-      "city": "Porto",
+      "city": "PORTO",
       "items": [
         {
           "n": "01",
-          "headline": "O céu limpo domina a Invicta com temperaturas entre 6 e 16 graus.",
-          "lede": "O sol brilha sobre o rio Douro. O crepúsculo instala-se pelas 17:05.",
-          "body": "O Porto desfruta de um dia predominantemente limpo, embora o frio matinal marque os 6°C antes de subir até aos 16°C máximos. A qualidade do ar apresenta-se justa, com um registo de PM2.5 fixado em 13. A taxa de câmbio permanece inalterada em 1 USD para 0.92 EUR. O pôr do sol acontece pontualmente pelas 17:05, tingindo as pontes e as margens ribeirinhas com tons dourados passageiros. É uma jornada ideal para deambular pelas esplanadas sobranceiras ao rio sem a urgência do turismo massificado.",
+          "headline": "O Museu Nacional da Imprensa reabre as suas portas após longa espera.",
+          "lede": "O espaço cultural esteve 4 anos encerrado antes de receber novamente o público.",
+          "body": "Depois de 4 anos de fecho prolongado, o Museu Nacional da Imprensa reabre no Porto, devolvendo à cidade um acervo essencial para a memória gráfica e jornalística. Em paralelo, a comunidade prepara novos espaços de lazer, como o parque infantil desenhado com a participação direta dos moradores locais. A meteorologia oferece um dia claro, com temperaturas a oscilar entre 6 e 15°C e o pôr do sol marcado para as 17:06. A qualidade do ar apresenta níveis moderados, registando PM2.5 em 17. A taxa de câmbio permanece estável em 1 USD para 0.92 EUR.",
           "source": "saudade desk",
-          "source_date": "2026-12-12"
+          "source_date": "2026-12-13"
         },
         {
           "n": "02",
-          "headline": "O Museu Nacional da Imprensa reabre após quatro anos de encerramento prolongado.",
-          "lede": "O património tipográfico recupera vida. O histórico hotel Infante Sagres também reabre.",
-          "body": "A vida cultural portuense regista marcos importantes esta semana com a reabertura do Museu Nacional da Imprensa, quatro anos após ter encerrado as portas. Paralelamente, o histórico hotel Infante Sagres reabre esta semana sob a nova designação de Experimental Porto. Na mesma linha de renovação urbana, um novo parque infantil desenhado com a participação direta da comunidade local passa a integrar o quotidiano dos moradores. A moeda estrangeira troca-se a 1 USD por 0.92 EUR, facilitando o consumo nos comércios reabertos.",
+          "headline": "O céu limpo acompanha os dias frios e luminosos na Invicta.",
+          "lede": "Os termómetros marcam entre 6 e 15°C, com o sol a despedir-se cedo às 17:06.",
+          "body": "A atmosfera clara convida a longas caminhadas pelas margens do Douro e pelas ruas graníticas da cidade. Com temperaturas entre 6 e 15°C, o agasalho torna-se indispensável à medida que o sol se esconde pelas 17:06. A qualidade do ar é moderada, com PM2.5 em 17, garantindo condições aceitáveis para a atividade exterior. As inscrições para a corrida em homenagem ao aniversário do Porto de Santos já se encontram abertas, mobilizando atletas locais. A taxa de câmbio mantém-se em 1 USD para 0.92 EUR.",
           "source": "saudade desk",
-          "source_date": "2026-12-12"
+          "source_date": "2026-12-13"
         },
         {
           "n": "03",
-          "headline": "O Natal aproxima-se e condiciona o funcionamento dos serviços públicos na cidade.",
-          "lede": "As pausas para o Natal e Primeira Oitava exigem planeamento logístico.",
-          "body": "O calendário avança implacável para o Natal em 2026-12-25 e para a Primeira Oitava em 2026-12-26, datas que trarão o fecho generalizado de repartições públicas, bancos e correios. Convém prever abastecimentos e trâmites administrativos antes destas paralisações obrigatórias. Com máximas de 16°C e mínimas de 6°C sob céus limpos, passear pelas ruas históricas continua a ser um exercício de contemplação agradável. A economia local opera com a paridade de 1 USD a 0.92 EUR, enquanto a cidade aguarda as festividades invernais.",
+          "headline": "As portagens e serviços ajustam-se ao calendário das festas de dezembro.",
+          "lede": "O Natal a 25 de dezembro e a Primeira Oitava a 26 de dezembro aproximam-se.",
+          "body": "Com a chegada do Natal a 25 de dezembro e da Primeira Oitava a 26 de dezembro, os serviços administrativos, bancos e repartições públicas encerrarão as portas temporariamente. Os residentes aproveitam para resolver pendências antes destas datas de paragem obrigatória. A cidade prepara-se com serenidade, equilibrando o trabalho quotidiano com a expetativa das comemorações. A taxa de câmbio fixa-se em 1 USD para 0.92 EUR. A qualidade do ar regista PM2.5 em 17, sob um céu limpo que mantém os termómetros entre 6 e 15°C até ao cair da noite pelas 17:06.",
           "source": "saudade desk",
-          "source_date": "2026-12-12"
+          "source_date": "2026-12-13"
         }
       ]
     },
     {
-      "city": "Sintra",
+      "city": "SINTRA",
       "items": [
         {
           "n": "01",
-          "headline": "A serra exibe céus limpos e temperaturas que variam entre 6 e 15 graus.",
-          "lede": "A floresta respira sob o sol de dezembro. A noite cai pelas 17:16.",
-          "body": "A serra de Sintra apresenta-se com céu predominantemente limpo, permitindo que a luz invernal penetre na densa vegetação. Os termómetros oscilam entre os 6°C da madrugada e os 15°C da tarde, mantendo a atmosfera fresca mas agradável para caminhadas. A qualidade do ar regista níveis moderados, com índice PM2.5 em 19. A conversão cambial pratica-se a 1 USD para 0.92 EUR. O sol recolhe-se por detrás dos montes logo pelas 17:16, devolvendo à vila a sua penumbra mística e silenciosa.",
+          "headline": "O Sintra FestGym reúne a energia dos clubes e atletas locais.",
+          "lede": "O desporto municipal ganha destaque num fim de semana de céu limpo na serra.",
+          "body": "O evento Sintra FestGym mobilizou atletas e clubes sintrenses numa demonstração coletiva de dedicação e desportivismo. A iniciativa reforça os laços comunitários numa altura em que a serra apresenta um clima fresco e agradável. A meteorologia indica temperaturas entre 7 e 16°C, com céu principalmente limpo e o pôr do sol a ocorrer pelas 17:16. A qualidade do ar regista valores moderados, com PM2.5 em 17. No plano financeiro, a taxa de câmbio mantém-se estável em 1 USD para 0.92 EUR.",
           "source": "saudade desk",
-          "source_date": "2026-12-12"
+          "source_date": "2026-12-13"
         },
         {
           "n": "02",
-          "headline": "O desporto local anima a vila com a realização do Sintra FestGym.",
-          "lede": "Atletas e clubes reúnem-se na região. A vida associativa mantém o dinamismo.",
-          "body": "O pavilhão municipal acolhe o Sintra FestGym, um evento que junta atletas e clubes sintrenses numa demonstração de desporto e convívio comunitário. Esta iniciativa fomenta o espírito de vizinhança numa altura em que a vila abranda para o inverno. Os visitantes estrangeiros encontram a cotação monetária de 1 USD por 0.92 EUR nas transações correntes. Entre treinos e passeios pelas ruas empedradas, a comunidade local desfruta de um quotidiano pacífico, longe das correrias das grandes metrópoles vizinhas.",
+          "headline": "A calmaria de dezembro instala-se nos palheiros e palácios da vila.",
+          "lede": "Os termómetros variam entre 7 e 16°C sob uma luz dourada de fim de tarde.",
+          "body": "A vila histórica respira com tranquilidade, longe do ritmo intenso do verão turístico. A temperatura oscila entre 7 e 16°C, proporcionando um ambiente perfeito para percorrer os trilhos arborizados. O pôr do sol acontece pelas 17:16, tingindo as pedras antigas de tons dourados. A qualidade do ar mantém-se moderada, com PM2.5 em 17. As referências culturais incluem a circulação contínua de publicações como o jornal do Brasil em Portugal, mantendo pontes informativas e literárias bem vivas.",
           "source": "saudade desk",
-          "source_date": "2026-12-12"
+          "source_date": "2026-12-13"
         },
         {
           "n": "03",
-          "headline": "O descanso festivo aproxima-se com o Natal e a Primeira Oitava no horizonte.",
-          "lede": "Os serviços administrativos fecham em breve. Os residentes preparam o descanso.",
-          "body": "Com a chegada iminente do Natal em 2026-12-25 e da Primeira Oitava em 2026-12-26, os serviços públicos, CTT e bancos fecharão as portas temporariamente. Os habitantes locais aproveitam os dias de clima estável, com máximas de 15°C, para resolver compras e recados essenciais. O câmbio monetário permanece fixo em 1 USD por 0.92 EUR. A vila serrana prepara-se para acolher o período festivo num ambiente de profunda serenidade, convidando ao recolhimento nas antigas casas senhoriais e recantos arborizados.",
+          "headline": "Os serviços municipais preparam o encerramento para o Natal.",
+          "lede": "O Natal a 25 de dezembro e a Primeira Oitava a 26 de dezembro fecham o calendário útil.",
+          "body": "A proximidade do Natal a 25 de dezembro e da Primeira Oitava a 26 de dezembro lembra a necessidade de concluir trâmites burocráticos nos serviços públicos e bancos locais. A taxa de câmbio permanece em 1 USD para 0.92 EUR. Sob um céu principalmente limpo e com temperaturas de 7 a 16°C, Sintra abranda o passo. O dia cede à noite pelas 17:16, convidando ao descanso nas casas aquecidas pela lareira, enquanto a qualidade do ar se mantém estável com PM2.5 em 17.",
           "source": "saudade desk",
-          "source_date": "2026-12-12"
+          "source_date": "2026-12-13"
         }
       ]
     }
