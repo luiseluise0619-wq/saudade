@@ -1,9 +1,101 @@
 {
   "edition": "es",
-  "updated": "2026-12-14T06:00:00+09:00",
+  "updated": "2026-12-16T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2026-12-16T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "Madrid",
+          "items": [
+            {
+              "n": "01",
+              "headline": "La Línea 10 de Metro reabre entre Cuzco y Nuevos Ministerios.",
+              "lede": "Los desplazamientos cotidianos recuperan la normalidad en este tramo subterráneo tras semanas de obras.",
+              "body": "La Comunidad de Madrid confirma la reapertura del tramo de la Línea 10 de Metro situado entre Cuzco y Nuevos Ministerios. Esta intervención facilita de nuevo la conexión directa para los viajeros que transitan hacia el norte financiero de la capital. Con una temperatura exterior que oscila entre -1 y 10°C bajo una ligera lluvia y 3.3mm de precipitación, el transporte suburbano ofrece un refugio necesario frente al frío invernal madrileño. Las administraciones recuerdan que el cambio de divisas se sitúa en 1 USD a 0.93 EUR para quienes llegan desde fuera de la zona euro. Conviene abrigarse bien al salir de las estaciones debido al descenso térmico y la humedad ambiental constante. La puesta a punto de estas infraestructuras precede a las próximas festividades de Navidad el 25 de diciembre y el Feast of Saint Stephen el 26 de diciembre.",
+              "source": "saudade desk",
+              "source_date": "2026-12-16"
+            },
+            {
+              "n": "02",
+              "headline": "La alta velocidad entre Madrid y Sevilla recupera su circulación el jueves.",
+              "lede": "El enlace ferroviario con Andalucía restablece sus salidas habituales a partir de este próximo 17 de diciembre.",
+              "body": "La línea de alta velocidad Madrid-Sevilla reabre el jueves 17 de diciembre según informan fuentes oficiales de transporte. Los viajeros recuperan esta vía rápida para conectar la meseta con el sur peninsular justo antes de las vacaciones navideñas. El ambiente en la capital se mantiene fresco con registros térmicos de -1 a 10°C y una modesta precipitación de 3.3mm de lluvia ligera. La calidad del aire se cataloga como moderada con un registro de PM2.5 de 10, un valor habitual en estas jornadas de invierno madrileño. La puesta en marcha de los trenes alivia la demanda de movilidad en una semana donde la ciudad experimenta un aumento gradual del movimiento comercial. Es recomendable verificar los horarios en los paneles de las estaciones antes de acudir a los andenes de salida.",
+              "source": "saudade desk",
+              "source_date": "2026-12-16"
+            },
+            {
+              "n": "03",
+              "headline": "La ciudad se prepara para los festivos navideños con una atmósfera invernal.",
+              "lede": "Las calles madrileñas asumen el descenso de temperaturas mientras los servicios públicos ajustan sus calendarios.",
+              "body": "Madrid afronta los días previos a la Navidad con termómetros que se mueven entre -1 y 10°C y la presencia persistente de 3.3mm de lluvia ligera. El atardecer llega puntual a las 17:49, acortando las horas de luz natural en parques y plazas de la capital. Conviene tener presente que las celebraciones de Navidad el 25 de diciembre y el Feast of Saint Stephen el 26 de diciembre traerán consigo cierres generalizados en oficinas gubernamentales, bancos y oficinas postales. El aire presenta una calidad moderada con PM2.5 de 10 y el tipo de cambio oficial permanece en 1 USD por cada 0.93 EUR. Los paseos por el centro exigen calzado adecuado para la humedad y prendas de abrigo eficaces frente a la brisa fría de diciembre.",
+              "source": "saudade desk",
+              "source_date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "city": "Barcelona",
+          "items": [
+            {
+              "n": "01",
+              "headline": "El universo de La bola negra llega al Espai Movistar.",
+              "lede": "La exposición gratuita ofrece una pausa cultural bajo los cielos cubiertos de la capital catalana.",
+              "body": "La propuesta artística de La bola negra aterriza en Barcelona a través de una muestra gratuita ubicada en el Espai Movistar. Los visitantes pueden recorrer este espacio cultural en un día donde el cielo permanece completamente overcast y las temperaturas oscilan entre 8 y 16°C. El atardecer se adelanta hasta las 17:22, invitando a buscar cobijo en galerías y salas de exposiciones tras la caída del sol. La calidad del aire se mantiene en niveles moderados con un registro de PM2.5 de 12, mientras que la paridad monetaria se establece en 1 USD por 0.93 EUR para los visitantes internacionales. Esta alternativa de ocio se suma a la agenda cultural de la ciudad, que también anticipa el Barts Festival 2027 en el Poble Espanyol con sus primeros avances de cartel. Un plan reposado para recorrer la ciudad sin prisa durante las horas centrales de la jornada.",
+              "source": "saudade desk",
+              "source_date": "2026-12-16"
+            },
+            {
+              "n": "02",
+              "headline": "La Sala Lennon’s acoge el traslado del concierto de SHAKRA.",
+              "lede": "El directo de la formación musical modifica su ubicación habitual y abre puertas al atardecer.",
+              "body": "El grupo SHAKRA traslada su concierto de BARCELONA a la SALA LENNON’S, fijando la apertura de puertas a las 18:30 h para recibir a los seguidores del género. Los asistentes disfrutarán de la música en directo en una jornada marcada por un cielo overcast y una horquilla térmica de 8 a 16°C. El atardecer se produce a las 17:22, lo que sitúa la apertura de la sala justo después de la caída de la noche barcelonesa. Los niveles de aire registran un PM2.5 de 12 dentro de los parámetros moderados habituales de la temporada. Para los viajeros procedentes de fuera del espacio comunitario, el cambio de moneda continúa en 1 USD por 0.93 EUR. Es aconsejable consultar los accesos al recinto con antelación para evitar aglomeraciones en los alrededores de la nueva sala de conciertos.",
+              "source": "saudade desk",
+              "source_date": "2026-12-16"
+            },
+            {
+              "n": "03",
+              "headline": "Barcelona transita diciembre bajo cielos nublados y vistas al calendario festivo.",
+              "lede": "La ciudad combina su pulso musical con la cercanía de las jornadas de descanso institucional.",
+              "body": "La ciudad litoral experimenta temperaturas suaves de 8 a 16°C bajo un cielo overcast que suaviza la luz del mediodía. Con el sol poniéndose a las 17:22 y una calidad del aire moderada con PM2.5 de 12, las calles invitan al paseo pausado por sus barrios históricos. Los residentes y viajeros deben tener en cuenta que las festividades de Navidad el 25 de diciembre y el Feast of Saint Stephen el 26 de diciembre implicarán el cierre administrativo de bancos, oficinas gubernamentales y correos. El tipo de cambio se fija en 1 USD equivalente a 0.93 EUR. La oferta cultural se complementa con propuestas como los futuros anuncios del Barts Festival 2027 en el Poble Espanyol. Conviene planificar cualquier trámite urgente antes de la llegada de los días festivos oficiales.",
+              "source": "saudade desk",
+              "source_date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "city": "Buenos Aires",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Los mercados navideños al aire libre abren en Parque Patricios y Centenario.",
+              "lede": "Espacios públicos de la capital porteña acogen puestos artesanales con entrada libre y horario nocturno.",
+              "body": "Buenos Aires da la bienvenida a sus tradicionales mercados navideños situados al aire libre en Parque Patricios, Centenario y Villa Urquiza. Estas ferias ofrecen entrada gratuita y se disfrutan especialmente durante el horario nocturno, cuando desciende el calor de la jornada. El clima se presenta cálido y cubierto, con temperaturas que varían entre 19 y 29°C y un índice UV de 9 calificado como muy alto. La calidad del aire se mantiene en niveles considerados justos con un registro de PM2.5 de 10. Debido a la intensidad solar durante el día, se aconseja el uso de protección adecuada antes del anochecer, el cual se registra tardíamente a las 20:03. Las actividades al aire libre permiten recorrer la ciudad con un ritmo pausado mientras se acerca la festividad oficial de Navidad el 25 de diciembre.",
+              "source": "saudade desk",
+              "source_date": "2026-12-16"
+            },
+            {
+              "n": "02",
+              "headline": "El Parque de Navidad abre sus puertas con actividades gratuitas para familias.",
+              "lede": "El predio ofrece espacios recreativos y la visita de Papá Noel bajo los cielos nublados porteños.",
+              "body": "El Parque de Navidad llega a Buenos Aires como una propuesta recreativa gratuita pensada especialmente para los más pequeños. Los visitantes pueden recorrer las instalaciones, conocer a Papá Noel y participar en diversas dinámicas lúdicas al aire libre. La jornada transcurre bajo un cielo overcast con temperaturas que van desde los 19 hasta los 29°C y un índice UV de 9 catalogado como muy alto. Con una calidad del aire justa y un registro de PM2.5 de 10, el ambiente invita a pasear con tranquilidad a medida que avanza la tarde. El sol se ocultará a las 20:03, permitiendo disfrutar de largas horas de luz diurna en los parques de la ciudad. Esta iniciativa acompaña la cuenta atrás hacia la celebración de Navidad el 25 de diciembre, fecha en la que se producirán los habituales cierres de bancos y oficinas públicas.",
+              "source": "saudade desk",
+              "source_date": "2026-12-16"
+            },
+            {
+              "n": "03",
+              "headline": "El Festival Internacional de Arte Queer llena la ciudad de cine y performances.",
+              "lede": "La novena edición del encuentro cultural convoca a referentes internacionales en salas y espacios alternativos.",
+              "body": "Buenos Aires se convierte en sede de la novena edición del Festival Internacional de Arte Queer con una programación que incluye cine, música y performances. El evento cuenta con la visita de figuras destacadas como Eduardo Casanova y un foco especial en la obra de Rosa von Praunheim. Las actividades se desarrollan en una ciudad cálida con registros térmicos de 19 a 29°C bajo un cielo overcast. El índice UV alcanza un valor de 9, considerado muy alto, y la calidad del aire se sitúa en un nivel justo con PM2.5 de 10. La noche cae de forma tardía a las 20:03, prolongando la actividad cultural en los diferentes puntos de la cartelera urbana. De cara al calendario, es importante recordar que la celebración de Navidad el 25 de diciembre traerá consigo el cierre de instituciones oficiales y entidades bancarias en todo el país.",
+              "source": "saudade desk",
+              "source_date": "2026-12-16"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2026-12-14T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "La combinación de 27°C de temperatura máxima y las lluvias recientes de 21.2mm transforman las rutinas de la tarde en la capital. Con un índice UV de 9, considerado muy alto, y el sol ocultándose a las 19:58, el resguardo en espacios interiores es la opción más sensata. La tregua llega tras el feriado del 8 de diciembre por la Inmaculada Concepción de María, devolviendo el movimiento habitual a oficinas y comercios este martes 9. La calidad del aire se sitúa en un favorable índice PM2.5 de 8, garantizando un entorno limpio a pesar de la nubosidad y las tormentas. Los cafés literarios y las salas dedicadas al ciclo de cine de Cannes y al Festival Lumière se convierten en los puntos de encuentro predilectos para residentes y viajeros que buscan refugio del clima estival.",
               "source": "saudade desk",
               "source_date": "2026-12-09"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-12-08T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "Madrid",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Las oficinas y bancos permanecen cerrados por la Inmaculada Concepción.",
-              "lede": "El festivo del 8 de diciembre altera el ritmo administrativo de la capital.",
-              "body": "La festividad de la Inmaculada Concepción este 8 de diciembre detiene la actividad institucional y bancaria en toda la ciudad. Los comercios del centro mantienen horarios reducidos mientras los madrileños pasean por las calles iluminadas. Con un tipo de cambio de 1 USD a 0.92 EUR, los visitantes extranjeros realizan sus primeras compras navideñas. Conviene planificar las gestiones pendientes para la reapertura del miércoles. Las calles peatonales recuperan esa calma propia de los días festivos sin tráfico.",
-              "source": "saudade desk",
-              "source_date": "2026-12-08"
-            },
-            {
-              "n": "02",
-              "headline": "Los jardines del Retiro muestran sus senderos cubiertos de hojas caídas.",
-              "lede": "El descenso térmico invita a pasear con abrigo ligero durante las mañanas.",
-              "body": "El parque del Retiro ofrece una estampa invernal muy silenciosa tras los festejos del puente. Los bancos de madera junto al estanque se vacían durante las horas de menor sol. Los jardineros aprovechan la jornada festiva para recoger la hojarasca acumulada en los paseos principales. La luz tenue de diciembre se filtra entre las ramas desnudas de los castaños. Es el momento idóneo para observar la avifauna residente sin el bullicio habitual del fin de semana.",
-              "source": "saudade desk",
-              "source_date": "2026-12-08"
-            },
-            {
-              "n": "03",
-              "headline": "El tipo de cambio actual sitúa el euro en 0.92 frente al dólar.",
-              "lede": "Los mercados internacionales operan con estabilidad en este inicio de semana festivo.",
-              "body": "La cotización oficial de 1 USD equivalente a 0.92 EUR se mantiene estable durante la jornada festiva. Las principales casas de cambio del centro ajustan sus pizarras con normalidad para los viajeros internacionales. Esta proporción facilita el cálculo de los presupuestos para quienes visitan la ciudad estos días. Los cajeros automáticos funcionan sin incidencias a pesar del cierre generalizado de sucursales bancarias. Conviene revisar las comisiones específicas de cada entidad antes de realizar cualquier operación.",
-              "source": "saudade desk",
-              "source_date": "2026-12-08"
-            }
-          ]
-        },
-        {
-          "city": "Barcelona",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Barcelona registra entre 8 y 13°C con cielos completamente cubiertos.",
-              "lede": "La puesta de sol llega a las 17:21 en una jornada de ambiente invernal.",
-              "body": "La ciudad amanece bajo un cielo gris que se mantiene estable durante todo el día. El termómetro oscila entre los 8 y los 13°C, requiriendo prendas de abrigo al caer la tarde. La calidad del aire se sitúa en niveles moderados, con un registro de PM2.5 de 22. La puesta de sol se produce puntualmente a las 17:21, acortando las horas de luz exterior. Los barceloneses aprovechan los espacios cubiertos para disfrutar de las primeras propuestas del festival navideño.",
-              "source": "saudade desk",
-              "source_date": "2026-12-08"
-            },
-            {
-              "n": "02",
-              "headline": "La Plaça de Nadal y las luces anticipan la temporada festiva.",
-              "lede": "El festival invernal de artes escénicas regresa a los espacios públicos.",
-              "body": "La Plaça de Nadal despliega su programación de artes escénicas y propuestas culturales en el centro urbano. Las luces decorativas se encienden al anochecer mientras se ultiman los preparativos en la plaza de Catalunya. El programa incluye muestras de vermut de fin de festival con la poesía visual culinaria de David Ymbernon. Estas actividades combinan sorpresa y desconcierto para los asistentes en un ambiente distendido. La oferta cultural se completa con pistas de hielo y pequeños conciertos al aire libre.",
-              "source": "saudade desk",
-              "source_date": "2026-12-08"
-            },
-            {
-              "n": "03",
-              "headline": "Los bancos y oficinas cierran sus puertas por la festividad del 8 de diciembre.",
-              "lede": "El festivo de la Inmaculada Concepción modifica la actividad comercial y laboral.",
-              "body": "La coincidencia del festivo de la Inmaculada Concepción paraliza la administración pública y las entidades bancarias. El tipo de cambio vigente se mantiene en 1 USD por 0.92 EUR en los establecimientos turísticos. Los mercados municipales y pequeños comercios del barrio gótico adaptan sus horarios o permanecen cerrados. Los residentes aprovechan para pasear por unos espacios urbanos más despejados de tráfico. La normalidad laboral regresará a las calles y oficinas a partir del próximo miércoles.",
-              "source": "saudade desk",
-              "source_date": "2026-12-08"
-            }
-          ]
-        },
-        {
-          "city": "Buenos Aires",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Buenos Aires registra entre 19 y 26°C con un índice UV muy alto.",
-              "lede": "El cielo permanece overcast mientras el atardecer se demora hasta las 19:57.",
-              "body": "La jornada porteña discurre con temperaturas templadas que van desde los 19 hasta los 26°C. A pesar de los cielos overcast, el índice UV alcanza un nivel de 9 considerado muy alto. Se recomienda el uso de protección solar adecuada durante los trayectos al aire libre. La calidad del aire se mantiene en niveles fair con un registro de PM2.5 de 9. La puesta de sol se registra a las 19:57, regalando tardes largas y luminosas en los parques.",
-              "source": "saudade desk",
-              "source_date": "2026-12-08"
-            },
-            {
-              "n": "02",
-              "headline": "El parque de la Floralis Genérica acoge el festival navideño.",
-              "lede": "El público disfruta de un pesebre gigante y conciertos gratuitos de El Cascanueces.",
-              "body": "El entorno de la Floralis Genérica se transforma con motivo de las celebraciones de diciembre. Los visitantes pueden recorrer un pesebre gigante y contemplar el gran árbol de Navidad instalado junto al monumento. La programación incluye la visita de Papá Noel y un concierto gratuito de El Cascanueces. Estas actividades reúnen a familias enteras en los espacios verdes durante la tarde. El parque ofrece un punto de encuentro apacible antes del bullicio de fin de año.",
-              "source": "saudade desk",
-              "source_date": "2026-12-08"
-            },
-            {
-              "n": "03",
-              "headline": "La festividad de la Inmaculada Concepción suspende la actividad administrativa.",
-              "lede": "Bancos y oficinas gubernamentales permanecen cerrados durante este 8 de diciembre.",
-              "body": "El Día de la Inmaculada Concepción de María detiene el ritmo habitual de la administración local. Las sucursales bancarias y las oficinas públicas no atienden al público en esta jornada festiva. Los espacios culturales y los parques mantienen sus puertas abiertas para recibir a los paseantes. Los residentes aprovechan la pausa laboral para recorrer las librerías del centro y las zonas arboladas. Los servicios esenciales funcionan con los dispositivos habituales de los días de fiesta.",
-              "source": "saudade desk",
-              "source_date": "2026-12-08"
             }
           ]
         }
