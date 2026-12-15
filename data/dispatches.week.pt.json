@@ -1,9 +1,101 @@
 {
   "edition": "pt",
-  "updated": "2026-12-13T06:00:00+09:00",
+  "updated": "2026-12-16T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2026-12-16T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "LISBOA",
+          "items": [
+            {
+              "n": "01",
+              "headline": "A chuva leve molda o ritmo da cidade.",
+              "lede": "Os aguaceiros marcam a atmosfera urbana enquanto a temperatura oscila entre 11 e 16°C.",
+              "body": "As ruas da capital recebem 11.5mm de precipitação sob chuviscos passageiros e um pôr do sol marcado para as 17:16. Com a qualidade do ar a registar um nível fair e o PM2.5 fixado em 14, caminhar exige agasalho leve e atenção ao piso empedrado molhado. Nas livrarias e cafés tradicionais, o câmbio de 1 USD para 0.93 EUR atrai visitantes curiosos pelas novidades editoriais e culturais da época. Os dias curtos convidam a pausas longas em espaços interiores aquecidos.",
+              "source": "saudade desk",
+              "source_date": "2026-12-16"
+            },
+            {
+              "n": "02",
+              "headline": "O Tribeca fecha o ciclo com caras conhecidas.",
+              "lede": "A programação cultural recente destaca o encerramento do festival e as exposições que marcam o fim de semana.",
+              "body": "O Tribeca Festival Lisboa despediu-se do público com a presença de várias figuras públicas, incluindo momentos descobertos com Carolina Patrocínio sobre o que ficou por mostrar nos bastidores. Paralelamente, as exposições em Lisboa continuam a atrair residentes e visitantes, destacando-se a mostra dedicada ao futuro do Norte de Lisboa, com foco particular no bairro das Galinheiras. Estas iniciativas culturais dinamizam a cidade mesmo nos dias de menor luminosidade, oferecendo abrigos intelectuais perfeitos para quem procura observar a transformação urbana com calma.",
+              "source": "saudade desk",
+              "source_date": "2026-12-16"
+            },
+            {
+              "n": "03",
+              "headline": "O Natal aproxima-se com o encerramento dos serviços.",
+              "lede": "As celebrações de Natal a 2026-12-25 e a Primeira Oitava a 2026-12-26 alteram a rotina institucional.",
+              "body": "Com a proximidade dos feriados oficiais de Natal a 2026-12-25 e da Primeira Oitava a 2026-12-26, os serviços públicos, repartições e bancos preparam-se para fechar as portas temporariamente. Os residentes aproveitam os dias anteriores para resolver pendências administrativas e garantir compras essenciais nos mercados de bairro. A atmosfera pública transita gradualmente para o recolhimento familiar típico da época festiva, esvaziando discretamente os grandes eixos viários da capital em direção ao descanso.",
+              "source": "saudade desk",
+              "source_date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "city": "PORTO",
+          "items": [
+            {
+              "n": "01",
+              "headline": "A Invicta abriga-se sob aguaceiros persistentes.",
+              "lede": "O termómetro marca entre 9 e 13°C enquanto 15mm de precipitação moldam o quotidiano nortenho.",
+              "body": "Com o pôr do sol a adiantar-se para as 17:06, a cidade convida ao ritmo lento e protegido dos cafés históricos da baixa. A qualidade do ar mantém-se fair, com o PM2.5 a fixar-se em 14, num cenário típico de dezembro atlântico. Para os viajantes atentos ao câmbio, a taxa de 1 USD para 0.93 EUR continua a facilitar transações em livrarias e pequenos estabelecimentos locais. A humidade nas pedras da ribeira recorda a necessidade de calçado adequado para deambular sem pressas.",
+              "source": "saudade desk",
+              "source_date": "2026-12-16"
+            },
+            {
+              "n": "02",
+              "headline": "O Barracuda e a imprensa reabrem horizontes culturais.",
+              "lede": "O rock regressa ao coração portuense e o Museu Nacional da Imprensa reabre após anos de ausência.",
+              "body": "A vida cultural da Invicta regista novidades marcantes com o regresso do espaço O Barracuda, trazendo o rock de volta ao centro da cidade. Em simultâneo, o Museu Nacional da Imprensa reabre as portas quatro anos depois, convidando a uma visita atenta às suas coleções tipográficas históricas. Nas galerias locais, destaca-se a exposição Museu Pessoal de Pedro Gomes, enquanto o Festival Porta dos Fundos estende a sua programação à cidade com o apoio da RFM. São propostas que aquecem os dias cinzentos com conversas e descobertas artísticas.",
+              "source": "saudade desk",
+              "source_date": "2026-12-16"
+            },
+            {
+              "n": "03",
+              "headline": "O descanso natalício suspende a atividade urbana.",
+              "lede": "As comemorações de Natal a 2026-12-25 e da Primeira Oitava a 2026-12-26 impõem pausas nos serviços.",
+              "body": "A chegada do Natal a 2026-12-25 e da Primeira Oitava a 2026-12-26 traz consigo o encerramento previsível de repartições públicas, bancos e escritórios em toda a cidade. Os residentes antecipam as compras de última hora e o abastecimento das despensas antes do silêncio festivo tomar conta das ruas. O comércio tradicional ajusta horários, privilegiando a convivência familiar e o descanso junto à lareira ou nas salas aquecidas das casas nortenhas.",
+              "source": "saudade desk",
+              "source_date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "city": "SINTRA",
+          "items": [
+            {
+              "n": "01",
+              "headline": "A serra acolhe a chuva entre brumas cerradas.",
+              "lede": "A temperatura oscila entre 11 e 16°C com 14.6mm de precipitação a banhar a vegetação densa.",
+              "body": "O pôr do sol ocorre às 17:17, encerrando cedo os dias na serra com uma luz difusa e melancólica. A qualidade do ar permanece fair, com um índice de PM2.5 em 11, garantindo um ambiente puro apesar da humidade elevada. Para quem chega de fora, o câmbio de 1 USD para 0.93 EUR otimiza o orçamento dedicado a visitas a palácios e pastelarias tradicionais. Os trilhos pedonais exigem cuidado redobrado devido às folhas molhadas e ao terreno escorregadio.",
+              "source": "saudade desk",
+              "source_date": "2026-12-16"
+            },
+            {
+              "n": "02",
+              "headline": "O desporto local anima os pavilhões sintrenses.",
+              "lede": "O Sintra FestGym reúne clubes e atletas da região num momento de convívio comunitário.",
+              "body": "A dinâmica local destaca-se esta semana com a realização do Sintra FestGym, um evento que congrega atletas e clubes sintrenses em torno da prática gímnica. Esta iniciativa fomenta o espírito de comunidade nos espaços cobertos do concelho, servindo de ponto de encontro para famílias e entusiastas do desporto. Longe dos grandes circuitos turísticos costeiros, a vila retoma o seu pulso íntimo, onde o desporto amador e a entreajuda local marcam o compasso dos dias frios de dezembro.",
+              "source": "saudade desk",
+              "source_date": "2026-12-16"
+            },
+            {
+              "n": "03",
+              "headline": "A vila silencia-se para as festividades natalícias.",
+              "lede": "O Natal a 2026-12-25 e a Primeira Oitava a 2026-12-26 alteram o funcionamento dos serviços locais.",
+              "body": "Com a proximidade do Natal a 2026-12-25 e da Primeira Oitava a 2026-12-26, os serviços públicos e os balcões bancários em Sintra encerram para o período festivo. Os visitantes devem prever constrangimentos administrativos e planear com antecedência o acesso a monumentos geridos pelo Estado. A vila serrana prepara-se para acolher residentes e viajantes num ambiente de recolhimento, onde o nevoeiro matinal e as chaminés fumegantes completam o postal de inverno.",
+              "source": "saudade desk",
+              "source_date": "2026-12-16"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2026-12-13T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "A região comemora 45 anos do Parque Natural de Sintra-Cascais, reafirmando o compromisso histórico com a preservação paisagística. No plano artístico, a programação local destaca a exposição \"Esta Vida Ção Dois Dias\", onde Felipa Almeida expõe os seus pratos falantes. Estas iniciativas culturais dialogam com a gratuitidade de entrada nos monumentos para menores de 18 anos promovida pela Parques de Sintra. Os visitantes encontram na vila um reduto de contemplação artística e natural. A harmonia entre património e criação contemporânea define o pulso desta semana de dezembro.",
               "source": "saudade desk",
               "source_date": "2026-12-08"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-12-07T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "LISBOA",
-          "items": [
-            {
-              "n": "01",
-              "headline": "A luz límpida de Dezembro desce sobre os miradouros.",
-              "lede": "Os céus limpos desenham sombras longas pelas ruas da cidade.",
-              "body": "As temperaturas oscilam hoje entre os 9°C e os 17°C, proporcionando um dia de sol firme e sem nuvens. O pôr do sol acontece pelas 17:14, marcando o fim de tarde com tons dourados sobre o rio Tejo. Para quem viaja, a taxa de câmbio fixa-se em 1 USD para 0.93 EUR. É uma altura excelente para caminhar calmamente pela cidade e observar a rotina dos bairros históricos sem a pressa habitual. A atmosfera convida a pausas prolongadas nas esplanadas abrigadas do vento.",
-              "source": "saudade desk",
-              "source_date": "2026-12-07"
-            },
-            {
-              "n": "02",
-              "headline": "Serviços públicos encerram devido ao feriado iminente.",
-              "lede": "Amanhã celebra-se o Dia da Imaculada Conceição em todo o território nacional.",
-              "body": "Devido ao feriado de 2026-12-08 dedicado à Imaculada Conceição, os serviços públicos, bancos e repartições do Estado estarão encerrados na segunda-feira. Os viajantes devem antecipar qualquer gestão burocrática ou levantamento de valores antes do fecho. O comércio local ajusta os horários, mantendo abertas apenas algumas lojas de conveniência e espaços culturais selecionados. As ruas ganham um ritmo mais vagaroso, típico de véspera de feriado prolongado, ideal para observar a cidade a desacelerar.",
-              "source": "saudade desk",
-              "source_date": "2026-12-07"
-            },
-            {
-              "n": "03",
-              "headline": "As salas expositivas e os espaços universitários abrem portas.",
-              "lede": "A agenda cultural destaca novas exposições e a reabertura de espaços históricos.",
-              "body": "Entre as propostas culturais deste fim de semana, destacam-se as exposições que marcam a agenda da capital e a inauguração da mostra Uma Aventura em Lisboa. Em paralelo, a Universidade Politécnica de Lisboa reabre a Cave no ISCAL, renovando o interesse pelos espaços de convívio académico. Os visitantes encontram também o Festival de Zarzuelas a decorrer, oferecendo alternativas musicais distintas. Estes pontos de interesse enriquecem o roteiro de quem prefere o turismo cultural e os percursos ponderados.",
-              "source": "saudade desk",
-              "source_date": "2026-12-07"
-            }
-          ]
-        },
-        {
-          "city": "PORTO",
-          "items": [
-            {
-              "n": "01",
-              "headline": "A qualidade do ar mantém-se estável sob céus limpos.",
-              "lede": "O termómetro marca valores entre os 7°C e os 17°C ao longo do dia.",
-              "body": "A atmosfera apresenta-se clara e com boa visibilidade, registando um nível de PM2.5 de 10, considerado justo para os padrões urbanos. O sol acompanha grande parte do dia até ao pôr do sol pelas 17:05, altura em que o granito da Ribeira ganha tons escuros. A taxa de câmbio permanece em 1 USD para 0.93 EUR. É um dia propício para longas caminhadas pelas margens do Douro, aproveitando a limpidez do ar e a serenidade da paisagem fluvial.",
-              "source": "saudade desk",
-              "source_date": "2026-12-07"
-            },
-            {
-              "n": "02",
-              "headline": "O descanso de segunda-feira altera o funcionamento habitual.",
-              "lede": "O feriado de amanhã restringe o acesso a serviços administrativos.",
-              "body": "Com a chegada do feriado da Imaculada Conceição a 2026-12-08, os serviços estatais, os balcões bancários e os correios suspendem o atendimento ao público. Os residentes e visitantes devem acautelar transações financeiras e outras diligências necessárias antes da interrupção. O transporte público mantém circuitos adaptados aos dias festivos, exigindo atenção aos horários reduzidos. A cidade adota uma cadência mais silenciosa, propícia ao descanso e à contemplação da arquitetura nortenha.",
-              "source": "saudade desk",
-              "source_date": "2026-12-07"
-            },
-            {
-              "n": "03",
-              "headline": "A agenda cultural celebra trajetórias e sonoridades diversas.",
-              "lede": "Exposições temporárias e festivais preenchem os espaços da cidade.",
-              "body": "As opções culturais na Invicta destacam a exposição temporária João Pinto - 50 Anos de FC Porto, além de várias mostras patentes em galerias locais. Paralelamente, o Porto acolhe mais uma edição do festival Som Desorganizado, trazendo propostas musicais alternativas aos palcos da cidade. O desporto também ocupa conversas de café, com a reabertura da discussão na tabela classificativa após recentes jornadas. Os viajantes encontram assim um equilíbrio entre o património tradicional e a dinâmica artística contemporânea.",
-              "source": "saudade desk",
-              "source_date": "2026-12-07"
-            }
-          ]
-        },
-        {
-          "city": "SINTRA",
-          "items": [
-            {
-              "n": "01",
-              "headline": "A serra revela-se sob um céu limpo e temperatura amena.",
-              "lede": "A amplitude térmica situa-se entre os 10°C e os 16°C.",
-              "body": "A atmosfera serrana apresenta-se limpa, com o índice de PM2.5 fixado em 7, garantindo excelentes condições para atividades ao ar livre. O pôr do sol ocorre pelas 17:15, projetando uma luz oblíqua sobre a vegetação luxuriante da montanha. O câmbio monetário permanece estável em 1 USD para 0.93 EUR. A humidade matinal dissipa-se cedo, deixando os trilhos e os jardins históricos acessíveis para quem prefere caminhar sem pressas.",
-              "source": "saudade desk",
-              "source_date": "2026-12-07"
-            },
-            {
-              "n": "02",
-              "headline": "Os serviços oficiais fecham portas na véspera do feriado.",
-              "lede": "A Imaculada Conceição altera o ritmo administrativo da vila.",
-              "body": "À medida que se aproxima o feriado de 2026-12-08 relativo à Imaculada Conceição, os serviços públicos, as conservatórias e as entidades bancárias encerram temporariamente. Os visitantes devem prever estas limitações práticas na organização da sua estadia. Os transportes locais mantêm circulações regulares, mas com menor frequência nos ramais periféricos. É uma oportunidade para usufruir do silêncio característico das ruas históricas durante o interregno laboral.",
-              "source": "saudade desk",
-              "source_date": "2026-12-07"
-            },
-            {
-              "n": "03",
-              "headline": "O património natural e os monumentos assinalam efemérides.",
-              "lede": "Sintra celebra aniversários institucionais e gratuitudes de acesso.",
-              "body": "A vila comemora os 45 anos do Parque Natural de Sintra-Cascais, reafirmando a importância da proteção paisagística e ambiental. Nos monumentos sob tutela da Parques de Sintra, destaca-se a medida que garante entrada gratuita a menores de 18 anos, facilitando visitas familiares. A oferta cultural complementa-se com eventos como o Festival das Sopas em Odrinhas e apontamentos de sátira teatral com Pedro Cardoso. Estes elementos reforçam o perfil da região como destino de observação atenta e cultura perene.",
-              "source": "saudade desk",
-              "source_date": "2026-12-07"
             }
           ]
         }
