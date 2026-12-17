@@ -1,9 +1,101 @@
 {
   "edition": "es",
-  "updated": "2026-12-16T06:00:00+09:00",
+  "updated": "2026-12-17T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2026-12-17T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "Madrid",
+          "items": [
+            {
+              "n": "01",
+              "headline": "La Línea 10 de Metro reabre entre Cuzco y Nuevos Ministerios.",
+              "lede": "El tramo renovado facilita la conexión norte de la ciudad.",
+              "body": "Los viajeros habituales ya pueden circular por el tramo recientemente rehabilitado de la Línea 10 del suburbano madrileño, operativo entre Cuzco y Nuevos Ministerios. Esta mejora optimiza los desplazamientos cotidianos bajo el subsuelo de la capital en plenas fechas invernales. La intervención técnica garantiza mayor fluidez en una de las arterias clave de transporte. Conviene recordar que el tipo de cambio oficial se mantiene estable en 1 USD a 0.93 EUR para quienes operan con divisas extranjeras. La movilidad urbana recupera así su pulso habitual tras las obras.",
+              "source": "saudade desk",
+              "source_date": "2026-12-17"
+            },
+            {
+              "n": "02",
+              "headline": "Noventa mil vehículos circulan a diario por el nuevo túnel de la Castellana.",
+              "lede": "La infraestructura viaria redistribuye el tráfico en el eje principal.",
+              "body": "Desde este jueves, el nuevo paso subterráneo de la Castellana absorbe un flujo estimado de 90000 vehículos diarios, aliviando la superficie urbana. Los conductores experimentan una circulación más directa bajo el asfalto madrileño, reduciendo los tiempos de trayecto norte-sur. Este despliegue de ingeniería urbana transforma el paisaje cotidiano de la avenida más emblemática de la ciudad. Mientras tanto, la actividad cultural anticipa citas musicales como el festival que Carolina Durante prepara en Fuenlabrada o las previsiones para el Mad Cool de 2027. La ciudad avanza hacia un modelo de tránsito más canalizado.",
+              "source": "saudade desk",
+              "source_date": "2026-12-17"
+            },
+            {
+              "n": "03",
+              "headline": "Las oficinas públicas cierran por festivo el 25 y el 26 de diciembre.",
+              "lede": "La administración y los bancos pausan su actividad por Navidad y San Esteban.",
+              "body": "Con motivo de las festividades oficiales de Navidad el 25 de diciembre y el Día de San Esteban el 26 de diciembre, la administración pública, las oficinas bancarias y los servicios postales permanecerán cerrados en Madrid. Los residentes y visitantes deben planificar sus gestiones administrativas con antelación para evitar inconvenientes durante estas jornadas de descanso institucional. Las calles comerciales conservan su animación habitual bajo las luces de invierno, pero los trámites oficiales quedan suspendidos temporalmente. Conviene tener presentes estas fechas al organizar cualquier compromiso bancario o institucional en la capital.",
+              "source": "saudade desk",
+              "source_date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "city": "Barcelona",
+          "items": [
+            {
+              "n": "01",
+              "headline": "La lluvia y el aire moderado acompañan el atardecer barcelonés.",
+              "lede": "El termómetro marca entre 10°C y 13°C con 21.2mm de precipitación acumulada.",
+              "body": "El cielo barcelonés se muestra plomizo este miércoles, registrando una temperatura que oscila entre los 10°C y los 13°C y una precipitación acumulada de 21.2mm de lluvia. La puesta de sol se produce puntualmente a las 17:22, marcando las tardes más breves del año en el litoral mediterráneo. La calidad del aire se sitúa en niveles moderados, con un registro de PM2.5 de 24 que aconseja prudencia a los transeúntes sensibles. Las calles húmedas reflejan el brillo tenue del alumbrado urbano mientras los ciudadanos caminan abrigados. El tipo de cambio monetario se sitúa en 1 USD por cada 0.93 EUR en las oficinas de cambio locales.",
+              "source": "saudade desk",
+              "source_date": "2026-12-17"
+            },
+            {
+              "n": "02",
+              "headline": "El universo creativo de Los Javis llega al Espai Movistar.",
+              "lede": "La exposición reúne vestuario original y piezas icónicas en la ciudad.",
+              "body": "La agenda cultural de la ciudad se enriquece con la llegada de la exposición de Los Javis al Espai Movistar, permitiendo contemplar desde la ropa de Penélope Cruz hasta la escultura original de San Sebastián de La bola negra. Paralelamente, el CSIC homenajea a Francisco Ibáñez con la muestra La ciencia de Mortadelo y Filemón en los espacios culturales barceloneses. Estas propuestas conviven con el anuncio de futuros eventos musicales, como el festival propio que el grupo Carolina Durante organizará próximamente en Barcelona para presentar su nuevo repertorio discográfico. La oferta artística ofrece refugio frente a la humedad exterior.",
+              "source": "saudade desk",
+              "source_date": "2026-12-17"
+            },
+            {
+              "n": "03",
+              "headline": "El cierre festivo del 25 y el 26 de diciembre altera la rutina administrativa.",
+              "lede": "Bancos y oficinas gubernamentales pausan sus servicios por las festividades navideñas.",
+              "body": "Las jornadas del 25 de diciembre por Navidad y del 26 de diciembre por el día de San Esteban conllevan el cierre generalizado de administraciones públicas, entidades bancarias y oficinas de correos en toda Barcelona. Los residentes aprovechan estos días festivos para el descanso y el encuentro familiar, mientras el comercio de barrio adapta sus horarios a las celebraciones. Es recomendable resolver cualquier transferencia o trámite burocrático antes de estas fechas señaladas en el calendario laborable. La ciudad experimenta un ritmo más pausado durante estas dos jornadas consecutivas de festividad oficial.",
+              "source": "saudade desk",
+              "source_date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "city": "Buenos Aires",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Una jornada cálida y lluviosa exige protección solar y paraguas.",
+              "lede": "El mercurio alcanza los 34°C con previsión de chubascos y un índice UV muy alto.",
+              "body": "El clima porteño se muestra exigente este miércoles, con temperaturas que varían entre los 24°C y los 34°C y chubascos intermitentes que suman unos 4mm de precipitación. El sol alcanza un índice UV muy alto de valor 9, haciendo imprescindible el uso de protección adecuada durante las horas centrales del día, a pesar de la nubosidad y la lluvia. La puesta de sol se registra a las 20:04, alargando una tarde luminosa y cálida en los parques de la ciudad. La calidad del aire se mantiene en niveles razonablemente buenos, con un registro de PM2.5 de 14 en las estaciones de monitoreo ambiental.",
+              "source": "saudade desk",
+              "source_date": "2026-12-17"
+            },
+            {
+              "n": "02",
+              "headline": "Los mercados navideños al aire libre abren en plazas y parques.",
+              "lede": "Parque Patricios, Centenario y Villa Urquiza acogen ferias nocturnas gratuitas.",
+              "body": "Los espacios verdes de la capital federal recuperan el pulso comunitario con la apertura de los tradicionales mercados navideños al aire libre en Parque Patricios, Parque Centenario y Villa Urquiza. Estas ferias ofrecen acceso gratuito en horario nocturno, permitiendo recorrer puestos artesanales bajo la brisa cálida de diciembre. En paralelo, la ciudad acoge importantes eventos culturales como la gran exposición internacional dedicada a Raffaella Carrà y el Festival Internacional de Arte Queer, que cuenta con la participación de figuras como Eduardo Casanova y un enfoque especial en la obra de Rosa von Praunheim. La oferta estival combina el paseo nocturno con la vanguardia artística.",
+              "source": "saudade desk",
+              "source_date": "2026-12-17"
+            },
+            {
+              "n": "03",
+              "headline": "El 25 de diciembre marca el cese temporal de oficinas y bancos.",
+              "lede": "La festividad navideña suspende los trámites administrativos en la ciudad.",
+              "body": "Con motivo de la celebración de la Navidad el 25 de diciembre, las oficinas gubernamentales, las entidades bancarias y las dependencias administrativas de Buenos Aires permanecerán cerradas al público. Los ciudadanos y viajeros deben anticipar cualquier gestión financiera o postal necesaria antes de esta jornada de festividad nacional. Los espacios públicos y paseos comerciales operarán con la tónica propia de los días feriados, marcados por el encuentro familiar y el descanso. Conviene tener presente esta pausa institucional al planificar la actividad durante la semana.",
+              "source": "saudade desk",
+              "source_date": "2026-12-17"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2026-12-16T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "El nivel de PM2.5 se sitúa en 2, reflejando una calidad del aire excelente en toda la geografía urbana. Las tormentas recientes han barrido el polvo en suspensión, dejando un horizonte diáfano hacia el Río de la Plata. Los corredores matutinos aprovechan los espacios verdes sin rastro de polución en el ambiente. Las librerías de la Avenida Corrientes abren sus puertas con el aroma fresco que deja la lluvia en la calle. Es un día óptimo para observar la arquitectura de la ciudad con total nitidez visual.",
               "source": "saudade desk",
               "source_date": "2026-12-10"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-12-09T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "Madrid",
-          "items": [
-            {
-              "n": "01",
-              "headline": "La niebla matinal define los paseos de diciembre.",
-              "lede": "El termómetro oscila entre -1 y 10°C mientras la ciudad busca refugio tras el festivo de la Inmaculada Concepción.",
-              "body": "El aire frío de diciembre envuelve la capital en una neblina persistente que apenas levanta antes del atardecer a las 17:48. Con temperaturas que se mueven entre -1 y 10°C, los paseos por los parques exigen abrigo denso y paso firme. Tras el descanso oficial por la Inmaculada Concepción el 8 de diciembre, los servicios administrativos y las oficinas bancarias retomaron su ritmo habitual este martes 9. Los visitantes que llegan desde el extranjero encuentran un tipo de cambio estable de 1 USD a 0.92 EUR en las principales casas de cambio del centro. La calidad del aire se mantiene en niveles justos, con un registro de PM2.5 de 12 que permite la actividad al aire libre sin restricciones severas. Es un momento propicio para recorrer las salas cubiertas y disfrutar de las propuestas culturales que marcan la agenda invernal.",
-              "source": "saudade desk",
-              "source_date": "2026-12-09"
-            },
-            {
-              "n": "02",
-              "headline": "El diseño contemporáneo ocupa las salas principales.",
-              "lede": "La programación cultural de Madrid anticipa el Madrid Design Festival 2027 y la exposición El Gran Azul.",
-              "body": "Mientras el frío invernal inunda las calles y la puesta de sol llega a las 17:48, los espacios culturales ofrecen refugio con exposiciones como El Gran Azul. Los preparativos para el próximo Madrid Design Festival 2027 ya ocupan las agendas de los centros creativos de la ciudad. Los viajeros que deseen planificar sus compras y visitas encuentran el tipo de cambio fijado en 1 USD frente a 0.92 EUR. Tras el festivo de la Inmaculada Concepción, la ciudad recupera su pulso administrativo y comercial en los barrios históricos. La calidad del aire se sitúa en un índice PM2.5 de 12, considerado justo para la práctica de actividades urbanas cotidianas. Las librerías y los cafés del centro invitan a resguardarse de las bajas temperaturas que rondan los -1 y 10°C en este tramo de diciembre.",
-              "source": "saudade desk",
-              "source_date": "2026-12-09"
-            },
-            {
-              "n": "03",
-              "headline": "El cine italiano reúne a los cinéfilos en el centro.",
-              "lede": "El Festival de Cine Italiano de Madrid y su sección OFF completan la oferta cultural de la semana.",
-              "body": "La décima novena edición del Festival de Cine Italiano de Madrid y su sección OFF ofrecen una alternativa cálida frente a la neblina exterior. Las proyecciones se suceden mientras el termómetro marca mínimas de -1°C y máximas de 10°C en una jornada con la puesta de sol a las 17:48. Tras el festivo del 8 de diciembre por la Inmaculada Concepción, los comercios y oficinas operan con normalidad este martes 9. El tipo de cambio actual se mantiene en 1 USD por cada 0.92 EUR, facilitando las transacciones de los viajeros internacionales. Con una calidad del aire justa y un PM2.5 de 12, los trayectos a pie por el barrio de Argüelles o Malasaña resultan agradables si se va bien abrigado. La ciudad transita diciembre entre la memoria histórica de sus parques y el cine europeo más reciente.",
-              "source": "saudade desk",
-              "source_date": "2026-12-09"
-            }
-          ]
-        },
-        {
-          "city": "Barcelona",
-          "items": [
-            {
-              "n": "01",
-              "headline": "La luz mediterránea de diciembre ilumina la fachada marítima.",
-              "lede": "Barcelona celebra sus 145 años de historia a través de la luz con temperaturas templadas entre 9 y 13°C.",
-              "body": "La ciudad conmemora 145 años de historia a través de la luz en una jornada parcialmente nublada que invita a caminar sin prisas. El termómetro se mueve entre los 9 y los 13°C, marcando un ambiente suave antes de que el sol se oculte a las 17:21. Tras el paréntesis festivo de la Inmaculada Concepción, la actividad comercial y administrativa se ha reanudado por completo este martes 9 de diciembre. El tipo de cambio para quienes visitan la ciudad se sitúa en 1 USD equivalente a 0.92 EUR. La calidad del aire registra un valor de PM2.5 de 14, un nivel justo que permite disfrutar plenamente del litoral y de los espacios abiertos. Los preparativos para la Plaça de Nadal y el Festival Séfer ya dinamizan la oferta cultural de los próximos días en distintos puntos de la capital catalana.",
-              "source": "saudade desk",
-              "source_date": "2026-12-09"
-            },
-            {
-              "n": "02",
-              "headline": "Las artes escénicas de invierno llegan a la Plaça de Nadal.",
-              "lede": "El festival invernal transforma el espacio público con una programación cultural diversa y accesible.",
-              "body": "La Plaça de Nadal despliega su gran festival invernal de artes escénicas en un entorno urbano fresco, con temperaturas de 9 a 13°C. El cielo parcialmente nublado acompaña a los transeúntes que transitan por el centro hasta la puesta de sol a las 17:21. Después de las celebraciones de la Inmaculada Concepción, la ciudad recupera su pulso habitual en instituciones públicas y entidades bancarias. Los viajeros extranjeros pueden realizar sus operaciones financieras con un tipo de cambio estable de 1 USD por 0.92 EUR. La calidad del aire se mantiene en un nivel justo con un registro de PM2.5 de 14, idóneo para recorrer los mercados y plazas. La programación de la temporada se completa con ciclos literarios inspirados en la obra de autores como Kafka y Esther Bendahan.",
-              "source": "saudade desk",
-              "source_date": "2026-12-09"
-            },
-            {
-              "n": "03",
-              "headline": "El Festival Séfer propone lecturas y encuentros literarios.",
-              "lede": "De Kafka a Esther Bendahan, las librerías de la ciudad acogen diálogos culturales en diciembre.",
-              "body": "El Festival Séfer de Barcelona reúne a lectores y ensayistas en torno a figuras clave de la literatura contemporánea y clásica. La jornada transcurre bajo un cielo parcialmente nublado y temperaturas que oscilan entre los 9 y los 13°C. Con la puesta de sol fijada a las 17:21, los encuentros literarios en espacios cerrados ofrecen un respiro cálido tras los actos de la Inmaculada Concepción celebrados el 8 de diciembre. La actividad ciudadana opera con total normalidad este 9 de diciembre, con un tipo de cambio de 1 USD a 0.92 EUR para los visitantes. El índice PM2.5 se sitúa en 14, reflejando una calidad del aire justa que acompaña los desplazamientos a pie por el Eixample y Gràcia. La ciudad equilibra así su patrimonio arquitectónico luminoso con el bullicio pausado de sus eventos de temporada.",
-              "source": "saudade desk",
-              "source_date": "2026-12-09"
-            }
-          ]
-        },
-        {
-          "city": "Buenos Aires",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Tormentas de verano cruzan la tarde porteña.",
-              "lede": "Una precipitación de 21.2mm y un índice UV muy alto marcan una jornada intensa de calor y humedad.",
-              "body": "El clima de diciembre se muestra imponente en Buenos Aires con temperaturas que alcanzan los 27°C y mínimas de 19°C. Una precipitación acumulada de 21.2mm y tormentas eléctricas recorren la ciudad, elevando la humedad ambiental en este martes 9 de diciembre. El índice UV alcanza un nivel 9, catalogado como muy alto, por lo que se recomienda precaución durante las horas centrales previas al ocaso a las 19:58. Tras el feriado nacional de la Inmaculada Concepción de María celebrado el 8 de diciembre, la administración pública y las entidades bancarias han retomado sus funciones regulares. La calidad del aire se mantiene en un rango justo con un registro de PM2.5 de 8. Los espacios culturales y las salas de cine comienzan a perfilar las próximas ediciones del Festival Lumière y las actividades vinculadas al legado de Cannes en la ciudad.",
-              "source": "saudade desk",
-              "source_date": "2026-12-09"
-            },
-            {
-              "n": "02",
-              "headline": "El cine internacional anticipa su programación para el próximo año.",
-              "lede": "El Festival Lumière y las retrospectivas de Cannes dinamizan la agenda cultural de Buenos Aires.",
-              "body": "Los espacios cinematográficos de la ciudad ya calientan motores para la llegada del primer Festival Lumière y las celebraciones asociadas al legado de Cannes. Las fuertes tormentas que han dejado 21.2mm de precipitación obligan a buscar refugio bajo techo este 9 de diciembre. El termómetro se mueve entre los 19 y los 27°C, mientras el índice UV marca un nivel 9 de carácter muy alto antes de la caída del sol a las 19:58. Tras el descanso del feriado del 8 de diciembre por el Día de la Inmaculada Concepción de María, la actividad urbana transcurre con normalidad en todos los barrios. La calidad del aire se registra en un nivel justo con PM2.5 de 8, permitiendo circular con comodidad una vez amaina la lluvia. Las salas tradicionales y los centros culturales ofrecen un refugio ideal frente a la inestabilidad climática del verano austral.",
-              "source": "saudade desk",
-              "source_date": "2026-12-09"
-            },
-            {
-              "n": "03",
-              "headline": "La tarde húmeda invita a recorrer las librerías del centro.",
-              "lede": "El calor de 27°C y las lluvias vespertinas reorientan el pulso cotidiano hacia los espacios cubiertos.",
-              "body": "La combinación de 27°C de temperatura máxima y las lluvias recientes de 21.2mm transforman las rutinas de la tarde en la capital. Con un índice UV de 9, considerado muy alto, y el sol ocultándose a las 19:58, el resguardo en espacios interiores es la opción más sensata. La tregua llega tras el feriado del 8 de diciembre por la Inmaculada Concepción de María, devolviendo el movimiento habitual a oficinas y comercios este martes 9. La calidad del aire se sitúa en un favorable índice PM2.5 de 8, garantizando un entorno limpio a pesar de la nubosidad y las tormentas. Los cafés literarios y las salas dedicadas al ciclo de cine de Cannes y al Festival Lumière se convierten en los puntos de encuentro predilectos para residentes y viajeros que buscan refugio del clima estival.",
-              "source": "saudade desk",
-              "source_date": "2026-12-09"
             }
           ]
         }
