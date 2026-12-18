@@ -1,7 +1,7 @@
 {
   "edition": "es",
-  "filed_at": "2026-12-17T06:00:00+09:00",
-  "next_filing": "2026-12-17T21:00:00+00:00",
+  "filed_at": "2026-12-18T06:00:00+09:00",
+  "next_filing": "2026-12-18T21:00:00+00:00",
   "ai_assisted": true,
   "ai_reviewed": true,
   "ai_disclosure": "Grounded in real public data (weather via Open-Meteo, public holidays via Nager.Date) where available, phrased by AI (Gemini) and AI copy-reviewed against the saudade editorial rules. Written for this edition's readers — not translated from English. No human rewrite.",
@@ -12,26 +12,26 @@
         {
           "n": "01",
           "headline": "La Línea 10 de Metro reabre entre Cuzco y Nuevos Ministerios.",
-          "lede": "El tramo renovado facilita la conexión norte de la ciudad.",
-          "body": "Los viajeros habituales ya pueden circular por el tramo recientemente rehabilitado de la Línea 10 del suburbano madrileño, operativo entre Cuzco y Nuevos Ministerios. Esta mejora optimiza los desplazamientos cotidianos bajo el subsuelo de la capital en plenas fechas invernales. La intervención técnica garantiza mayor fluidez en una de las arterias clave de transporte. Conviene recordar que el tipo de cambio oficial se mantiene estable en 1 USD a 0.93 EUR para quienes operan con divisas extranjeras. La movilidad urbana recupera así su pulso habitual tras las obras.",
+          "lede": "El tramo recupera la normalidad para los desplazamientos diarios por el norte.",
+          "body": "Los trayectos cotidianos recuperan su fluidez habitual tras la finalización de los trabajos en la red suburbana. Las estaciones intermedias vuelven a recibir viajeros con total normalidad operativa desde primera hora de la mañana. Conviene recordar que el tipo de cambio oficial se mantiene estable en 1 USD frente a 0.93 EUR para las transacciones internacionales. La recuperación de este tramo alivia considerablemente el tráfico subterráneo en una de las arterias más transitadas de la capital. Los residentes que transitan habitualmente por esta zona norte notarán una reducción notable en sus tiempos de viaje habituales. Las frecuencias de paso se han restablecido por completo según los horarios previstos por la compañía.",
           "source": "saudade desk",
-          "source_date": "2026-12-17"
+          "source_date": "2026-12-18"
         },
         {
           "n": "02",
-          "headline": "Noventa mil vehículos circulan a diario por el nuevo túnel de la Castellana.",
-          "lede": "La infraestructura viaria redistribuye el tráfico en el eje principal.",
-          "body": "Desde este jueves, el nuevo paso subterráneo de la Castellana absorbe un flujo estimado de 90000 vehículos diarios, aliviando la superficie urbana. Los conductores experimentan una circulación más directa bajo el asfalto madrileño, reduciendo los tiempos de trayecto norte-sur. Este despliegue de ingeniería urbana transforma el paisaje cotidiano de la avenida más emblemática de la ciudad. Mientras tanto, la actividad cultural anticipa citas musicales como el festival que Carolina Durante prepara en Fuenlabrada o las previsiones para el Mad Cool de 2027. La ciudad avanza hacia un modelo de tránsito más canalizado.",
+          "headline": "El tren de alta velocidad hacia Sevilla recupera sus frecuencias.",
+          "lede": "La conexión ferroviaria restablece la normalidad con controles reforzados.",
+          "body": "Las conexiones ferroviarias de alta velocidad con destino al sur peninsular operan de nuevo con sus itinerarios habituales. Los pasajeros encontrarán mayores controles de seguridad en los accesos a los andenes principales de la estación. Esta medida busca garantizar un tránsito fluido y seguro durante los desplazamientos de temporada. El tipo de cambio oficial se sitúa este mes en 1 USD por cada 0.93 EUR, un dato a tener en cuenta para visitantes extranjeros. Se recomienda llegar con unos minutos adicionales de margen debido a los protocolos implementados en el control de equipajes. La puntualidad de los convoyes se mantiene dentro de los estándares habituales de la red.",
           "source": "saudade desk",
-          "source_date": "2026-12-17"
+          "source_date": "2026-12-18"
         },
         {
           "n": "03",
-          "headline": "Las oficinas públicas cierran por festivo el 25 y el 26 de diciembre.",
-          "lede": "La administración y los bancos pausan su actividad por Navidad y San Esteban.",
-          "body": "Con motivo de las festividades oficiales de Navidad el 25 de diciembre y el Día de San Esteban el 26 de diciembre, la administración pública, las oficinas bancarias y los servicios postales permanecerán cerrados en Madrid. Los residentes y visitantes deben planificar sus gestiones administrativas con antelación para evitar inconvenientes durante estas jornadas de descanso institucional. Las calles comerciales conservan su animación habitual bajo las luces de invierno, pero los trámites oficiales quedan suspendidos temporalmente. Conviene tener presentes estas fechas al organizar cualquier compromiso bancario o institucional en la capital.",
+          "headline": "El Parque Castellana abre nuevas conexiones urbanas en el norte.",
+          "lede": "La intervención integra un nuevo túnel para mejorar la movilidad.",
+          "body": "La zona norte de la ciudad estrena un nuevo diseño paisajístico y viario que transforma el entorno urbano. El proyecto incluye un túnel soterrado que agiliza el tráfico rodado mientras prioriza el espacio peatonal en la superficie. Esta intervención forma parte de la transformación vinculada al desarrollo de Madrid Nuevo Norte. Los paseantes ya pueden recorrer las nuevas zonas verdes que conectan los barrios colindantes sin interrupciones. El tipo de cambio actual se fija en 1 USD equivalente a 0.93 EUR para cualquier gestión financiera. Este nuevo pulmón verde invita a caminar con tranquilidad aprovechando las horas centrales del día antes de la caída del sol.",
           "source": "saudade desk",
-          "source_date": "2026-12-17"
+          "source_date": "2026-12-18"
         }
       ]
     },
@@ -40,27 +40,27 @@
       "items": [
         {
           "n": "01",
-          "headline": "La lluvia y el aire moderado acompañan el atardecer barcelonés.",
-          "lede": "El termómetro marca entre 10°C y 13°C con 21.2mm de precipitación acumulada.",
-          "body": "El cielo barcelonés se muestra plomizo este miércoles, registrando una temperatura que oscila entre los 10°C y los 13°C y una precipitación acumulada de 21.2mm de lluvia. La puesta de sol se produce puntualmente a las 17:22, marcando las tardes más breves del año en el litoral mediterráneo. La calidad del aire se sitúa en niveles moderados, con un registro de PM2.5 de 24 que aconseja prudencia a los transeúntes sensibles. Las calles húmedas reflejan el brillo tenue del alumbrado urbano mientras los ciudadanos caminan abrigados. El tipo de cambio monetario se sitúa en 1 USD por cada 0.93 EUR en las oficinas de cambio locales.",
+          "headline": "La llovizna ligera acompaña los paseos vespertinos por la ciudad.",
+          "lede": "Las temperaturas oscilan entre 10 y 14°C con una mínima precipitación registrada.",
+          "body": "El ambiente fresco invita a recorrer las calles con abrigo ligero mientras el cielo se mantiene cubierto. Se han registrado apenas 0.2mm de precipitación en forma de llovizna fina que apenas moja el pavimento. La calidad del aire se mantiene en niveles considerados justos, con un registro de PM2.5 de 10. La puesta de sol se produce puntualmente a las 17:23, adelantando la llegada de la penumbra a los callejones del barrio gótico. El tipo de cambio oficial permanece en 1 USD por cada 0.93 EUR para las transacciones comerciales habituales. Los cafés de acera ofrecen refugio contra la humedad mientras la ciudad se prepara para la inminente llegada de los festejos navideños.",
           "source": "saudade desk",
-          "source_date": "2026-12-17"
+          "source_date": "2026-12-18"
         },
         {
           "n": "02",
-          "headline": "El universo creativo de Los Javis llega al Espai Movistar.",
-          "lede": "La exposición reúne vestuario original y piezas icónicas en la ciudad.",
-          "body": "La agenda cultural de la ciudad se enriquece con la llegada de la exposición de Los Javis al Espai Movistar, permitiendo contemplar desde la ropa de Penélope Cruz hasta la escultura original de San Sebastián de La bola negra. Paralelamente, el CSIC homenajea a Francisco Ibáñez con la muestra La ciencia de Mortadelo y Filemón en los espacios culturales barceloneses. Estas propuestas conviven con el anuncio de futuros eventos musicales, como el festival propio que el grupo Carolina Durante organizará próximamente en Barcelona para presentar su nuevo repertorio discográfico. La oferta artística ofrece refugio frente a la humedad exterior.",
+          "headline": "La Sagrera da luz verde a su nuevo parque y zona residencial.",
+          "lede": "El planeamiento urbanístico avanza con la aprobación de nuevos espacios.",
+          "body": "El sector urbanístico de La Sagrera avanza hacia su consolidación definitiva tras recibir el respaldo municipal definitivo. El proyecto contempla la creación de una amplia zona verde acompañada de nuevos equipamientos para el barrio. La calidad del aire se sitúa en niveles justos con un índice PM2.5 de 10, ideal para pasear al aire libre. Con temperaturas que se mueven entre 10 y 14°C, el entorno invita a observar la evolución de las obras desde los márgenes habilitados. La puesta de sol sobre el nuevo sector se adelanta a las 17:23, tiñendo el horizonte de tonos grisáceos. El tipo de cambio monetario se mantiene en 1 USD igual a 0.93 EUR.",
           "source": "saudade desk",
-          "source_date": "2026-12-17"
+          "source_date": "2026-12-18"
         },
         {
           "n": "03",
-          "headline": "El cierre festivo del 25 y el 26 de diciembre altera la rutina administrativa.",
-          "lede": "Bancos y oficinas gubernamentales pausan sus servicios por las festividades navideñas.",
-          "body": "Las jornadas del 25 de diciembre por Navidad y del 26 de diciembre por el día de San Esteban conllevan el cierre generalizado de administraciones públicas, entidades bancarias y oficinas de correos en toda Barcelona. Los residentes aprovechan estos días festivos para el descanso y el encuentro familiar, mientras el comercio de barrio adapta sus horarios a las celebraciones. Es recomendable resolver cualquier transferencia o trámite burocrático antes de estas fechas señaladas en el calendario laborable. La ciudad experimenta un ritmo más pausado durante estas dos jornadas consecutivas de festividad oficial.",
+          "headline": "Nuevos establecimientos hoteleros se integran en el tejido urbano.",
+          "lede": "Las sentencias judiciales permiten la apertura de espacios en La Rambla.",
+          "body": "El emblemático paseo de La Rambla acoge la apertura de un nuevo establecimiento hotelero tras resolverse los trámites pendientes. La actividad comercial en el centro histórico continúa adaptándose a las normativas vigentes dictadas por los tribunales. Los visitantes que caminan por la zona experimentan una temperatura de entre 10 y 14°C bajo cielos nublados. La leve llovizna de 0.2mm apenas altera el ritmo de los transeúntes que observan los escaparates navideños. La puesta de sol ocurre a las 17:23, momento en que las luces artificiales comienzan a iluminar el pavimento húmedo. La moneda extranjera cotiza estable a razón de 1 USD por 0.93 EUR.",
           "source": "saudade desk",
-          "source_date": "2026-12-17"
+          "source_date": "2026-12-18"
         }
       ]
     },
@@ -69,27 +69,27 @@
       "items": [
         {
           "n": "01",
-          "headline": "Una jornada cálida y lluviosa exige protección solar y paraguas.",
-          "lede": "El mercurio alcanza los 34°C con previsión de chubascos y un índice UV muy alto.",
-          "body": "El clima porteño se muestra exigente este miércoles, con temperaturas que varían entre los 24°C y los 34°C y chubascos intermitentes que suman unos 4mm de precipitación. El sol alcanza un índice UV muy alto de valor 9, haciendo imprescindible el uso de protección adecuada durante las horas centrales del día, a pesar de la nubosidad y la lluvia. La puesta de sol se registra a las 20:04, alargando una tarde luminosa y cálida en los parques de la ciudad. La calidad del aire se mantiene en niveles razonablemente buenos, con un registro de PM2.5 de 14 en las estaciones de monitoreo ambiental.",
+          "headline": "Tormentas y granizo marcan la jornada en la capital austral.",
+          "lede": "Las temperaturas oscilan entre 19 y 29°C con un registro pluviométrico intenso.",
+          "body": "El clima de la ciudad experimenta un cambio brusco con la llegada de tormentas acompañadas de ocasional caída de granizo. Se han acumulado 11.7mm de precipitación en pocas horas, refrescando ligeramente el ambiente tras el calor diurno. La calidad del aire se mantiene en niveles moderados, registrando un valor de PM2.5 de 15. La puesta de sol se retrasa hasta las 20:04, ofreciendo una tarde luminosa a pesar de la inestabilidad atmosférica. Los espacios públicos como el Parque Patricios reducen temporalmente su actividad al aire libre debido a la alerta meteorológica. Se aconseja precaución en los desplazamientos urbanos mientras el sistema frontal atraviesa la región metropolitana.",
           "source": "saudade desk",
-          "source_date": "2026-12-17"
+          "source_date": "2026-12-18"
         },
         {
           "n": "02",
-          "headline": "Los mercados navideños al aire libre abren en plazas y parques.",
-          "lede": "Parque Patricios, Centenario y Villa Urquiza acogen ferias nocturnas gratuitas.",
-          "body": "Los espacios verdes de la capital federal recuperan el pulso comunitario con la apertura de los tradicionales mercados navideños al aire libre en Parque Patricios, Parque Centenario y Villa Urquiza. Estas ferias ofrecen acceso gratuito en horario nocturno, permitiendo recorrer puestos artesanales bajo la brisa cálida de diciembre. En paralelo, la ciudad acoge importantes eventos culturales como la gran exposición internacional dedicada a Raffaella Carrà y el Festival Internacional de Arte Queer, que cuenta con la participación de figuras como Eduardo Casanova y un enfoque especial en la obra de Rosa von Praunheim. La oferta estival combina el paseo nocturno con la vanguardia artística.",
+          "headline": "Los mercados navideños despliegan su oferta al aire libre.",
+          "lede": "Parque Patricios y Parque Centenario acogen puestos artesanales nocturnos.",
+          "body": "Los tradicionales mercados navideños se instalan en plazas y parques emblemáticos con entrada totalmente gratuita. Los vecinos pueden recorrer los puestos artesanales en horario nocturno aprovechando la tregua de las altas temperaturas. A pesar de los 11.7mm de lluvia caída recientemente, la actividad comercial y cultural recupera su pulso habitual. El termómetro se mueve entre 19 y 29°C, propiciando paseos nocturnos bajo el cielo estival porteño. La calidad del aire moderada, con PM2.5 en 15, acompaña este recorrido por el diseño local. El atardecer se extiende hasta las 20:04, permitiendo disfrutar de largas horas de luz crepuscular antes de la apertura de los puestos.",
           "source": "saudade desk",
-          "source_date": "2026-12-17"
+          "source_date": "2026-12-18"
         },
         {
           "n": "03",
-          "headline": "El 25 de diciembre marca el cese temporal de oficinas y bancos.",
-          "lede": "La festividad navideña suspende los trámites administrativos en la ciudad.",
-          "body": "Con motivo de la celebración de la Navidad el 25 de diciembre, las oficinas gubernamentales, las entidades bancarias y las dependencias administrativas de Buenos Aires permanecerán cerradas al público. Los ciudadanos y viajeros deben anticipar cualquier gestión financiera o postal necesaria antes de esta jornada de festividad nacional. Los espacios públicos y paseos comerciales operarán con la tónica propia de los días feriados, marcados por el encuentro familiar y el descanso. Conviene tener presente esta pausa institucional al planificar la actividad durante la semana.",
+          "headline": "El programa Más Servicios cierra el año en Parque Patricios.",
+          "lede": "Las últimas dos jornadas ofrecen atención ciudadana descentralizada.",
+          "body": "El operativo municipal de atención itinerante despide el calendario anual con dos jornadas especiales en el barrio. Los vecinos aprovechan para realizar gestiones cotidianas en los gazebos instalados en las plazas del vecindario. Con registros térmicos que van de 19 a 29°C, la jornada transcurre entre nubes tras la tormenta que dejó 11.7mm de agua. La puesta de sol a las 20:04 marca el cierre de las actividades al aire libre previstas para el día de hoy. La calidad del aire se sitúa en un nivel moderado, con un índice PM2.5 de 15. Las ferias y mercados cercanos complementan la oferta institucional en este tramo final del mes.",
           "source": "saudade desk",
-          "source_date": "2026-12-17"
+          "source_date": "2026-12-18"
         }
       ]
     }

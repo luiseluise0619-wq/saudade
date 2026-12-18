@@ -1,9 +1,101 @@
 {
   "edition": "es",
-  "updated": "2026-12-17T06:00:00+09:00",
+  "updated": "2026-12-18T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2026-12-18T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "Madrid",
+          "items": [
+            {
+              "n": "01",
+              "headline": "La Línea 10 de Metro reabre entre Cuzco y Nuevos Ministerios.",
+              "lede": "El tramo recupera la normalidad para los desplazamientos diarios por el norte.",
+              "body": "Los trayectos cotidianos recuperan su fluidez habitual tras la finalización de los trabajos en la red suburbana. Las estaciones intermedias vuelven a recibir viajeros con total normalidad operativa desde primera hora de la mañana. Conviene recordar que el tipo de cambio oficial se mantiene estable en 1 USD frente a 0.93 EUR para las transacciones internacionales. La recuperación de este tramo alivia considerablemente el tráfico subterráneo en una de las arterias más transitadas de la capital. Los residentes que transitan habitualmente por esta zona norte notarán una reducción notable en sus tiempos de viaje habituales. Las frecuencias de paso se han restablecido por completo según los horarios previstos por la compañía.",
+              "source": "saudade desk",
+              "source_date": "2026-12-18"
+            },
+            {
+              "n": "02",
+              "headline": "El tren de alta velocidad hacia Sevilla recupera sus frecuencias.",
+              "lede": "La conexión ferroviaria restablece la normalidad con controles reforzados.",
+              "body": "Las conexiones ferroviarias de alta velocidad con destino al sur peninsular operan de nuevo con sus itinerarios habituales. Los pasajeros encontrarán mayores controles de seguridad en los accesos a los andenes principales de la estación. Esta medida busca garantizar un tránsito fluido y seguro durante los desplazamientos de temporada. El tipo de cambio oficial se sitúa este mes en 1 USD por cada 0.93 EUR, un dato a tener en cuenta para visitantes extranjeros. Se recomienda llegar con unos minutos adicionales de margen debido a los protocolos implementados en el control de equipajes. La puntualidad de los convoyes se mantiene dentro de los estándares habituales de la red.",
+              "source": "saudade desk",
+              "source_date": "2026-12-18"
+            },
+            {
+              "n": "03",
+              "headline": "El Parque Castellana abre nuevas conexiones urbanas en el norte.",
+              "lede": "La intervención integra un nuevo túnel para mejorar la movilidad.",
+              "body": "La zona norte de la ciudad estrena un nuevo diseño paisajístico y viario que transforma el entorno urbano. El proyecto incluye un túnel soterrado que agiliza el tráfico rodado mientras prioriza el espacio peatonal en la superficie. Esta intervención forma parte de la transformación vinculada al desarrollo de Madrid Nuevo Norte. Los paseantes ya pueden recorrer las nuevas zonas verdes que conectan los barrios colindantes sin interrupciones. El tipo de cambio actual se fija en 1 USD equivalente a 0.93 EUR para cualquier gestión financiera. Este nuevo pulmón verde invita a caminar con tranquilidad aprovechando las horas centrales del día antes de la caída del sol.",
+              "source": "saudade desk",
+              "source_date": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "city": "Barcelona",
+          "items": [
+            {
+              "n": "01",
+              "headline": "La llovizna ligera acompaña los paseos vespertinos por la ciudad.",
+              "lede": "Las temperaturas oscilan entre 10 y 14°C con una mínima precipitación registrada.",
+              "body": "El ambiente fresco invita a recorrer las calles con abrigo ligero mientras el cielo se mantiene cubierto. Se han registrado apenas 0.2mm de precipitación en forma de llovizna fina que apenas moja el pavimento. La calidad del aire se mantiene en niveles considerados justos, con un registro de PM2.5 de 10. La puesta de sol se produce puntualmente a las 17:23, adelantando la llegada de la penumbra a los callejones del barrio gótico. El tipo de cambio oficial permanece en 1 USD por cada 0.93 EUR para las transacciones comerciales habituales. Los cafés de acera ofrecen refugio contra la humedad mientras la ciudad se prepara para la inminente llegada de los festejos navideños.",
+              "source": "saudade desk",
+              "source_date": "2026-12-18"
+            },
+            {
+              "n": "02",
+              "headline": "La Sagrera da luz verde a su nuevo parque y zona residencial.",
+              "lede": "El planeamiento urbanístico avanza con la aprobación de nuevos espacios.",
+              "body": "El sector urbanístico de La Sagrera avanza hacia su consolidación definitiva tras recibir el respaldo municipal definitivo. El proyecto contempla la creación de una amplia zona verde acompañada de nuevos equipamientos para el barrio. La calidad del aire se sitúa en niveles justos con un índice PM2.5 de 10, ideal para pasear al aire libre. Con temperaturas que se mueven entre 10 y 14°C, el entorno invita a observar la evolución de las obras desde los márgenes habilitados. La puesta de sol sobre el nuevo sector se adelanta a las 17:23, tiñendo el horizonte de tonos grisáceos. El tipo de cambio monetario se mantiene en 1 USD igual a 0.93 EUR.",
+              "source": "saudade desk",
+              "source_date": "2026-12-18"
+            },
+            {
+              "n": "03",
+              "headline": "Nuevos establecimientos hoteleros se integran en el tejido urbano.",
+              "lede": "Las sentencias judiciales permiten la apertura de espacios en La Rambla.",
+              "body": "El emblemático paseo de La Rambla acoge la apertura de un nuevo establecimiento hotelero tras resolverse los trámites pendientes. La actividad comercial en el centro histórico continúa adaptándose a las normativas vigentes dictadas por los tribunales. Los visitantes que caminan por la zona experimentan una temperatura de entre 10 y 14°C bajo cielos nublados. La leve llovizna de 0.2mm apenas altera el ritmo de los transeúntes que observan los escaparates navideños. La puesta de sol ocurre a las 17:23, momento en que las luces artificiales comienzan a iluminar el pavimento húmedo. La moneda extranjera cotiza estable a razón de 1 USD por 0.93 EUR.",
+              "source": "saudade desk",
+              "source_date": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "city": "Buenos Aires",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Tormentas y granizo marcan la jornada en la capital austral.",
+              "lede": "Las temperaturas oscilan entre 19 y 29°C con un registro pluviométrico intenso.",
+              "body": "El clima de la ciudad experimenta un cambio brusco con la llegada de tormentas acompañadas de ocasional caída de granizo. Se han acumulado 11.7mm de precipitación en pocas horas, refrescando ligeramente el ambiente tras el calor diurno. La calidad del aire se mantiene en niveles moderados, registrando un valor de PM2.5 de 15. La puesta de sol se retrasa hasta las 20:04, ofreciendo una tarde luminosa a pesar de la inestabilidad atmosférica. Los espacios públicos como el Parque Patricios reducen temporalmente su actividad al aire libre debido a la alerta meteorológica. Se aconseja precaución en los desplazamientos urbanos mientras el sistema frontal atraviesa la región metropolitana.",
+              "source": "saudade desk",
+              "source_date": "2026-12-18"
+            },
+            {
+              "n": "02",
+              "headline": "Los mercados navideños despliegan su oferta al aire libre.",
+              "lede": "Parque Patricios y Parque Centenario acogen puestos artesanales nocturnos.",
+              "body": "Los tradicionales mercados navideños se instalan en plazas y parques emblemáticos con entrada totalmente gratuita. Los vecinos pueden recorrer los puestos artesanales en horario nocturno aprovechando la tregua de las altas temperaturas. A pesar de los 11.7mm de lluvia caída recientemente, la actividad comercial y cultural recupera su pulso habitual. El termómetro se mueve entre 19 y 29°C, propiciando paseos nocturnos bajo el cielo estival porteño. La calidad del aire moderada, con PM2.5 en 15, acompaña este recorrido por el diseño local. El atardecer se extiende hasta las 20:04, permitiendo disfrutar de largas horas de luz crepuscular antes de la apertura de los puestos.",
+              "source": "saudade desk",
+              "source_date": "2026-12-18"
+            },
+            {
+              "n": "03",
+              "headline": "El programa Más Servicios cierra el año en Parque Patricios.",
+              "lede": "Las últimas dos jornadas ofrecen atención ciudadana descentralizada.",
+              "body": "El operativo municipal de atención itinerante despide el calendario anual con dos jornadas especiales en el barrio. Los vecinos aprovechan para realizar gestiones cotidianas en los gazebos instalados en las plazas del vecindario. Con registros térmicos que van de 19 a 29°C, la jornada transcurre entre nubes tras la tormenta que dejó 11.7mm de agua. La puesta de sol a las 20:04 marca el cierre de las actividades al aire libre previstas para el día de hoy. La calidad del aire se sitúa en un nivel moderado, con un índice PM2.5 de 15. Las ferias y mercados cercanos complementan la oferta institucional en este tramo final del mes.",
+              "source": "saudade desk",
+              "source_date": "2026-12-18"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2026-12-17T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "Con motivo de la celebración de Navidad el 2026-12-25, las oficinas gubernamentales, bancos y dependencias postales de Buenos Aires suspenderán su actividad habitual. Las condiciones meteorológicas actuales muestran un cielo overcast con temperaturas que se mueven entre los 20°C y los 24°C. El índice UV se sitúa en un nivel de 9, muy alto, mientras que la calidad del aire permanece fair con un PM2.5 de 6. El sol se despide a las 19:59, dejando una noche cálida. Se recomienda resolver trámites bancarios con suficiente antelación ante el inminente cese de servicios administrativos por el descanso festivo.",
               "source": "saudade desk",
               "source_date": "2026-12-11"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-12-10T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "Madrid",
-          "items": [
-            {
-              "n": "01",
-              "headline": "La niebla matinal persiste en la capital con temperaturas de -1 a 11°C.",
-              "lede": "El termómetro desciende en las primeras horas y exige abrigo denso en los paseos urbanos.",
-              "body": "La niebla densa cubre los espacios abiertos de Madrid durante las primeras horas del día. Las temperaturas oscilan entre -1 y 11°C, marcando un ambiente típicamente invernal en la meseta. Los paseos por el Parque del Retiro requieren prendas térmicas y calzado adecuado para la humedad. El atardecer llega puntual a las 17:48, acortando las horas de luz natural para la lectura al aire libre. Conviene planificar los trayectos a pie antes de que la bruma nocturna enfríe de nuevo las calles y plazas.",
-              "source": "saudade desk",
-              "source_date": "2026-12-10"
-            },
-            {
-              "n": "02",
-              "headline": "La calidad del aire registra niveles de PM2.5 en 18 en el centro.",
-              "lede": "Los medidores ambientales aconsejan precaución en la movilidad urbana para los colectivos sensibles.",
-              "body": "Las partículas finas PM2.5 se sitúan en 18 en las estaciones de medición de la almendra central. Este registro indica una calidad del aire pobre que aconseja moderar el esfuerzo físico intenso en la vía pública. Los ciclistas habituales optan por rutas secundarias o combinan sus desplazamientos con la red de metro subterráneo. La atmósfera densa retiene los gases de la circulación urbana debido a la inversión térmica matinal. Es preferible elegir las horas centrales del día para transitar por las grandes avenidas de la ciudad.",
-              "source": "saudade desk",
-              "source_date": "2026-12-10"
-            },
-            {
-              "n": "03",
-              "headline": "El tipo de cambio oficial se sitúa en 1 USD equivalente a 0.92 EUR.",
-              "lede": "Las transacciones internacionales reflejan esta cotización en los mercados financieros de la zona euro.",
-              "body": "La cotización monetaria establece que 1 USD equivale a 0.92 EUR en las operaciones de cambio actuales. Esta proporción influye en el presupuesto de los viajeros procedentes de Norteamérica que visitan los comercios tradicionales madrileños. Las librerías de viejo y los cafés históricos mantienen sus tarifas habituales pese a las fluctuaciones de divisa. Conviene revisar las comisiones bancarias antes de realizar pagos con tarjeta en los mercados municipales. Los cajeros automáticos operan con normalidad bajo el tipo de cambio fijado para la jornada.",
-              "source": "saudade desk",
-              "source_date": "2026-12-10"
-            }
-          ]
-        },
-        {
-          "city": "Barcelona",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Barcelona registra cielos parcialmente nublados con temperaturas entre 9 y 14°C.",
-              "lede": "El clima mediterráneo ofrece una tregua templada ideal para caminar sin prisa por el frente marítimo.",
-              "body": "El litoral barcelonés amanece con nubes dispersas y un ambiente fresco que oscila entre los 9 y 14°C. La nubosidad parcial suaviza la luz sobre los espigones y los paseos marítimos del Poblenou. El poniente deja una tarde tranquila con ocaso previsto a las 17:21 frente al puerto. Los cafés con terraza mantienen mantas ligeras para los clientes que prefieren la lectura exterior. Es un momento propicio para recorrer los jardines históricos sin la masificación de los meses estivales.",
-              "source": "saudade desk",
-              "source_date": "2026-12-10"
-            },
-            {
-              "n": "02",
-              "headline": "El índice PM2.5 marca 17 con calidad de aire moderada en los barrios.",
-              "lede": "Las mediciones atmosféricas muestran estabilidad en los distritos colindantes con las rondas de circunvalación.",
-              "body": "Los registros de calidad del aire sitúan el PM2.5 en 17, un valor considerado moderado para la capital catalana. La brisa marina ayuda a dispersar los contaminantes acumulados durante las horas punta de tráfico rodado. Los peatones que cruzan el Eixample apenas perciben restricciones en su deambular cotidiano por las aceras anchas. Las zonas verdes urbanas actúan como pequeños pulmones que equilibran el entorno metropolitano. Conviene disfrutar de los parques públicos con la tranquilidad de una atmósfera estable y sin sobresaltos.",
-              "source": "saudade desk",
-              "source_date": "2026-12-10"
-            },
-            {
-              "n": "03",
-              "headline": "La paridad monetaria opera a 1 USD por cada 0.92 EUR en ventanilla.",
-              "lede": "Los visitantes extranjeros calculan sus gastos cotidianos bajo este valor de referencia europeo.",
-              "body": "El cambio de moneda mantiene la proporción de 1 USD igual a 0.92 EUR en las oficinas financieras locales. Esta estabilidad favorece la adquisición de libros, entradas para museos y artesanía en el Barrio Gótico. Los mercados de abastos aceptan pagos electrónicos adaptados automáticamente a esta tasa internacional. Los viajeros pueden planificar sus compras con previsión en los establecimientos adheridos al sistema de devolución de impuestos. Las entidades bancarias operan con su horario habitual en toda la red urbana.",
-              "source": "saudade desk",
-              "source_date": "2026-12-10"
-            }
-          ]
-        },
-        {
-          "city": "Buenos Aires",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Tormentas y 16mm de precipitación marcan la jornada porteña con 17 a 28°C.",
-              "lede": "El calor húmedo cede temporalmente ante el paso de chaparrones intensos en los barrios del sur.",
-              "body": "La atmósfera porteña se agita con un registro de 16mm de precipitación y tormentas aisladas durante el día. Los termómetros se mueven entre los 17 y 28°C, configurando un escenario de humedad elevada típica de diciembre. El agua de lluvia limpia las veredas de baldosa calcárea en San Telmo y en el barrio de Palermo. Conviene llevar paraguas resistente y calzado impermeable para sortear los charcos en las esquinas sin semáforo. La caída del sol a las 19:59 devuelve una luz plomiza sobre las cúpulas de la Avenida de Mayo.",
-              "source": "saudade desk",
-              "source_date": "2026-12-10"
-            },
-            {
-              "n": "02",
-              "headline": "El índice UV alcanza el nivel 9 muy alto bajo la nubosidad.",
-              "lede": "Los especialistas recuerdan la necesidad de proteger la piel ante la radiación solar filtrada.",
-              "body": "A pesar de la inestabilidad climática, el índice UV se eleva hasta el nivel 9, considerado muy alto para la región. Las nubes de tormenta no impiden el paso de la radiación ultravioleta en los momentos de claridad intermitente. Los caminantes que recorren los Bosques de Palermo deben extremar las precauciones si deciden sentarse al aire libre. Las farmacias del barrio atienden consultas sobre protectores solares adecuados para esta época estival. Es prudente buscar la sombra de los ombúes centenarios durante las horas de mayor insolación.",
-              "source": "saudade desk",
-              "source_date": "2026-12-10"
-            },
-            {
-              "n": "03",
-              "headline": "La calidad del aire se mantiene en niveles de PM2.5 en 2.",
-              "lede": "Los vientos y la lluvia garantizan una atmósfera limpia y despejada de partículas contaminantes.",
-              "body": "El nivel de PM2.5 se sitúa en 2, reflejando una calidad del aire excelente en toda la geografía urbana. Las tormentas recientes han barrido el polvo en suspensión, dejando un horizonte diáfano hacia el Río de la Plata. Los corredores matutinos aprovechan los espacios verdes sin rastro de polución en el ambiente. Las librerías de la Avenida Corrientes abren sus puertas con el aroma fresco que deja la lluvia en la calle. Es un día óptimo para observar la arquitectura de la ciudad con total nitidez visual.",
-              "source": "saudade desk",
-              "source_date": "2026-12-10"
             }
           ]
         }
