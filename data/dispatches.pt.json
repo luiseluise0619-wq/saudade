@@ -1,95 +1,95 @@
 {
   "edition": "pt",
-  "filed_at": "2026-12-17T06:00:00+09:00",
-  "next_filing": "2026-12-17T21:00:00+00:00",
+  "filed_at": "2026-12-20T06:00:00+09:00",
+  "next_filing": "2026-12-20T21:00:00+00:00",
   "ai_assisted": true,
   "ai_reviewed": true,
   "ai_disclosure": "Grounded in real public data (weather via Open-Meteo, public holidays via Nager.Date) where available, phrased by AI (Gemini) and AI copy-reviewed against the saudade editorial rules. Written for this edition's readers — not translated from English. No human rewrite.",
   "cities": [
     {
-      "city": "Lisboa",
+      "city": "LISBOA",
       "items": [
         {
           "n": "01",
-          "headline": "A taxa de câmbio estabiliza nos mercados globais.",
-          "lede": "O valor de referência fixa-se em 1 USD para 0.93 EUR.",
-          "body": "A gestão financeira para quem chega de fora encontra agora uma referência clara com a taxa de câmbio de 1 USD para 0.93 EUR. As trocas correntes nos estabelecimentos locais e transportes seguem o ritmo habitual da capital. Convirá prever numerário adicional para os dias que antecedem as interrupções festivas do final de dezembro. A conversão mantém-se estável nas principais casas de câmbio e instituições bancárias da Baixa. Os residentes aproveitam a estabilidade monetária para assegurar as últimas compras de época antes do encerramento dos serviços. Esta consistência cambial facilita o planeamento financeiro de estadias prolongadas na cidade.",
+          "headline": "O céu cinzento de Lisboa cobre os últimos dias antes do Natal.",
+          "lede": "A temperatura oscila entre 10 e 15°C num sábado totalmente encoberto.",
+          "body": "As ruas mantêm-se calmas sob o céu fechado e o ar limpo, registando um índice PM2.5 de 5. A taxa de câmbio encontra-se estável em 1 USD para 0.93 EUR, facilitando as trocas comerciais habituais na baixa da cidade. Com o Natal a aproximar-se na próxima semana, os serviços públicos e as repartições do Estado preparam-se para fechar portas nos dias festivos. É o momento ideal para visitar a exposição sobre os 50 anos de carreira de Tim, dos Xutos & Pontapés, patente até sábado. A mostra serve para fechar um ciclo artístico marcante e oferece abrigo contra a humidade exterior. Os residentes aproveitam a atmosfera contida para caminhar sem pressas pela zona ribeirinha.",
           "source": "saudade desk",
-          "source_date": "2026-12-17"
+          "source_date": "2026-12-20"
         },
         {
           "n": "02",
-          "headline": "As salas de exposição abrem as portas neste fim de semana.",
-          "lede": "A programação cultural reúne novas tendências artísticas e criadores contemporâneos na cidade.",
-          "body": "As exposições em Lisboa que tem de ver este fim-de-semana convidam a percorrer o pulso cultural da capital. Espaços criativos acolhem o Festival Juntas Hacemos Más, reunindo 50 artistas em Lisboa numa celebração de partilha. Paralelamente, o Festival Emergente apresenta a nova geração da música portuguesa em Lisboa, mostrando sonoridades inéditas. Para quem procura outras linguagens visuais, o Tribeca Festival Lisboa continua a marcar o roteiro cultural com propostas cinematográficas distintas. É recomendável verificar os horários específicos de cada polo expositivo, pois a proximidade das datas festivas altera ligeiramente a circulação de visitantes.",
+          "headline": "A Marina do Parque das Nações avança para uma nova fase.",
+          "lede": "A Assembleia Municipal aprovou o concurso público internacional para a concessão.",
+          "body": "O espaço ribeirinho prepara-se para receber novos operadores que garantam a dinamização da náutica de recreio e das zonas pedonais adjacentes. A decisão administrativa foi tomada sem sobressaltos, garantindo a continuidade das atividades na zona oriental da cidade. Paralelamente, a programação cultural da capital continua a expandir-se com o anúncio de novos eventos para os próximos meses, como o Festival Kontornu, cuja estreia absoluta está marcada para março de 2027. Para quem explora a cidade neste sábado de 10 a 15°C e céu encoberto, o ambiente convida a passeios longos junto ao Tejo. Os cafés abrigados recebem quem procura refúgio térmico e uma pausa tranquila antes do bulício natalício.",
           "source": "saudade desk",
-          "source_date": "2026-12-17"
+          "source_date": "2026-12-20"
         },
         {
           "n": "03",
-          "headline": "O calendário de feriados aproxima-se com fechos programados.",
-          "lede": "Os serviços públicos e as instituições bancárias preparam a interrupção da próxima semana.",
-          "body": "O descanso oficial do Natal (2026-12-25) trará uma pausa generalizada às ruas da cidade, seguida de perto pela Primeira Oitava (2026-12-26). Os serviços públicos, repartições do Estado e balcões bancários suspenderão o atendimento ao público nestas datas. Os viajantes devem antecipar qualquer gestão burocrática ou levantamento de documentação necessária para evitar constrangimentos. O comércio tradicional e os mercados locais ajustarão os horários de funcionamento para aceder às festividades familiares. As ruas históricas ganham um silêncio particular nestes dias de pausa coletiva, convidando a passeios tranquilos pelas praças desertas.",
+          "headline": "A música e a arte independente ocupam os espaços culturais lisboetas.",
+          "lede": "O festival Juntas Hacemos Más reúne 50 artistas na capital.",
+          "body": "A iniciativa artística cruza diferentes linguagens estéticas e atrai públicos diversos aos palcos da cidade. O ambiente cultural contrasta com a sobriedade do clima, marcado por nuvens persistentes e termómetros entre 10 e 15°C. A proximidade do Natal, a 25 de dezembro, e da Primeira Oitava, a 26 de dezembro, altera gradualmente o ritmo dos transportes e dos pequenos comércios de bairro. Quem viaja com divisas estrangeiras beneficia de uma cotação estável de 0.93 EUR por cada 1 USD. A qualidade do ar permanece em níveis muito aceitáveis, com o indicador PM2.5 nos 5. As conversas nas esplanadas cobertas giram em torno da programação artística e da preparação lenta para as festividades de fim de ano.",
           "source": "saudade desk",
-          "source_date": "2026-12-17"
+          "source_date": "2026-12-20"
         }
       ]
     },
     {
-      "city": "Porto",
+      "city": "PORTO",
       "items": [
         {
           "n": "01",
-          "headline": "A chuva leve molda o ritmo das ruas nortenhas.",
-          "lede": "Os termómetros marcam entre 8 e 14°C sob precipitação de 11.1mm.",
-          "body": "A atmosfera portuense veste-se de cinzento húmido com a ocorrência de aguaceiros dispersos e uma temperatura que oscila entre 8 e 14°C. O pôr do sol ocorre pontualmente às 17:07, abreviando as horas de claridade nas margens do rio Douro. A qualidade do ar regista níveis moderados, com índice PM2.5 a 26, aconselhando alguma contenção a quem pratique exercício físico prolongado ao ar livre. A taxa de câmbio permanece estável em 1 USD para 0.93 EUR nos serviços financeiros da cidade. Os guarda-chuvas tornam-se indispensáveis para atravessar a Ribeira enquanto a brisa fresca sopra do oceano Atlântico.",
+          "headline": "Os duche e a precipitação leve marcam o sábado na Invicta.",
+          "lede": "Caem 5mm de chuva sob temperaturas entre 9 e 14°C.",
+          "body": "O pôr do sol ocorre cedo, pelas 17:08, tingindo o Douro de tons metálicos e cinzentos. A qualidade do ar mantém-se limpa, com PM2.5 a 5, enquanto a taxa de câmbio permanece fixada em 1 USD para 0.93 EUR. O Funicular dos Guindais continua encerrado devido à paragem prolongada de 5 meses, com reabertura prevista apenas para janeiro. Por esta razão, as caminhadas entre a Ribeira e a Batalha exigem subidas a pé pelas escadarias tradicionais. A chuva miúda obriga a passos firmes no granito molhado, criando uma atmosfera solitária e contemplativa nas ruas históricas. Os cafés tradicionais acolhem os residentes com vapor de café e abrigo contra a humidade persistente.",
           "source": "saudade desk",
-          "source_date": "2026-12-17"
+          "source_date": "2026-12-20"
         },
         {
           "n": "02",
-          "headline": "Serralves e Paranhos renovam a agenda cultural.",
-          "lede": "Novas direções artísticas e mostras de artesanato marcam o panorama da cidade.",
-          "body": "O Arquiteto Ricardo Bravo assume a direção do Parque Serralves, inaugurando um novo ciclo para este espaço emblemático da cidade. Na Casa da Cultura de Paranhos, a exposição de artesanato Arte com Amor revela o saber-fazer de criadores locais. A agenda destaca ainda a Visita Comentada por João Pinto dedicada aos 50 Anos de FC Porto numa Exposição Temporária imperdível. Nota também para o Festival Porta dos Fundos que regressa a Lisboa e ao Porto com o apoio da RFM, trazendo humor e sátira aos palcos nortenhos. Estes eventos dinamizam os espaços fechados, oferecendo abrigo seguro face aos aguaceiros que teimam em cair.",
+          "headline": "A memória futebolística e o rock habitam os espaços da Baixa.",
+          "lede": "As chuteiras de Samu estão em exposição na FC Porto Store.",
+          "body": "Os adeptos podem observar de perto o calçado do bis do avançado, num espaço dedicado na Baixa da Invicta. A poucos metros, o mítico Barracuda prepara o seu regresso definitivo num espaço icónico do Porto, devolvendo as noites de rock à rotina da cidade. Estas novidades culturais pontuam um sábado húmido, com 5mm de precipitação e temperaturas oscilando entre 9 e 14°C. Com o Natal a 25 de dezembro e o Ano Novo a 1 de janeiro à porta, os serviços públicos e os balcões bancários fecharão nos feriados. A conversão cambial mantém-se vantajosa e estável em 0.93 EUR por 1 USD para quem chega de fora. O ar fresco da foz convida a observar o rio sob um céu carregado de nuvens.",
           "source": "saudade desk",
-          "source_date": "2026-12-17"
+          "source_date": "2026-12-20"
         },
         {
           "n": "03",
-          "headline": "O Natal e a Primeira Oitava fecham os serviços públicos.",
-          "lede": "As instituições locais encerram portas para o descanso regulamentar do final de dezembro.",
-          "body": "Com a chegada iminente do Natal (2026-12-25) e da Primeira Oitava (2026-12-26), a cidade desacelera o seu funcionamento institucional. Repartições públicas, correios e bancos suspenderão o expediente habitual, priorizando as celebrações da época. Os visitantes devem assegurar transações financeiras atempadamente, tendo presente a taxa de câmbio de 1 USD para 0.93 EUR. Os transportes públicos operarão com horários reduzidos durante estes feriados obrigatórios. O comércio de bairro ajusta os horários, permitindo que residentes e comerciantes desfrutem do descanso festivo junto das suas famílias.",
+          "headline": "A cidade adapta-se ao ritmo lento das semanas festivas.",
+          "lede": "O repouso invernal instala-se nas praças e avenidas nortenhas.",
+          "body": "A interrupção temporária do Funicular dos Guindais altera os percursos habituais dos residentes, que aguardam pacientemente pela reabertura em janeiro. Com termómetros a marcarem entre 9 e 14°C e 5mm de chuva acumulada, o casaco pesado e o guarda-chuva tornam-se acessórios obrigatórios. A qualidade atmosférica é excelente, registando PM2.5 de 5. A proximidade do Natal, a 25 de dezembro, e da Primeira Oitava, a 26 de dezembro, esvazia os edifícios administrativos e lembra a necessidade de antecipar trâmites burocráticos. Nos balcões e lojas da Baixa, a taxa de 0.93 EUR por 1 USD orienta transações calmas. O Porto respira com vagar, entre o som da água da chuva e a expectativa das comemorações familiares.",
           "source": "saudade desk",
-          "source_date": "2026-12-17"
+          "source_date": "2026-12-20"
         }
       ]
     },
     {
-      "city": "Sintra",
+      "city": "SINTRA",
       "items": [
         {
           "n": "01",
-          "headline": "A serra abriga-se sob uma nebulosidade húmida.",
-          "lede": "Os termómetros marcam entre 11 e 14°C com aguaceiros ligeiros de 0.8mm.",
-          "body": "O microclima sintrense manifesta-se com temperaturas entre 11 e 14°C e uma precipitação residual de 0.8mm que umedece as calçadas históricas. O pôr do sol regista-se às 17:17, velando os palácios e jardins numa penumbra precoce e melancólica. A qualidade do ar é considerada fair, com PM2.5 a fixar-se em 3, garantindo uma atmosfera límpida entre a vegetação densa. A conversão monetária segue a bitola nacional de 1 USD para 0.93 EUR nos postos de atendimento. A neblina matinal envolve as torres do castelo, conferindo à paisagem aquela serenidade típica que atrai os observadores mais pacientes.",
+          "headline": "A Serra de Sintra envolve-se em nevoeiro e aguaceiros passageiros.",
+          "lede": "A temperatura oscila entre 11 e 14°C com 2.8mm de chuva.",
+          "body": "O ar húmido da serra desce sobre as ruas históricas, criando uma atmosfera de recolhimento típico do inverno. A qualidade do ar é muito boa, com o índice PM2.5 fixado em 4. A taxa de câmbio de 1 USD para 0.93 EUR mantém-se inalterada para os visitantes estrangeiros. Com o Natal a 25 de dezembro e o Ano Novo a 1 de janeiro a chegarem rapidamente, os serviços públicos e repartições oficiais preparam encerramentos temporários. A vila regista um movimento turístico contido, ideal para percorrer os trilhos arborizados sem a agitação estival. Os cafés servem chá quente enquanto a chuva miúda de 2.8mm molha os palácios e as pedras antigas da serra.",
           "source": "saudade desk",
-          "source_date": "2026-12-17"
+          "source_date": "2026-12-20"
         },
         {
           "n": "02",
-          "headline": "Os trilhos da serra requerem calçado adequado.",
-          "lede": "A combinação de humidade e declives acentuados pede cautela aos caminhantes.",
-          "body": "Os caminhos que serpenteiam a vegetação luxuriante apresentam-se escorregadios devido aos recentes e ligeiros aguaceiros. Os visitantes habituais evitam o ritmo apressado, preferindo contemplar a flora secular protegida pela neblina característica da montanha. Os jardins históricos mantêm a manutenção regular, recolhendo as folhas caídas que tapam os muros de pedra gasta. A circulação de veículos particulares na zona antiga permanece restrita, incentivando o uso de transportes ecológicos ou a caminhada a pé. É o momento ideal para escutar o som da água a correr pelas minas e fontes antigas.",
+          "headline": "A música ao vivo expande o horizonte cultural da vila.",
+          "lede": "O festival Às Vezes o Amor anuncia novos nomes no cartaz.",
+          "body": "Raquel Tavares, Luís Trigacheiro e Ena Pá 2000 juntam-se às celebrações musicais previstas para os próximos meses. A programação artística contrasta com o silêncio natural da serra sob 2.8mm de precipitação e termómetros entre 11 e 14°C. Outra novidade recente envolve a mudança do Festival Summer Fest, que abandona a Costa da Caparica para fixar morada na Praia Grande, em Sintra. Estas movimentações culturais animam o debate local, paralelamente à discussão comunitária sobre a proteção do Parque Natural de Sintra-Cascais. Os residentes caminham com prudência sob o céu cinzento, beneficiando de uma qualidade do ar com PM2.5 de 4. A vila prepara-se para os feriados natalícios com a serenidade habitual dos seus dias nublados.",
           "source": "saudade desk",
-          "source_date": "2026-12-17"
+          "source_date": "2026-12-20"
         },
         {
           "n": "03",
-          "headline": "As pausas festivas alteram o quotidiano da vila.",
-          "lede": "O Natal e a Primeira Oitava marcam o encerramento temporário das repartições.",
-          "body": "A proximidade do Natal (2026-12-25) e da Primeira Oitava (2026-12-26) impõe um compasso de espera nos serviços administrativos da vila. Órgãos locais, balcões bancários e repartições públicas fecham para cumprir o calendário oficial de descanso. Os viajantes e residentes devem prever quaisquer trâmites burocráticos necessários antes destas datas festivas. As transações correntes beneficiam da estabilidade da taxa de câmbio de 1 USD para 0.93 EUR nos estabelecimentos que permanecem abertos. Com a diminuição do movimento turístico diário, a vila recupera a sua escala íntima e silenciosa.",
+          "headline": "O património natural e urbano permanece sob o olhar atento dos cidadãos.",
+          "lede": "A discussão sobre a paisagem protegida mobiliza associações locais.",
+          "body": "As associações cívicas continuam a acompanhar de perto as questões urbanísticas que afetam o Parque Natural de Sintra-Cascais. Numa tarde de sábado com 11 a 14°C e 2.8mm de chuva leve, a natureza respira tranquila sob a neblina. A proximidade dos feriados de Natal, a 25 de dezembro, e da Primeira Oitava, a 26 de dezembro, reduz o ritmo dos serviços públicos e do comércio tradicional. A taxa de câmbio oficial permanece estável em 0.93 EUR por cada 1 USD. A qualidade atmosférica regista um valor exemplar de 4 em PM2.5. Quem percorre as ruas sinuosas encontra o equilíbrio perfeito entre a herança romântica da vila e a tranquilidade cinzenta do final de dezembro.",
           "source": "saudade desk",
-          "source_date": "2026-12-17"
+          "source_date": "2026-12-20"
         }
       ]
     }

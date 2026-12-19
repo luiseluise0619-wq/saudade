@@ -1,9 +1,101 @@
 {
   "edition": "es",
-  "updated": "2026-12-19T06:00:00+09:00",
+  "updated": "2026-12-20T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2026-12-20T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "Madrid",
+          "items": [
+            {
+              "n": "01",
+              "headline": "La Nave de Motores de Metro expone dioramas navideños en miniatura.",
+              "lede": "El espacio recupera la tradición artesana con un recorrido detallado por belenes históricos.",
+              "body": "La Comunidad de Madrid recrea la Navidad en miniatura con una exposición de dioramas en la Nave de Motores de Metro. Este singular espacio industrial acoge piezas minuciosas que representan escenas tradicionales con gran detalle técnico y artístico. La visita permite descubrir una de las joyas patrimoniales de la red de metro mientras se disfruta de la artesanía estacional. Conviene consultar los horarios de acceso gratuito antes de planificar la visita durante los fines de semana. Las oficinas bancarias y de la administración pública permanecerán cerradas el próximo 25 de diciembre con motivo de la festividad de Navidad.",
+              "source": "saudade desk",
+              "source_date": "2026-12-20"
+            },
+            {
+              "n": "02",
+              "headline": "Reabre el tramo de la Línea 10 de Metro entre Cuzco y Nuevos Ministerios.",
+              "lede": "Las obras de mejora concluyen para restablecer la normalidad en la conexión norte.",
+              "body": "La Comunidad de Madrid reabre el tramo de la Línea 10 de Metro entre Cuzco y Nuevos Ministerios tras finalizar los trabajos de renovación. Esta reapertura mejora sustancialmente la movilidad cotidiana para los viajeros que se desplazan hacia el centro financiero. Los trenes ya circulan con normalidad y frecuencias habituales en toda la línea. Este eje norte-sur recupera así su dinamismo habitual en pleno periodo de actividad comercial y festiva. Los residentes que utilicen servicios de cambio de moneda recordarán que el tipo de cambio oficial se mantiene estable en 1 USD = 0.93 EUR.",
+              "source": "saudade desk",
+              "source_date": "2026-12-20"
+            },
+            {
+              "n": "03",
+              "headline": "Parque Castellana enlaza el nuevo desarrollo urbano del norte madrileño.",
+              "lede": "El nuevo túnel y zona verde configuran un corredor peatonal moderno y accesible.",
+              "body": "Parque Castellana: el túnel y el parque que abren paso a una nueva conexión con Madrid Nuevo Norte ya son transitables. Esta intervención urbanística transforma radicalmente el paisaje urbano y facilita el tránsito fluido entre los barrios colindantes. Las zonas ajardinadas ofrecen un paseo sobrio y ordenado para los transeúntes que buscan tranquilidad en el norte de la ciudad. El diseño prioriza la integración de espacios verdes frente al tráfico rodado tradicional. Los preparativos para la llegada del Madrid Design Festival 2027 ya comienzan a notarse en los círculos culturales de la capital.",
+              "source": "saudade desk",
+              "source_date": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "city": "Barcelona",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Barcelona registra un cielo cubierto con temperaturas de 11 a 15°C.",
+              "lede": "La tarde avanza con una calidad del aire favorable y la puesta de sol a las 17:24.",
+              "body": "Barcelona presenta hoy un clima típicamente invernal, con temperaturas que oscilan entre 11 y 15°C bajo un cielo completamente overcast. La calidad del aire se mantiene en niveles óptimos, registrando un índice PM2.5 de 2 que favorece los paseos al aire libre. La puesta de sol se produce puntualmente a las 17:24, marcando el inicio temprano de las horas nocturnas en las calles de la ciudad. Los transeúntes caminan abrigados por los paseos marítimos y las plazas del Eixample sin prisa. Los servicios financieros operan con normalidad bajo el tipo de cambio fijado en 1 USD = 0.93 EUR para las transacciones internacionales.",
+              "source": "saudade desk",
+              "source_date": "2026-12-20"
+            },
+            {
+              "n": "02",
+              "headline": "La calle Comte d'Urgell recupera el tráfico entre Francesc Macià y Buenos Aires.",
+              "lede": "La vía reabre tras completar los trabajos de reurbanización y mejora viaria.",
+              "body": "Barcelona reabre al tráfico la calle Comte d'Urgell entre Francesc Macià y Buenos Aires tras semanas de intervención en la calzada. Esta arteria fundamental del Eixample recupera la circulación rodada y mejora el tránsito de los autobuses urbanos. Los comercios locales celebran la restitución del paso peatonal completo en ambas aceras. La medida alivia la congestión en las calles adyacentes y devuelve el pulso cotidiano a este sector comercial. Conviene recordar que el próximo 25 de diciembre será festivo por Navidad, afectando a la apertura de oficinas bancarias y centros administrativos.",
+              "source": "saudade desk",
+              "source_date": "2026-12-20"
+            },
+            {
+              "n": "03",
+              "headline": "El festival Llum BCN 2027 anuncia instalaciones gratuitas de gran formato.",
+              "lede": "Paula Bonet y SelgasCano protagonizarán las intervenciones lumínicas de la próxima edición.",
+              "body": "El festival Llum BCN 2027 iluminará Barcelona con instalaciones gratuitas de Paula Bonet y SelgasCano en distintos puntos urbanos. La cita artística convertirá de nuevo el espacio público en un laboratorio efímero de luz, arquitectura y diseño contemporáneo. Los creadores seleccionados preparan intervenciones que dialogarán directamente con la geometría de los edificios y plazas de la ciudad. Este acontecimiento cultural consolida a Barcelona como un referente internacional en la experimentación visual nocturna. Mientras tanto, la agenda cultural actual incluye citas musicales como el concierto de Macy Gray en el Paral·lel 62 dentro del Festival Empremtes.",
+              "source": "saudade desk",
+              "source_date": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "city": "Buenos Aires",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Buenos Aires afronta una jornada cálida de 19 a 30°C con tormentas.",
+              "lede": "El pronóstico registra 7.7mm de precipitación y un índice UV muy alto.",
+              "body": "Buenos Aires experimenta hoy una marcada inestabilidad climática con temperaturas que van desde los 19 hasta los 30°C. Se esperan precipitaciones acumuladas de 7.7mm asociadas a tormentas aisladas durante la tarde. El índice UV alcanza el nivel 9, considerado muy alto, por lo que se recomienda precaución extrema ante la exposición solar prolongada. La puesta de sol ocurrirá de forma tardía a las 20:05, prolongando las horas de luz diurna a pesar de la nubosidad. La calidad del aire se mantiene en niveles aceptables con un registro PM2.5 de 6 en las estaciones de medición urbana.",
+              "source": "saudade desk",
+              "source_date": "2026-12-20"
+            },
+            {
+              "n": "02",
+              "headline": "Los mercados navideños al aire libre abren en Parque Patricios y Centenario.",
+              "lede": "Los espacios públicos ofrecen artesanías y productos estacionales con acceso gratuito.",
+              "body": "Llegan los Mercados Navideños a Buenos Aires: Parque Patricios, Centenario y Villa Urquiza al aire libre con entrada gratis y horario nocturno. Estos puntos de encuentro vecinal permiten adquirir piezas de diseño local y productos gastronómicos artesanales en un ambiente distendido. La iluminación nocturna de las plazas acompaña los paseos familiares durante las cálidas noches de diciembre. Los visitantes pueden recorrer los stands al aire libre aprovechando la extensión horaria hasta pasada la medianoche. Se recuerda a los ciudadanos que las oficinas públicas y los bancos cerrarán sus puertas el próximo 25 de diciembre por la festividad de Navidad.",
+              "source": "saudade desk",
+              "source_date": "2026-12-20"
+            },
+            {
+              "n": "03",
+              "headline": "La exposición Bajo el mismo cielo reúne escultura y fotografía.",
+              "lede": "Las salas porteñas acogen una muestra conjunta de pintura e instalaciones recientes.",
+              "body": "Bajo el mismo cielo, Exposición, Escultura, Fotografía, Instalación, Pintura, dic 2026 ofrece un recorrido pausado por las tendencias artísticas actuales. La muestra congrega obras de creadores contemporáneos que exploran la relación entre el paisaje urbano y la materia escultórica. Las salas expositivas proporcionan un refugio fresco y silencioso frente a las tormentas estivales del exterior. Los amantes del arte encuentran en este montaje una propuesta reflexiva antes de la pausa festiva de fin de año. La programación cultural se mantendrá activa hasta los primeros días de enero, coincidiendo con la celebración de Año Nuevo.",
+              "source": "saudade desk",
+              "source_date": "2026-12-20"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2026-12-19T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "Con el sol poniéndose a las 20:01, los paseos vespertinos por Buenos Aires ganan una extensión luminosa muy apreciada por los caminantes. Las recientes tormentas han dejado 7mm de agua en las calles, limpiando la atmósfera hasta situar el indicador PM2.5 en 5, un nivel óptimo para la salud urbana. El termómetro se sitúa en un rango cómodo de 22 a 26°C, propicio para asistir a las proyecciones y encuentros del Festival Internacional de Arte Queer en sus diferentes sedes. La cartelera también resuena con debates sobre el cine contemporáneo a raíz del paso de eventos cinematográficos internacionales por la ciudad. Los ciudadanos ya organizan sus agendas ante la proximidad de la Navidad el 2026-12-25, fecha señalada en la que los organismos oficiales y las entidades financieras suspenderán sus actividades.",
               "source": "saudade desk",
               "source_date": "2026-12-13"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-12-12T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "Madrid",
-          "items": [
-            {
-              "n": "01",
-              "headline": "La niebla matinal define el paisaje urbano mientras los termómetros oscilan entre 1 y 13°C.",
-              "lede": "El Parque Santander estrena un nuevo paisaje navideño.",
-              "body": "La neblina matinal cubre las calles madrileñas con una discreta quietud, recordando la llegada del invierno mientras las temperaturas se mueven entre 1 y 13°C con un atardecer a las 17:48. El Parque Santander se transforma estos días en un paisaje navideño que incluye luces decorativas, un túnel de hielo y acceso totalmente gratuito para los visitantes. La calidad del aire se mantiene en niveles moderados con un valor de PM2.5 de 17. Para quienes realizan transacciones comerciales, el tipo de cambio oficial se sitúa en 1 USD frente a 0.92 EUR. Es un momento propicio para caminar con abrigo ligero durante las horas centrales del día, observando la ciudad bajo la luz baja de diciembre.",
-              "source": "saudade desk",
-              "source_date": "2026-12-12"
-            },
-            {
-              "n": "02",
-              "headline": "Los Teatros del Canal acogen el festival de danza contemporánea.",
-              "lede": "El Museo de Historia celebra un centenario expositivo.",
-              "body": "La programación cultural de la capital destaca con la celebración del festival Madrid en Danza en los Teatros del Canal, ofreciendo propuestas escénicas de gran formato. Paralelamente, el Museo de Historia de Madrid conmemora los 100 años de la emblemática exposición El Antiguo Madrid. Historia y ciudad, reuniendo piezas que narran la evolución urbana. Los aficionados al coleccionismo de motor también tienen una cita ineludible con la apertura de Retromóvil Madrid 2026. Conviene recordar que se aproximan los días festivos de Navidad el 2026-12-25 y la festividad de San Esteban el 2026-12-26, fechas en las que la administración y las oficinas bancarias suspenden su atención habitual al público.",
-              "source": "saudade desk",
-              "source_date": "2026-12-12"
-            },
-            {
-              "n": "03",
-              "headline": "El cambio de moneda registra 1 USD equivalente a 0.92 EUR.",
-              "lede": "La atmósfera urbana invita a la pausa cotidiana.",
-              "body": "Bajo un cielo difuminado por la bruma estacional, los residentes transitan por unas aceras donde la actividad comercial se prepara para el periodo festivo. El tipo de cambio actual se fija estrictamente en 1 USD por cada 0.92 EUR, facilitando el cálculo financiero para los viajeros internacionales. Con un registro moderado de calidad del aire y partículas PM2.5 en 17, el ambiente exterior resulta apto para paseos tranquilos. Las luces navideñas del Parque Santander ofrecen un refugio visual al caer la tarde, justo antes de que el sol se oculte a las 17:48. Las próximas jornadas festivas del 2026-12-25 y 2026-12-26 alterarán ligeramente el pulso comercial de los barrios tradicionales.",
-              "source": "saudade desk",
-              "source_date": "2026-12-12"
-            }
-          ]
-        },
-        {
-          "city": "Barcelona",
-          "items": [
-            {
-              "n": "01",
-              "headline": "El cielo permanece cubierto con temperaturas entre 9 y 15°C.",
-              "lede": "La atmósfera barcelonesa mantiene una estabilidad templada.",
-              "body": "Las calles de Barcelona transcurren bajo un manto de nubes persistentes y temperaturas que se mueven en un rango de 9 a 15°C. El atardecer se anticipa puntualmente a las 17:21, acortando las horas de luz natural para el paseo vespertino. La calidad del aire se califica como justa, registrando un valor de PM2.5 de 13, lo que permite la práctica habitual de actividades al aire libre. En el ámbito económico, la equivalencia monetaria se mantiene estable con 1 USD cotizando a 0.92 EUR. Es una jornada ideal para recorrer los espacios públicos a un ritmo pausado, disfrutando de la arquitectura urbana sin las aglomeraciones características de los meses estivales.",
-              "source": "saudade desk",
-              "source_date": "2026-12-12"
-            },
-            {
-              "n": "02",
-              "headline": "Una exposición recorre siete siglos de arquitectura universitaria.",
-              "lede": "Gaudí protagoniza la agenda cultural e infantil.",
-              "body": "El patrimonio académico e histórico de la ciudad se exhibe a través de la muestra Las universidades que construyeron Barcelona: una exposición que recorre siete siglos de historia con obras capitales de figuras como Gaudí, Bofill y Rogent. Esta misma temática universitaria se amplía en Les Cases del Saber. Además, la figura de Gaudí adquiere un protagonismo especial al convertirse en el eje central del tradicional Festival de la Infància de Barcelona. Paralelamente, se proyecta la creación del primer supermercado público de la ciudad, un proyecto municipal con previsión de apertura en 2027 en el barrio seleccionado. Se recuerda a los ciudadanos que el 2026-12-25 y el 2026-12-26 serán días festivos con cierre general de oficinas y servicios administrativos.",
-              "source": "saudade desk",
-              "source_date": "2026-12-12"
-            },
-            {
-              "n": "03",
-              "headline": "La economía local opera bajo una paridad de 1 USD a 0.92 EUR.",
-              "lede": "La planificación urbana anticipa los cierres festivos.",
-              "body": "La dinámica cotidiana de la ciudad se adapta al calendario de diciembre, combinando la actividad comercial con la preparación de los festejos navideños. El tipo de cambio oficial permanece invariable en 1 USD por 0.92 EUR para las operaciones financieras cotidianas. Con una temperatura templada que alcanza un máximo de 15°C y un mínimo de 9°C, los desplazamientos a pie o en transporte público se realizan con comodidad. Las instituciones y servicios bancarios ajustarán sus horarios de apertura de cara al día 2026-12-25 por Navidad y al 2026-12-26 por San Esteban. Los visitantes encontrarán un ritmo ciudadano propicio para la observación sosegada y el disfrute del patrimonio arquitectónico.",
-              "source": "saudade desk",
-              "source_date": "2026-12-12"
-            }
-          ]
-        },
-        {
-          "city": "Buenos Aires",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Una jornada cálida y nublada con índice ultravioleta muy alto.",
-              "lede": "El termómetro alcanza los 30°C bajo un cielo cubierto.",
-              "body": "El clima porteño se muestra caluroso y denso, con temperaturas que oscilan entre los 22 y los 30°C bajo un cielo predominantemente encapotado. El índice ultravioleta alcanza el nivel 9, considerado muy alto, lo que exige precaución y protección solar adecuada durante los desplazamientos diurnos. El sol se ocultará formalmente sobre el horizonte a las 20:00, prolongando la luz estival hasta entrada la noche. La calidad del aire destaca por su excelente condición, marcando un registro muy bajo de PM2.5 en 4 unidades. Las calles y avenidas absorben el calor de diciembre mientras los ciudadanos buscan la sombra de los árboles en plazas y parques.",
-              "source": "saudade desk",
-              "source_date": "2026-12-12"
-            },
-            {
-              "n": "02",
-              "headline": "La ciudad acoge el Festival Internacional de Arte Queer.",
-              "lede": "El cine y la cultura independiente dinamizan la agenda.",
-              "body": "La actividad cultural de Buenos Aires sobresale con la celebración del Festival Internacional de Arte Queer, que cuenta con la destacada visita de Eduardo Casanova y un foco especial en la obra de Rosa von Praunheim. El cine también ocupa un lugar central con la reflexión de Thierry Frémaux sobre la vitalidad de la industria y la historia cinematográfica local, en el marco de la Semana en Buenos Aires vinculada al Festival de Cannes. Asimismo, la agenda juvenil se concentra en el encuentro Generación 2026, un festival de creadores de contenido digitales. Conviene tener presente la llegada de la festividad de Navidad el 2026-12-25, fecha en la que la actividad institucional y bancaria experimentará una pausa generalizada.",
-              "source": "saudade desk",
-              "source_date": "2026-12-12"
-            },
-            {
-              "n": "03",
-              "headline": "El aire limpio acompaña las actividades al aire libre.",
-              "lede": "El atardecer se retrasa hasta las 20:00 en el mes estival.",
-              "body": "El ambiente urbano de la capital argentina se beneficia de una calidad del aire óptima, con un índice de partículas PM2.5 situado en solo 4, favoreciendo los paseos peatonales. Con un registro térmico que parte de los 22°C y asciende hasta los 30°C, la jornada invita a disfrutar de los espacios públicos y de las terrazas tradicionales al caer la tarde. La puesta de sol a las 20:00 permite aprovechar las horas vespertinas para la lectura o la asistencia a los múltiples eventos artísticos programados. Ante la proximidad del día 2026-12-25, correspondiente a la festividad navideña, se recomienda anticipar cualquier gestión administrativa o bancaria para evitar inconvenientes operativos en los servicios públicos.",
-              "source": "saudade desk",
-              "source_date": "2026-12-12"
             }
           ]
         }
