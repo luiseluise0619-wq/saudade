@@ -1,9 +1,101 @@
 {
   "edition": "pt",
-  "updated": "2026-12-17T06:00:00+09:00",
+  "updated": "2026-12-20T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2026-12-20T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "LISBOA",
+          "items": [
+            {
+              "n": "01",
+              "headline": "O céu cinzento de Lisboa cobre os últimos dias antes do Natal.",
+              "lede": "A temperatura oscila entre 10 e 15°C num sábado totalmente encoberto.",
+              "body": "As ruas mantêm-se calmas sob o céu fechado e o ar limpo, registando um índice PM2.5 de 5. A taxa de câmbio encontra-se estável em 1 USD para 0.93 EUR, facilitando as trocas comerciais habituais na baixa da cidade. Com o Natal a aproximar-se na próxima semana, os serviços públicos e as repartições do Estado preparam-se para fechar portas nos dias festivos. É o momento ideal para visitar a exposição sobre os 50 anos de carreira de Tim, dos Xutos & Pontapés, patente até sábado. A mostra serve para fechar um ciclo artístico marcante e oferece abrigo contra a humidade exterior. Os residentes aproveitam a atmosfera contida para caminhar sem pressas pela zona ribeirinha.",
+              "source": "saudade desk",
+              "source_date": "2026-12-20"
+            },
+            {
+              "n": "02",
+              "headline": "A Marina do Parque das Nações avança para uma nova fase.",
+              "lede": "A Assembleia Municipal aprovou o concurso público internacional para a concessão.",
+              "body": "O espaço ribeirinho prepara-se para receber novos operadores que garantam a dinamização da náutica de recreio e das zonas pedonais adjacentes. A decisão administrativa foi tomada sem sobressaltos, garantindo a continuidade das atividades na zona oriental da cidade. Paralelamente, a programação cultural da capital continua a expandir-se com o anúncio de novos eventos para os próximos meses, como o Festival Kontornu, cuja estreia absoluta está marcada para março de 2027. Para quem explora a cidade neste sábado de 10 a 15°C e céu encoberto, o ambiente convida a passeios longos junto ao Tejo. Os cafés abrigados recebem quem procura refúgio térmico e uma pausa tranquila antes do bulício natalício.",
+              "source": "saudade desk",
+              "source_date": "2026-12-20"
+            },
+            {
+              "n": "03",
+              "headline": "A música e a arte independente ocupam os espaços culturais lisboetas.",
+              "lede": "O festival Juntas Hacemos Más reúne 50 artistas na capital.",
+              "body": "A iniciativa artística cruza diferentes linguagens estéticas e atrai públicos diversos aos palcos da cidade. O ambiente cultural contrasta com a sobriedade do clima, marcado por nuvens persistentes e termómetros entre 10 e 15°C. A proximidade do Natal, a 25 de dezembro, e da Primeira Oitava, a 26 de dezembro, altera gradualmente o ritmo dos transportes e dos pequenos comércios de bairro. Quem viaja com divisas estrangeiras beneficia de uma cotação estável de 0.93 EUR por cada 1 USD. A qualidade do ar permanece em níveis muito aceitáveis, com o indicador PM2.5 nos 5. As conversas nas esplanadas cobertas giram em torno da programação artística e da preparação lenta para as festividades de fim de ano.",
+              "source": "saudade desk",
+              "source_date": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "city": "PORTO",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Os duche e a precipitação leve marcam o sábado na Invicta.",
+              "lede": "Caem 5mm de chuva sob temperaturas entre 9 e 14°C.",
+              "body": "O pôr do sol ocorre cedo, pelas 17:08, tingindo o Douro de tons metálicos e cinzentos. A qualidade do ar mantém-se limpa, com PM2.5 a 5, enquanto a taxa de câmbio permanece fixada em 1 USD para 0.93 EUR. O Funicular dos Guindais continua encerrado devido à paragem prolongada de 5 meses, com reabertura prevista apenas para janeiro. Por esta razão, as caminhadas entre a Ribeira e a Batalha exigem subidas a pé pelas escadarias tradicionais. A chuva miúda obriga a passos firmes no granito molhado, criando uma atmosfera solitária e contemplativa nas ruas históricas. Os cafés tradicionais acolhem os residentes com vapor de café e abrigo contra a humidade persistente.",
+              "source": "saudade desk",
+              "source_date": "2026-12-20"
+            },
+            {
+              "n": "02",
+              "headline": "A memória futebolística e o rock habitam os espaços da Baixa.",
+              "lede": "As chuteiras de Samu estão em exposição na FC Porto Store.",
+              "body": "Os adeptos podem observar de perto o calçado do bis do avançado, num espaço dedicado na Baixa da Invicta. A poucos metros, o mítico Barracuda prepara o seu regresso definitivo num espaço icónico do Porto, devolvendo as noites de rock à rotina da cidade. Estas novidades culturais pontuam um sábado húmido, com 5mm de precipitação e temperaturas oscilando entre 9 e 14°C. Com o Natal a 25 de dezembro e o Ano Novo a 1 de janeiro à porta, os serviços públicos e os balcões bancários fecharão nos feriados. A conversão cambial mantém-se vantajosa e estável em 0.93 EUR por 1 USD para quem chega de fora. O ar fresco da foz convida a observar o rio sob um céu carregado de nuvens.",
+              "source": "saudade desk",
+              "source_date": "2026-12-20"
+            },
+            {
+              "n": "03",
+              "headline": "A cidade adapta-se ao ritmo lento das semanas festivas.",
+              "lede": "O repouso invernal instala-se nas praças e avenidas nortenhas.",
+              "body": "A interrupção temporária do Funicular dos Guindais altera os percursos habituais dos residentes, que aguardam pacientemente pela reabertura em janeiro. Com termómetros a marcarem entre 9 e 14°C e 5mm de chuva acumulada, o casaco pesado e o guarda-chuva tornam-se acessórios obrigatórios. A qualidade atmosférica é excelente, registando PM2.5 de 5. A proximidade do Natal, a 25 de dezembro, e da Primeira Oitava, a 26 de dezembro, esvazia os edifícios administrativos e lembra a necessidade de antecipar trâmites burocráticos. Nos balcões e lojas da Baixa, a taxa de 0.93 EUR por 1 USD orienta transações calmas. O Porto respira com vagar, entre o som da água da chuva e a expectativa das comemorações familiares.",
+              "source": "saudade desk",
+              "source_date": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "city": "SINTRA",
+          "items": [
+            {
+              "n": "01",
+              "headline": "A Serra de Sintra envolve-se em nevoeiro e aguaceiros passageiros.",
+              "lede": "A temperatura oscila entre 11 e 14°C com 2.8mm de chuva.",
+              "body": "O ar húmido da serra desce sobre as ruas históricas, criando uma atmosfera de recolhimento típico do inverno. A qualidade do ar é muito boa, com o índice PM2.5 fixado em 4. A taxa de câmbio de 1 USD para 0.93 EUR mantém-se inalterada para os visitantes estrangeiros. Com o Natal a 25 de dezembro e o Ano Novo a 1 de janeiro a chegarem rapidamente, os serviços públicos e repartições oficiais preparam encerramentos temporários. A vila regista um movimento turístico contido, ideal para percorrer os trilhos arborizados sem a agitação estival. Os cafés servem chá quente enquanto a chuva miúda de 2.8mm molha os palácios e as pedras antigas da serra.",
+              "source": "saudade desk",
+              "source_date": "2026-12-20"
+            },
+            {
+              "n": "02",
+              "headline": "A música ao vivo expande o horizonte cultural da vila.",
+              "lede": "O festival Às Vezes o Amor anuncia novos nomes no cartaz.",
+              "body": "Raquel Tavares, Luís Trigacheiro e Ena Pá 2000 juntam-se às celebrações musicais previstas para os próximos meses. A programação artística contrasta com o silêncio natural da serra sob 2.8mm de precipitação e termómetros entre 11 e 14°C. Outra novidade recente envolve a mudança do Festival Summer Fest, que abandona a Costa da Caparica para fixar morada na Praia Grande, em Sintra. Estas movimentações culturais animam o debate local, paralelamente à discussão comunitária sobre a proteção do Parque Natural de Sintra-Cascais. Os residentes caminham com prudência sob o céu cinzento, beneficiando de uma qualidade do ar com PM2.5 de 4. A vila prepara-se para os feriados natalícios com a serenidade habitual dos seus dias nublados.",
+              "source": "saudade desk",
+              "source_date": "2026-12-20"
+            },
+            {
+              "n": "03",
+              "headline": "O património natural e urbano permanece sob o olhar atento dos cidadãos.",
+              "lede": "A discussão sobre a paisagem protegida mobiliza associações locais.",
+              "body": "As associações cívicas continuam a acompanhar de perto as questões urbanísticas que afetam o Parque Natural de Sintra-Cascais. Numa tarde de sábado com 11 a 14°C e 2.8mm de chuva leve, a natureza respira tranquila sob a neblina. A proximidade dos feriados de Natal, a 25 de dezembro, e da Primeira Oitava, a 26 de dezembro, reduz o ritmo dos serviços públicos e do comércio tradicional. A taxa de câmbio oficial permanece estável em 0.93 EUR por cada 1 USD. A qualidade atmosférica regista um valor exemplar de 4 em PM2.5. Quem percorre as ruas sinuosas encontra o equilíbrio perfeito entre a herança romântica da vila e a tranquilidade cinzenta do final de dezembro.",
+              "source": "saudade desk",
+              "source_date": "2026-12-20"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2026-12-17T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "As ruas estreitas e sinuosas da vila registam um movimento contido e silencioso de visitantes e residentes. Com temperaturas entre 8 e 14°C, as portas das pastelarias tradicionais mantêm-se fechadas para reter o calor das chaminés. O céu parcialmente nublado filtra a claridade do dia até às 17:15, hora em que a noite toma conta da serra. A qualidade do ar regista um nível fair com PM2.5 em 13, garantindo um ambiente puro junto aos monumentos. A cotação de 1 USD para 0.92 EUR orienta as pequenas despesas dos turistas nas lojas de artesanato local.",
               "source": "saudade desk",
               "source_date": "2026-12-10"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-12-09T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "LISBOA",
-          "items": [
-            {
-              "n": "01",
-              "headline": "O Tribeca chega à cidade com figuras internacionais.",
-              "lede": "Alec Baldwin, Bob Odenkirk e Isla Fisher encontram-se em Lisboa para uma edição mais próxima.",
-              "body": "A capital recebe figuras internacionais do cinema num formato pensado para a proximidade. Alec Baldwin, Bob Odenkirk e Isla Fisher marcam presença em Lisboa para o festival Tribeca. É uma oportunidade rara de ver estes nomes fora dos grandes circuitos habituais de Hollywood. Os bilhetes exigem alguma atenção aos horários e à lotação das salas. A taxa de câmbio mantém-se estável nos 0.92 EUR por cada 1 USD. A cidade respira um ambiente cultural intenso neste mês de dezembro. As salas de cinema e os espaços culturais preenchem os dias mais curtos com conversas e exibições. É recomendável verificar a programação com antecedência para garantir lugar nas sessões mais concorridas. O festival traz uma nova dinâmica às salas da baixa lisboeta.",
-              "source": "saudade desk",
-              "source_date": "2026-12-09"
-            },
-            {
-              "n": "02",
-              "headline": "A Imaculada Conceição traz portas fechadas aos serviços.",
-              "lede": "Os bancos, repartições públicas e correios param devido ao feriado nacional.",
-              "body": "Após o feriado de 8 de dezembro da Imaculada Conceição, os serviços essenciais retomam a normalidade. Os bancos, as repartições públicas e os correios estiveram encerrados na segunda-feira. A taxa de câmbio de 1 USD a valer 0.92 EUR continua válida para as trocas comerciais. A circulação na cidade recupera o ritmo habitual após o descanso festivo. Os residentes aproveitam para tratar de burocracias acumuladas no início da semana. As ruas comerciais voltam a encher-se de peões e de carteiros em entregas regulares. A calçada, ainda húmida da noite anterior, brilha sob a luz clara da manhã. É um dia propício para caminhar sem pressas pela baixa e observar o Tejo.",
-              "source": "saudade desk",
-              "source_date": "2026-12-09"
-            },
-            {
-              "n": "03",
-              "headline": "As exposições de dezembro ocupam os espaços culturais.",
-              "lede": "Uma Aventura em Lisboa e o Festival Feminista marcam a agenda artística atual.",
-              "body": "A agenda cultural da capital destaca a inauguração da exposição Uma Aventura em Lisboa. Em paralelo, o Festival Feminista celebra o reconhecimento com o Prémio Madalena Barbosa. Estas iniciativas enriquecem o roteiro de quem visita a cidade por estes dias. A taxa de câmbio permanece fixada em 0.92 EUR por 1 USD para transações estrangeiras. Os espaços museológicos oferecem refúgio contra o vento fresco que sopra do rio. Vale a pena consultar as galerias locais para descobrir novos talentos e projetos visuais. A cidade continua a apostar na diversidade artística e na valorização do património urbano. Cada esquina revela um cartaz novo ou uma porta aberta para a criação contemporânea.",
-              "source": "saudade desk",
-              "source_date": "2026-12-09"
-            }
-          ]
-        },
-        {
-          "city": "PORTO",
-          "items": [
-            {
-              "n": "01",
-              "headline": "O termómetro marca entre 4 e 15°C sob céu limpo.",
-              "lede": "O ar apresenta qualidade moderada com PM2.5 a 20 e o sol põe-se às 17:05.",
-              "body": "A temperatura no Porto oscila entre 4 e 15°C com o céu a manter-se limpo ao longo do dia. A qualidade do ar regista um nível moderado, com o índice de PM2.5 nos 20. O sol desce no horizonte e despede-se mais cedo, pelas 17:05. A taxa de câmbio estabelece-se em 0.92 EUR por cada 1 USD. A conversão é favorável para os viajantes que chegam de fora da zona euro. As ruas da Ribeira beneficiam de uma luz dourada e fria típica deste mês. Convirá trazer um casaco robusto para as caminhadas prolongadas junto ao rio Douro. O frio seco convida a pausas demoradas nos cafés históricos da Avenida dos Aliados. A cidade respira com calma sob este céu aberto de dezembro.",
-              "source": "saudade desk",
-              "source_date": "2026-12-09"
-            },
-            {
-              "n": "02",
-              "headline": "O histórico hotel Infante Sagres reabre portas esta semana.",
-              "lede": "O espaço regressa como Experimental Porto e junta-se às novidades da hotelaria.",
-              "body": "A hotelaria portuense regista um momento marcante com a reabertura do histórico hotel Infante Sagres. O espaço assume agora a designação de Experimental Porto e recebe os primeiros hóspedes. Esta novidade acompanha o fluxo de visitantes que utilizam a taxa de câmbio de 0.92 EUR por 1 USD. A cidade vive também sob o eco do feriado de 8 de dezembro da Imaculada Conceição. Os serviços públicos e os balcões bancários retomam hoje o atendimento regular. A atmosfera urbana mistura o passado clássico com a modernidade dos novos projetos turísticos. Os viajantes encontram um destino atento à preservação da sua identidade arquitetónica. É uma excelente altura para redescobrir os detalhes esquecidos da Baixa.",
-              "source": "saudade desk",
-              "source_date": "2026-12-09"
-            },
-            {
-              "n": "03",
-              "headline": "A exposição de João Pinto celebra 50 anos de FC Porto.",
-              "lede": "Albuquerque Mendes apresenta também a mostra Por um Triz com mais de 80 obras.",
-              "body": "A agenda artística destaca a exposição temporária dedicada aos 50 anos de FC Porto de João Pinto. A par desta homenagem, Albuquerque Mendes reúne mais de 80 obras na exposição Por um Triz. O Porto prepara ainda o regresso do Festival Porta-Jazz para fevereiro de 2027. Os visitantes estrangeiros aproveitam a cotação de 0.92 EUR por 1 USD para adquirir bilhetes e catálogos. Os espaços de arte funcionam como abrigos perfeitos contra a amplitude térmica de 4 a 15°C. A cidade mantém o ritmo desacelerado que antecede as festividades de fim de ano. Os percursos a pé revelam uma estética urbana marcada pelo granito e pela luz de inverno. Cada galeria visitada acrescenta uma nova perspetiva sobre a cultura nortenha.",
-              "source": "saudade desk",
-              "source_date": "2026-12-09"
-            }
-          ]
-        },
-        {
-          "city": "SINTRA",
-          "items": [
-            {
-              "n": "01",
-              "headline": "A serra regista temperaturas entre 8 e 15°C.",
-              "lede": "O céu mantém-se limpo, o ar regista PM2.5 a 21 e o sol oculta-se às 17:15.",
-              "body": "O clima na serra de Sintra apresenta-se estável, com valores térmicos entre 8 e 15°C. O céu limpo permite contemplar a paisagem verde sem o nevoeiro característico da região. Os sensores de qualidade do ar indicam um nível moderado, fixando as PM2.5 em 21. A noite antecipa-se com o ocaso marcado para as 17:15. A taxa de câmbio vigente de 0.92 EUR por 1 USD facilita as despesas dos visitantes estrangeiros. O ambiente nas ruas da vila é de recolhimento e silêncio matinal. As caminhadas pelos trilhos florestais beneficiam da ausência de precipitação e do solo firme. É aconselhável usar calçado adequado para percorrer as calçadas antigas e irregulares. A serra oferece um refúgio natural de grande serenidade nesta altura do ano.",
-              "source": "saudade desk",
-              "source_date": "2026-12-09"
-            },
-            {
-              "n": "02",
-              "headline": "O Parque Natural celebra 45 anos de proteção paisagística.",
-              "lede": "A data comemorativa reforça a importância ecológica e histórica da região.",
-              "body": "O Parque Natural de Sintra-Cascais assinala os seus 45 anos de existência dedicada à conservação. Esta área protegida continua a ser um santuário de biodiversidade e de património construído. A comemoração acontece logo após o feriado de 8 de dezembro da Imaculada Conceição. Os serviços administrativos e os correios retomam hoje o seu funcionamento normal na vila. A cotação de 1 USD a valer 0.92 EUR continua a apoiar o turismo de cariz cultural. Os visitantes encontram os monumentos menos congestionados do que nos meses de verão. O respeito pela natureza e pelos trilhos centenários é a melhor forma de honrar este aniversário. Sintra revela-se na sua essência mais autêntica e silenciosa.",
-              "source": "saudade desk",
-              "source_date": "2026-12-09"
-            },
-            {
-              "n": "03",
-              "headline": "Felipa Almeida expõe os pratos falantes na vila.",
-              "lede": "A iniciativa cultural integra a programação artística sob o mote Esta Vida Ção Dois Dias.",
-              "body": "A criação artística local destaca a intervenção de Felipa Almeida com a exposição de pratos falantes. O projeto, intitulado Esta Vida Ção Dois Dias, decorre num espaço intimista da vila histórica. A proposta desafia os visitantes a olharem para o quotidiano através da cerâmica e da palavra. A taxa de câmbio de 0.92 EUR por 1 USD mantém-se acessível para a compra de peças e livros de artista. Com a temperatura exterior a oscilar entre 8 e 15°C, estes espaços fechados oferecem um acolhimento reconfortante. A vila convida a passeios lentos entre as lojas de artesanato e as pastelarias tradicionais. O silêncio da serra prolonga-se pelas ruas empedradas, convidando à contemplação e ao descanso.",
-              "source": "saudade desk",
-              "source_date": "2026-12-09"
             }
           ]
         }

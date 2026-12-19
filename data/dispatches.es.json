@@ -1,7 +1,7 @@
 {
   "edition": "es",
-  "filed_at": "2026-12-19T06:00:00+09:00",
-  "next_filing": "2026-12-19T21:00:00+00:00",
+  "filed_at": "2026-12-20T06:00:00+09:00",
+  "next_filing": "2026-12-20T21:00:00+00:00",
   "ai_assisted": true,
   "ai_reviewed": true,
   "ai_disclosure": "Grounded in real public data (weather via Open-Meteo, public holidays via Nager.Date) where available, phrased by AI (Gemini) and AI copy-reviewed against the saudade editorial rules. Written for this edition's readers — not translated from English. No human rewrite.",
@@ -11,27 +11,27 @@
       "items": [
         {
           "n": "01",
-          "headline": "La Línea 10 de Metro reabre entre Cuzco y Nuevos Ministerios.",
-          "lede": "Los andenes recuperan la normalidad tras finalizar las obras de mejora en el subsuelo madrileño.",
-          "body": "Los viajeros habituales ya pueden utilizar de nuevo el tramo de la Línea 10 de Metro de Madrid comprendido entre las estaciones de Cuzco y Nuevos Ministerios. Esta reapertura alivia los trayectos cotidianos bajo una ciudad marcada hoy por 6 a 13°C y chubascos intermitentes que acumulan 3.5mm de lluvia. Con el sol poniéndose a las 17:50, los desplazamientos bajo techo ganan comodidad. Conviene recordar que el tipo de cambio oficial se sitúa en 1 USD frente a 0.93 EUR. Los espacios públicos se adaptan al pulso invernal mientras el festival Madrid en Danza llena los Teatros del Canal con propuestas escénicas contemporáneas. El Parque Castellana avanza en su integración urbana, abriendo paso a una nueva conexión con Madrid Nuevo Norte.",
+          "headline": "La Nave de Motores de Metro expone dioramas navideños en miniatura.",
+          "lede": "El espacio recupera la tradición artesana con un recorrido detallado por belenes históricos.",
+          "body": "La Comunidad de Madrid recrea la Navidad en miniatura con una exposición de dioramas en la Nave de Motores de Metro. Este singular espacio industrial acoge piezas minuciosas que representan escenas tradicionales con gran detalle técnico y artístico. La visita permite descubrir una de las joyas patrimoniales de la red de metro mientras se disfruta de la artesanía estacional. Conviene consultar los horarios de acceso gratuito antes de planificar la visita durante los fines de semana. Las oficinas bancarias y de la administración pública permanecerán cerradas el próximo 25 de diciembre con motivo de la festividad de Navidad.",
           "source": "saudade desk",
-          "source_date": "2026-12-19"
+          "source_date": "2026-12-20"
         },
         {
           "n": "02",
-          "headline": "El festival Madrid en Danza ocupa los escenarios de los Teatros del Canal.",
-          "lede": "La programación coreográfica contemporánea anima los días fríos y lluviosos de diciembre en la capital.",
-          "body": "Los Teatros del Canal acogen una nueva edición del festival Madrid en Danza, una cita ineludible para los amantes del movimiento y la creación escénica actual. Afuera, el termómetro marca entre 6 y 13°C bajo los cielos grises que descargan 3.5mm de precipitación en forma de chubascos dispersos. Anochece temprano, sobre las 17:50, invitando a refugiarse en las salas oscuras. Las oficinas bancarias y la administración pública operarán con normalidad hasta la llegada de las festividades navideñas, destacando el 25 de diciembre como Navidad, el 26 de diciembre como San Esteban y el 1 de enero como Año Nuevo. Planificar los desplazamientos urbanos resulta sencillo gracias a la reciente reapertura del tramo de la Línea 10 de Metro entre Cuzco y Nuevos Ministerios.",
+          "headline": "Reabre el tramo de la Línea 10 de Metro entre Cuzco y Nuevos Ministerios.",
+          "lede": "Las obras de mejora concluyen para restablecer la normalidad en la conexión norte.",
+          "body": "La Comunidad de Madrid reabre el tramo de la Línea 10 de Metro entre Cuzco y Nuevos Ministerios tras finalizar los trabajos de renovación. Esta reapertura mejora sustancialmente la movilidad cotidiana para los viajeros que se desplazan hacia el centro financiero. Los trenes ya circulan con normalidad y frecuencias habituales en toda la línea. Este eje norte-sur recupera así su dinamismo habitual en pleno periodo de actividad comercial y festiva. Los residentes que utilicen servicios de cambio de moneda recordarán que el tipo de cambio oficial se mantiene estable en 1 USD = 0.93 EUR.",
           "source": "saudade desk",
-          "source_date": "2026-12-19"
+          "source_date": "2026-12-20"
         },
         {
           "n": "03",
-          "headline": "El Parque Castellana dibuja una nueva conexión hacia Madrid Nuevo Norte.",
-          "lede": "El paseo urbano y su característico túnel transforman la movilidad peatonal en el norte de la ciudad.",
-          "body": "El nuevo entorno del Parque Castellana abre sus puertas para facilitar el tránsito ciudadano y conectar de forma directa con Madrid Nuevo Norte. Es un buen momento para recorrer el área a pie, abrigándose frente a los 6 a 13°C y los chubascos que dejan 3.5mm de agua acumulada. La puesta de sol ocurre a las 17:50, acortando las horas de luz exterior. Para las gestiones de última hora, cabe tener en cuenta que el tipo de cambio se mantiene en 1 USD por 0.93 EUR. El calendario oficial avanza hacia las jornadas festivas de Navidad el 25 de diciembre, San Esteban el 26 de diciembre y Año Nuevo el 1 de enero, fechas en las que los servicios administrativos cerrarán sus puertas temporalmente.",
+          "headline": "Parque Castellana enlaza el nuevo desarrollo urbano del norte madrileño.",
+          "lede": "El nuevo túnel y zona verde configuran un corredor peatonal moderno y accesible.",
+          "body": "Parque Castellana: el túnel y el parque que abren paso a una nueva conexión con Madrid Nuevo Norte ya son transitables. Esta intervención urbanística transforma radicalmente el paisaje urbano y facilita el tránsito fluido entre los barrios colindantes. Las zonas ajardinadas ofrecen un paseo sobrio y ordenado para los transeúntes que buscan tranquilidad en el norte de la ciudad. El diseño prioriza la integración de espacios verdes frente al tráfico rodado tradicional. Los preparativos para la llegada del Madrid Design Festival 2027 ya comienzan a notarse en los círculos culturales de la capital.",
           "source": "saudade desk",
-          "source_date": "2026-12-19"
+          "source_date": "2026-12-20"
         }
       ]
     },
@@ -40,27 +40,27 @@
       "items": [
         {
           "n": "01",
-          "headline": "La calidad del aire se mantiene en niveles moderados en Barcelona.",
-          "lede": "El índice PM2.5 marca 16 mientras la ciudad transita las jornadas previas a las celebraciones navideñas.",
-          "body": "El ambiente urbano registra un nivel de PM2.5 de 16, lo que define una calidad del aire moderada para pasear por los barrios tradicionales. La moneda extranjera cotiza con un valor de referencia de 1 USD equivalente a 0.93 EUR para los visitantes internacionales. Las oficinas gubernamentales, las entidades bancarias y las oficinas de correos mantendrán sus horarios habituales hasta la llegada de los próximos días festivos: Navidad el 25 de diciembre, San Esteban el 26 de diciembre y Año Nuevo el 1 de enero. En el ámbito municipal, la normativa local frena la apertura de nuevos centros de procesamiento de datos para proteger el tejido urbano. Mientras tanto, el Espai Movistar acoge la exposición La Bola Negra, ofreciendo un refugio cultural excelente.",
+          "headline": "Barcelona registra un cielo cubierto con temperaturas de 11 a 15°C.",
+          "lede": "La tarde avanza con una calidad del aire favorable y la puesta de sol a las 17:24.",
+          "body": "Barcelona presenta hoy un clima típicamente invernal, con temperaturas que oscilan entre 11 y 15°C bajo un cielo completamente overcast. La calidad del aire se mantiene en niveles óptimos, registrando un índice PM2.5 de 2 que favorece los paseos al aire libre. La puesta de sol se produce puntualmente a las 17:24, marcando el inicio temprano de las horas nocturnas en las calles de la ciudad. Los transeúntes caminan abrigados por los paseos marítimos y las plazas del Eixample sin prisa. Los servicios financieros operan con normalidad bajo el tipo de cambio fijado en 1 USD = 0.93 EUR para las transacciones internacionales.",
           "source": "saudade desk",
-          "source_date": "2026-12-19"
+          "source_date": "2026-12-20"
         },
         {
           "n": "02",
-          "headline": "La exposición La Bola Negra abre sus puertas en el Espai Movistar.",
-          "lede": "El espacio cultural barcelonés propone un recorrido expositivo singular para los días de invierno.",
-          "body": "El Espai Movistar recibe estos días la muestra titulada 'La Bola Negra: La Exposición', una propuesta que invita a la contemplación detallada en el corazón de la ciudad. La calidad del aire se sitúa en un índice moderado con un valor PM2.5 de 16, ideal para caminar sin prisa por las calles del Eixample. Para quienes realizan transacciones económicas, el cambio oficial se fija en 1 USD por cada 0.93 EUR. Conviene recordar el calendario de festivos que se avecina, con el cierre de administraciones y bancos previsto para el 25 de diciembre por Navidad, el 26 de diciembre por San Esteban y el 1 de enero por Año Nuevo. Las recientes decisiones urbanísticas del Ayuntamiento frenan la instalación de nuevos centros de datos, priorizando la tranquilidad residencial.",
+          "headline": "La calle Comte d'Urgell recupera el tráfico entre Francesc Macià y Buenos Aires.",
+          "lede": "La vía reabre tras completar los trabajos de reurbanización y mejora viaria.",
+          "body": "Barcelona reabre al tráfico la calle Comte d'Urgell entre Francesc Macià y Buenos Aires tras semanas de intervención en la calzada. Esta arteria fundamental del Eixample recupera la circulación rodada y mejora el tránsito de los autobuses urbanos. Los comercios locales celebran la restitución del paso peatonal completo en ambas aceras. La medida alivia la congestión en las calles adyacentes y devuelve el pulso cotidiano a este sector comercial. Conviene recordar que el próximo 25 de diciembre será festivo por Navidad, afectando a la apertura de oficinas bancarias y centros administrativos.",
           "source": "saudade desk",
-          "source_date": "2026-12-19"
+          "source_date": "2026-12-20"
         },
         {
           "n": "03",
-          "headline": "El Ayuntamiento frena la apertura de nuevos centros de datos en el tejido urbano.",
-          "lede": "La medida municipal busca preservar el equilibrio de los barrios frente a la presión tecnológica.",
-          "body": "La decisión del consistorio barcelonés de paralizar la instalación de nuevos centros de procesamiento de datos busca salvaguardar los recursos y la calma de los distritos. En las calles, la calidad del aire registra un nivel PM2.5 de 16, considerado moderado. El tipo de cambio actual se establece en 1 USD por 0.93 EUR. Los residentes deben tener presentes las jornadas festivas que se avecinan en el calendario: Navidad el 25 de diciembre, San Esteban el 26 de diciembre y Año Nuevo el 1 de enero, fechas que afectarán a la apertura de oficinas públicas y entidades bancarias. Como alternativa cultural para estos días, la muestra 'La Bola Negra' en el Espai Movistar continúa recibiendo visitantes curiosos.",
+          "headline": "El festival Llum BCN 2027 anuncia instalaciones gratuitas de gran formato.",
+          "lede": "Paula Bonet y SelgasCano protagonizarán las intervenciones lumínicas de la próxima edición.",
+          "body": "El festival Llum BCN 2027 iluminará Barcelona con instalaciones gratuitas de Paula Bonet y SelgasCano en distintos puntos urbanos. La cita artística convertirá de nuevo el espacio público en un laboratorio efímero de luz, arquitectura y diseño contemporáneo. Los creadores seleccionados preparan intervenciones que dialogarán directamente con la geometría de los edificios y plazas de la ciudad. Este acontecimiento cultural consolida a Barcelona como un referente internacional en la experimentación visual nocturna. Mientras tanto, la agenda cultural actual incluye citas musicales como el concierto de Macy Gray en el Paral·lel 62 dentro del Festival Empremtes.",
           "source": "saudade desk",
-          "source_date": "2026-12-19"
+          "source_date": "2026-12-20"
         }
       ]
     },
@@ -69,27 +69,27 @@
       "items": [
         {
           "n": "01",
-          "headline": "Los mercados navideños al aire libre abren en Parque Patricios, Centenario y Villa Urquiza.",
-          "lede": "Los espacios verdes porteños se llenan de puestos artesanales y horario nocturno gratuito.",
-          "body": "Los tradicionales mercados navideños ya funcionan al aire libre en Parque Patricios, Parque Centenario y Villa Urquiza, ofreciendo entrada gratuita y un agradable horario nocturno. La jornada en Buenos Aires se presenta cálida y cubierta, con temperaturas que oscilan entre los 20 y los 28°C. El índice ultravioleta alcanza un nivel 9, considerado muy alto, por lo que se aconseja precaución durante las horas centrales del día pese a la nubosidad. El sol se ocultará a las 20:05, regalando una tarde muy extensa. De cara a la próxima semana, conviene anotar los feriados oficiales de Navidad el 25 de diciembre y de Año Nuevo el 1 de enero, jornadas en las que bancos y oficinas públicas suspenderán la atención. La agenda cultural también celebra el éxito internacional de la muestra Mafalda Inmersiva y el anuncio del festival Ultra Buenos Aires 2027.",
+          "headline": "Buenos Aires afronta una jornada cálida de 19 a 30°C con tormentas.",
+          "lede": "El pronóstico registra 7.7mm de precipitación y un índice UV muy alto.",
+          "body": "Buenos Aires experimenta hoy una marcada inestabilidad climática con temperaturas que van desde los 19 hasta los 30°C. Se esperan precipitaciones acumuladas de 7.7mm asociadas a tormentas aisladas durante la tarde. El índice UV alcanza el nivel 9, considerado muy alto, por lo que se recomienda precaución extrema ante la exposición solar prolongada. La puesta de sol ocurrirá de forma tardía a las 20:05, prolongando las horas de luz diurna a pesar de la nubosidad. La calidad del aire se mantiene en niveles aceptables con un registro PM2.5 de 6 en las estaciones de medición urbana.",
           "source": "saudade desk",
-          "source_date": "2026-12-19"
+          "source_date": "2026-12-20"
         },
         {
           "n": "02",
-          "headline": "La muestra Mafalda Inmersiva proyecta el talento local tras su paso por Cannes.",
-          "lede": "El universo del célebre personaje de Quino celebra su reconocimiento internacional en la escena audiovisual.",
-          "body": "La exposición Mafalda Inmersiva continúa cautivando al público tras su destacada selección para participar en el Festival de Cannes. Afuera, la ciudad experimenta un registro térmico de 20 a 28°C bajo un cielo completamente overcast, mientras el índice UV se eleva hasta el 9, un nivel muy alto que requiere protección solar adecuada. La puesta de sol está prevista para las 20:05, permitiendo disfrutar de largas horas diurnas. Quienes busquen planes al aire libre pueden visitar los mercados navideños gratuitos en Parque Patricios, Parque Centenario y Villa Urquiza, abiertos también por la noche. Es útil recordar los próximos asuetos oficiales de Navidad el 25 de diciembre y Año Nuevo el 1 de enero, fechas ideales para pasear con calma por los parques porteños.",
+          "headline": "Los mercados navideños al aire libre abren en Parque Patricios y Centenario.",
+          "lede": "Los espacios públicos ofrecen artesanías y productos estacionales con acceso gratuito.",
+          "body": "Llegan los Mercados Navideños a Buenos Aires: Parque Patricios, Centenario y Villa Urquiza al aire libre con entrada gratis y horario nocturno. Estos puntos de encuentro vecinal permiten adquirir piezas de diseño local y productos gastronómicos artesanales en un ambiente distendido. La iluminación nocturna de las plazas acompaña los paseos familiares durante las cálidas noches de diciembre. Los visitantes pueden recorrer los stands al aire libre aprovechando la extensión horaria hasta pasada la medianoche. Se recuerda a los ciudadanos que las oficinas públicas y los bancos cerrarán sus puertas el próximo 25 de diciembre por la festividad de Navidad.",
           "source": "saudade desk",
-          "source_date": "2026-12-19"
+          "source_date": "2026-12-20"
         },
         {
           "n": "03",
-          "headline": "El festival Ultra Buenos Aires 2027 revela su cartel de artistas electrónicos.",
-          "lede": "Armin van Buuren, DJ Snake y Steve Aoki encabezan la próxima gran cita musical de la ciudad.",
-          "body": "El anuncio del cartel para Ultra Buenos Aires 2027 activa el entusiasmo de los seguidores de la música electrónica con nombres como Armin van Buuren, DJ Snake y Steve Aoki. El clima actual muestra temperaturas de 20 a 28°C con un cielo overcast y un índice UV de 9, clasificado como muy alto. El atardecer llegará a las 20:05, prolongando la tarde estival. En el plano festivo, el calendario marca la llegada de Navidad el 25 de diciembre y Año Nuevo el 1 de enero, días en los que la actividad administrativa y bancaria se detendrá por completo. Para disfrutar de las noches templadas, los mercados navideños en Parque Patricios, Centenario y Villa Urquiza ofrecen acceso libre al aire libre. La cultura local también celebra el galardón al actor Lorenzo Ferro en un festival de cine español.",
+          "headline": "La exposición Bajo el mismo cielo reúne escultura y fotografía.",
+          "lede": "Las salas porteñas acogen una muestra conjunta de pintura e instalaciones recientes.",
+          "body": "Bajo el mismo cielo, Exposición, Escultura, Fotografía, Instalación, Pintura, dic 2026 ofrece un recorrido pausado por las tendencias artísticas actuales. La muestra congrega obras de creadores contemporáneos que exploran la relación entre el paisaje urbano y la materia escultórica. Las salas expositivas proporcionan un refugio fresco y silencioso frente a las tormentas estivales del exterior. Los amantes del arte encuentran en este montaje una propuesta reflexiva antes de la pausa festiva de fin de año. La programación cultural se mantendrá activa hasta los primeros días de enero, coincidiendo con la celebración de Año Nuevo.",
           "source": "saudade desk",
-          "source_date": "2026-12-19"
+          "source_date": "2026-12-20"
         }
       ]
     }
