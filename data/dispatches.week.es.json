@@ -1,9 +1,101 @@
 {
   "edition": "es",
-  "updated": "2026-12-22T06:00:00+09:00",
+  "updated": "2026-12-23T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2026-12-23T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "Madrid",
+          "items": [
+            {
+              "n": "01",
+              "headline": "El túnel de la A-5 recupera su horario de apertura y los autobuses vuelven a Príncipe Pío.",
+              "lede": "Los desplazamientos urbanos recuperan su pulso habitual tras las últimas reorganizaciones viarias.",
+              "body": "El túnel de la A-5 en Madrid ajusta su horario de apertura este 23 de diciembre, facilitando de nuevo el flujo vehicular hacia el centro. En paralelo, las líneas de autobuses urbanos restablecen sus cabeceras y recorridos habituales en el intercambiador de Príncipe Pío. Con una calidad del aire calificada como fair y un índice PM2.5 de 5, el Paseo de Extremadura y sus inmediaciones presentan condiciones estables para el tránsito peatonal. Para quienes realizan transacciones comerciales o remesas, el tipo de cambio oficial de referencia se sitúa en 1 USD frente a 0.94 EUR. Es un momento propicio para caminar por la zona sin prisas, observando cómo la ciudad reorganiza sus arterias principales antes de la llegada de las celebraciones navideñas que alterarán la rutina urbana.",
+              "source": "saudade desk",
+              "source_date": "2026-12-23"
+            },
+            {
+              "n": "02",
+              "headline": "La exposición de LEGO en Madrid reúne 24 edificios emblemáticos construidos por aficionados.",
+              "lede": "Torres Blancas, el Pirulí y el Edificio Metrópolis cobran nueva vida en miniatura y acceso gratuito.",
+              "body": "Las salas madrileñas acogen estos días una muestra singular que homenajea la arquitectura moderna y clásica de la capital mediante piezas de construcción. Un total de 24 edificios icónicos de la ciudad, entre los que destacan Torres Blancas, el Pirulí y el Edificio Metrópolis, han sido recreados con precisión milimétrica por aficionados procedentes de toda España. La entrada a esta exposición es completamente gratuita, convirtiéndola en un refugio excelente para las mañanas de invierno. Mientras la calidad del aire se mantiene en niveles limpios con un PM2.5 de 5, los paseos por las inmediaciones expositivas invitan a la contemplación detallada. Los visitantes pueden examinar la maestría técnica de estas maquetas antes de que comiencen los festejos oficiales de Navidad el 25 de diciembre, jornada en la que la actividad comercial e institucional experimentará notables restricciones.",
+              "source": "saudade desk",
+              "source_date": "2026-12-23"
+            },
+            {
+              "n": "03",
+              "headline": "El festival 'Madrid, teatro de grandeza' ofrece plazas gratuitas para la música barroca.",
+              "lede": "Las instituciones recuerdan los cierres oficiales previstos por Navidad y San Esteban.",
+              "body": "La programación cultural de la temporada navideña suma iniciativas de acceso libre para la ciudadanía. El festival 'Madrid, teatro de grandeza' pone a disposición de los interesados más de 1.300 plazas gratuitas para descubrir y disfrutar de la música del Barroco en diversos escenarios históricos. Conviene planificar las visitas urbanas teniendo en cuenta el calendario festivo que se avecina: el 25 de diciembre por Navidad y el 26 de diciembre por la festividad de San Esteban, las oficinas gubernamentales, bancos y servicios postales permanecerán cerrados al público. La calidad del aire se registra como fair con un PM2.5 de 5, favoreciendo los desplazamientos a pie entre los diferentes auditorios y templos musicales de la ciudad. El tipo de cambio actual se mantiene en 1 USD por 0.94 EUR para los viajeros internacionales que deseen adquirir publicaciones especializadas.",
+              "source": "saudade desk",
+              "source_date": "2026-12-23"
+            }
+          ]
+        },
+        {
+          "city": "Barcelona",
+          "items": [
+            {
+              "n": "01",
+              "headline": "El Festival de la Infancia abre sus puertas con la presencia de la Guardia Urbana y Bomberos.",
+              "lede": "Los espacios públicos y recintos feriales adaptan sus propuestas para los más jóvenes durante el periodo vacacional.",
+              "body": "La ciudad condal inaugura una de sus citas más tradicionales orientadas al público familiar. El Festival de la Infancia cuenta este año con la participación activa de la Guardia Urbana y el cuerpo de Bomberos de Barcelona, quienes ofrecen exhibiciones y talleres prácticos en sus stands institucionales. Con una calidad del aire catalogada como fair y un nivel de PM2.5 en 5, los desplazamientos por los recintos exteriores resultan sumamente agradables. El tipo de cambio oficial se sitúa en 1 USD equivalente a 0.94 EUR. Ante la proximidad de los días festivos de Navidad el 25 de diciembre y San Esteban el 26 de diciembre, se recomienda resolver cualquier gestión administrativa con antelación, ya que la actividad oficial quedará suspendida temporalmente en toda la red institucional catalana.",
+              "source": "saudade desk",
+              "source_date": "2026-12-23"
+            },
+            {
+              "n": "02",
+              "headline": "Barcelona acerca los deportes de montaña a los niños mediante experiencias de realidad virtual.",
+              "lede": "Nuevas iniciativas lúdicas combinan la tecnología inmersiva con la divulgación de entornos naturales.",
+              "body": "Las propuestas culturales y recreativas de la temporada incorporan experiencias interactivas destinadas a familiarizar a las nuevas generaciones con el alpinismo y la seguridad en alta montaña. A través de simulaciones de realidad virtual, los participantes pueden recorrer senderos escarpados y comprender la meteorología alpina sin salir de la ciudad. La iniciativa coincide con un ambiente urbano sereno, caracterizado por una calidad del aire fair y un registro de PM2.5 de 5. Los viajeros y residentes que transiten por los centros cívicos donde se albergan estas actividades encontrarán un ritmo pausado. Es oportuno recordar que las oficinas bancarias y postales cerrarán sus puertas el 25 de diciembre por Navidad y el 26 de diciembre por San Esteban, reanudando la atención habitual tras estas jornadas de descanso.",
+              "source": "saudade desk",
+              "source_date": "2026-12-23"
+            },
+            {
+              "n": "03",
+              "headline": "El Book Music Festival Barcelona 2027 anuncia sus fechas y confirma su programación.",
+              "lede": "El circuito cultural anticipa sus citas para el próximo año mientras Paral·lel 62 acoge conciertos destacados.",
+              "body": "La agenda cultural barcelonesa mira al futuro con la confirmación oficial del calendario para el Book Music Festival Barcelona 2027, un punto de encuentro ineludible entre la literatura y la creación sonora. En paralelo, salas como Paral·lel 62 concentran la atención musical actual, destacando actuaciones como la de Macy Gray dentro del Festival Empremtes. Con un tipo de cambio estable de 1 USD por 0.94 EUR y una calidad del aire clasificada como fair con un PM2.5 de 5, pasear por los barrios de la ciudad invita a la observación reposada de librerías y cafés. Conviene tener presentes los festivos del 25 y 26 de diciembre, fechas en las que el comercio tradicional y las administraciones públicas detienen su actividad para celebrar las fiestas navideñas en el ámbito doméstico.",
+              "source": "saudade desk",
+              "source_date": "2026-12-23"
+            }
+          ]
+        },
+        {
+          "city": "Buenos Aires",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Buenos Aires acoge una exposición dedicada a la vida y obra de Carlos Gardel.",
+              "lede": "Los espacios culturales ofrecen refugio frente a las tormentas estivales y los avisos meteorológicos.",
+              "body": "La capital argentina rinde homenaje a su figura más universal del tango con una muestra exhaustiva sobre la trayectoria vital y artística de Carlos Gardel. Las instalaciones expositivas abren sus puertas en un contexto marcado por la inestabilidad meteorológica, con temperaturas que oscilan entre los 22°C y los 28°C y una precipitación acumulada de 23.3mm que trae consigo ocasionales tormentas. La calidad del aire se registra como moderate, alcanzando un valor de PM2.5 de 19. Ante el ocaso estival que se produce puntualmente a las 20:07, los paseos por los bulevares deben planificarse observando los cielos nublados. Se recuerda a los residentes y viajeros que el 25 de diciembre por Navidad y el 1 de enero por Año Nuevo se aplicarán los habituales cierres en dependencias administrativas, bancarias y oficinas postales.",
+              "source": "saudade desk",
+              "source_date": "2026-12-23"
+            },
+            {
+              "n": "02",
+              "headline": "El Parque de la Memoria presenta la reedición ampliada de su libro institucional.",
+              "lede": "El paseo ribereño combina la reflexión histórica con la contemplación de la naturaleza bajo cielos cambiantes.",
+              "body": "El Parque de la Memoria ha anunciado la publicación de la reedición actualizada de su volumen institucional, un documento clave para comprender el patrimonio escultórico y paisajístico emplazado junto al Río de la Plata. Este espacio público invita al paseo reflexivo bajo unas condiciones térmicas de 22°C a 28°C y un ambiente húmedo marcado por 23.3mm de precipitación y tormentas recientes. La calidad del aire muestra niveles moderados con un PM2.5 de 19, mientras las tardes se extienden con la puesta de sol fijada a las 20:07. Con la llegada de los próximos feriados nacionales de Navidad el 25 de diciembre y de Año Nuevo el 1 de enero, los servicios públicos y las entidades bancarias suspenderán temporalmente sus operaciones presenciales, aconsejando prever cualquier trámite con antelación.",
+              "source": "saudade desk",
+              "source_date": "2026-12-23"
+            },
+            {
+              "n": "03",
+              "headline": "La calle Comte d'Urgell reabre al tráfico mientras la arquitectura residencial destaca en la crónica local.",
+              "lede": "Las novedades urbanísticas y el diseño contemporáneo marcan el pulso de las transformaciones barriales.",
+              "body": "Mientras las crónicas urbanas de ultramar registran la reapertura al tráfico de la calle Comte d'Urgell entre Francesc Macià y Buenos Aires, la atención local en territorio porteño se desplaza hacia las nuevas tendencias de diseño habitacional, ejemplificadas en proyectos recientes como los de la Casa Planalto en Parque Leloir y Villa Udaondo. Estas intervenciones arquitectónicas dialogan con el entorno verde en jornadas de 22°C a 28°C, atravesadas por 23.3mm de lluvias y tormentas intermitentes. La atmósfera urbana presenta un índice de calidad del aire moderate con PM2.5 de 19. Las horas vespertinas permiten disfrutar del aire libre hasta la puesta de sol a las 20:07, siempre atentos a la evolución del tiempo. Conviene tener presente que las oficinas de gobierno y los bancos permanecerán cerrados los días 25 de diciembre y 1 de enero debido a las festividades oficiales.",
+              "source": "saudade desk",
+              "source_date": "2026-12-23"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2026-12-22T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "Con motivo de la celebración de la Navidad el 25 de diciembre, las oficinas gubernamentales, las entidades bancarias y las dependencias administrativas de Buenos Aires permanecerán cerradas al público. Los ciudadanos y viajeros deben anticipar cualquier gestión financiera o postal necesaria antes de esta jornada de festividad nacional. Los espacios públicos y paseos comerciales operarán con la tónica propia de los días feriados, marcados por el encuentro familiar y el descanso. Conviene tener presente esta pausa institucional al planificar la actividad durante la semana.",
               "source": "saudade desk",
               "source_date": "2026-12-17"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-12-16T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "Madrid",
-          "items": [
-            {
-              "n": "01",
-              "headline": "La Línea 10 de Metro recupera su tramo central entre Cuzco y Nuevos Ministerios.",
-              "lede": "Los viajeros habituales ya pueden circular sin transbordos por este punto clave de la red subterránea madrileña.",
-              "body": "La Comunidad de Madrid ha reabierto recientemente el tramo de la Línea 10 de Metro situado entre las estaciones de Cuzco y Nuevos Ministerios. Esta intervención mejora de forma notable la movilidad norte-sur de la ciudad, justo en unas jornadas marcadas por temperaturas de -1 a 10°C y una fina lluvia que deja 1mm de precipitación. Conviene abrigarse bien al salir a la superficie y consultar los paneles informativos del suburbano. El intercambio monetario se sitúa en 1 USD frente a 0.93 EUR, un dato útil para quienes gestionan divisas extranjeras en la capital. La atmósfera invernal invita a resguardarse bajo techo tras completar los trayectos diarios.",
-              "source": "saudade desk",
-              "source_date": "2026-12-16"
-            },
-            {
-              "n": "02",
-              "headline": "CentroCentro repasa quince años de creación artística de Carlos Franco.",
-              "lede": "La exposición 'Por el lomo de un paisaje con patas' ocupa las salas municipales con una mirada pausada.",
-              "body": "El espacio cultural CentroCentro acoge un recorrido exhaustivo por la obra pictórica y conceptual de Carlos Franco desarrollada durante los últimos 15 años. Es una visita ideal para las tardes de frío moderado, con una calidad del aire marcada por un índice PM2.5 de 31. La cercación de las fiestas navideñas del 25 y el 26 de diciembre implica que conviene planificar las visitas con antelación debido a los futuros cambios en los horarios de apertura de los centros institucionales. La muestra ofrece un refugio estético idóneo para observar la evolución creativa de la capital sin prisas ni aglomeraciones. El ambiente invita a la contemplación silenciosa y al descubrimiento de detalles ocultos en cada gran formato.",
-              "source": "saudade desk",
-              "source_date": "2026-12-16"
-            },
-            {
-              "n": "03",
-              "headline": "El legado de Michael Jackson en Madrid prorroga su estancia única en el mundo.",
-              "lede": "La gran acogida del público obliga a los organizadores a mantener abierta esta exposición irrepetible.",
-              "body": "La capital española continúa albergando una de las muestras internacionales más concurridas sobre el artista, cuya excelente recepción ha forzado una prórroga oficial. Mientras el termómetro exterior oscila entre -1 y 10°C con un cielo gris y escasas lluvias de 1mm, los espacios culturales cerrados se convierten en el destino preferido de los residentes. La proximidad de las festividades del 25 y 26 de diciembre recuerda la necesidad de revisar los calendarios de servicios públicos y oficinas bancarias antes de realizar gestiones. La calidad del aire se mantiene en niveles moderados, permitiendo paseos breves entre recinto y recinto. Es un buen momento para disfrutar de la oferta museística madrileña bajo el resguardo de la arquitectura urbana.",
-              "source": "saudade desk",
-              "source_date": "2026-12-16"
-            }
-          ]
-        },
-        {
-          "city": "Barcelona",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Cielos cubiertos y temperaturas estables acompañan los trayectos urbanos.",
-              "lede": "La ciudad se mueve entre los 8 y los 16°C bajo una capa persistente de nubes.",
-              "body": "El clima barcelonés se mantiene templado pero sin sol directo, registrando marcas térmicas de 8 a 16°C en una jornada de cielo completamente cubierto. El ocaso se adelanta a las 17:22, marcando el inicio temprano de la actividad nocturna en calles y locales de barrio. Conviene tener presente la tasa de cambio oficial de 1 USD por 0.93 EUR al realizar compras o transacciones comerciales en el centro histórico. La calidad del aire se sitúa en parámetros moderados con un valor PM2.5 de 22, facilitando el uso de la bicicleta y los desplazamientos a pie. La atmósfera general invita a caminar con tranquilidad por los paseos arbolados mientras la ciudad se prepara paulatinamente para el ciclo festivo que se avecina.",
-              "source": "saudade desk",
-              "source_date": "2026-12-16"
-            },
-            {
-              "n": "02",
-              "headline": "Los espacios verdes de la ciudad adaptan sus horarios ante la llegada de las fiestas.",
-              "lede": "Parques y jardines ajustan sus rutinas de mantenimiento mientras se acercan las celebraciones navideñas.",
-              "body": "Los grandes pulmones verdes de Barcelona operan con normalidad en este ecuador de diciembre, ofreciendo un respiro a los paseantes que buscan tranquilidad. Aunque las temperaturas oscilan entre 8 y 16°C, la ausencia de sol directo aconseja llevar una prenda de abrigo ligera durante las caminatas matutinas o vespertinas. Las festividades del 25 y 26 de diciembre traerán consigo cierres temporales en oficinas gubernamentales, entidades bancarias y correos, por lo que se recomienda adelantar cualquier trámite burocrático urgente. Los mercados locales y los comercios de proximidad continúan su ritmo habitual, abasteciendo los hogares con productos de temporada. La ciudad respira un compás pausado que favorece la observación atenta del paisaje urbano.",
-              "source": "saudade desk",
-              "source_date": "2026-12-16"
-            },
-            {
-              "n": "03",
-              "headline": "La red de transporte público mantiene su fluidez habitual en los barrios.",
-              "lede": "Autobuses y metros operan según el horario previsto bajo un cielo plenamente nublado.",
-              "body": "Los desplazamientos metropolitanos transcurren sin incidencias reseñables en una jornada donde la calidad del aire registra un nivel PM2.5 de 22. Con el tipo de cambio fijado en 1 USD equivalente a 0.93 EUR, los visitantes extranjeros gestionan sus gastos cotidianos con estabilidad financiera. El ocaso a las 17:22 recuerda la brevedad de las horas de luz en este tramo del año, invitando a buscar refugio en cafés históricos y librerías de barrio. Las próximas jornadas festivas de Navidad y San Esteban empiezan a condicionar los calendarios comerciales, por lo que conviene consultar los avisos específicos de cada establecimiento. Barcelona avanza hacia el final del año con su característico equilibrio entre dinamismo y serenidad.",
-              "source": "saudade desk",
-              "source_date": "2026-12-16"
-            }
-          ]
-        },
-        {
-          "city": "Buenos Aires",
-          "items": [
-            {
-              "n": "01",
-              "headline": "El Parque de Navidad abre sus puertas con entrada libre y gratuita.",
-              "lede": "Chicos y grandes pueden visitar a Papá Noel y disfrutar de actividades al aire libre.",
-              "body": "Buenos Aires recibe la temporada estival con una jornada calurosa de 19 a 29°C bajo un cielo completamente overcast. El índice UV alcanza un nivel 9, considerado muy alto, por lo que resulta indispensable utilizar protección solar adecuada durante los recorridos diurnos. En este contexto, el clásico Parque de Navidad se instala en la ciudad ofreciendo un espacio recreativo gratuito para toda la familia. La calidad del aire se mantiene en un nivel muy favorable, registrando un PM2.5 de 8. El atardecer se prolonga hasta las 20:03, permitiendo aprovechar las largas horas de luz crepuscular en plazas y paseos arbolados. Es una oportunidad excelente para disfrutar del espacio público antes de los festejos oficiales.",
-              "source": "saudade desk",
-              "source_date": "2026-12-16"
-            },
-            {
-              "n": "02",
-              "headline": "Los mercados navideños al aire libre dinamizan las plazas de los barrios.",
-              "lede": "Parque Patricios, Centenario y Villa Urquiza acogen propuestas artesanales en horario nocturno.",
-              "body": "Los tradicionales mercados navideños comienzan a recibir visitantes en horario nocturno, aprovechando la tregua térmica que ofrecen las horas sin sol directo. Con temperaturas que se mueven entre 19 y 29°C, los vecinos se congregan en plazas como Parque Patricios y Centenario para recorrer puestos de diseño local y producción artesanal. La calidad del aire se sitúa en un excelente PM2.5 de 8, propiciando la vida al aire libre. La cercanía de la festividad del 25 de diciembre exige tener en cuenta las modificaciones de cierre en dependencias públicas y oficinas bancarias. El sol se ocultará puntualmente a las 20:03, dando paso a unas noches cálidas ideales para la socialización barrial.",
-              "source": "saudade desk",
-              "source_date": "2026-12-16"
-            },
-            {
-              "n": "03",
-              "headline": "Jornada de intensa actividad al aire libre con alta radiación ultravioleta.",
-              "lede": "El cielo cubierto no frena el calor estival ni la necesidad de protegerse del sol.",
-              "body": "La atmósfera porteña combina una temperatura máxima de 29°C con un índice UV de 9, un factor de riesgo importante a pesar de la nubosidad dominante. Con un PM2.5 de 8, la pureza del aire acompaña las caminatas por los bulevares y parques de la capital. El día se extiende generosamente hasta las 20:03, cuando se produce el ocaso y la temperatura desciende de manera muy sutil. La cercanía de la Navidad del 25 de diciembre impulsa los preparativos en hogares y comercios, modificando ligeramente la rutina administrativa de la ciudad. Conviene hidratarse de forma constante y planificar las actividades recreativas durante las primeras horas de la mañana o tras la caída del sol.",
-              "source": "saudade desk",
-              "source_date": "2026-12-16"
             }
           ]
         }
