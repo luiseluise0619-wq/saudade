@@ -1,9 +1,101 @@
 {
   "edition": "es",
-  "updated": "2026-12-24T06:00:00+09:00",
+  "updated": "2026-12-25T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2026-12-25T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "Madrid",
+          "items": [
+            {
+              "n": "01",
+              "headline": "El Metro de Madrid adapta su horario de apertura para el día de Navidad.",
+              "lede": "Las estaciones abren este 25 de diciembre más tarde de lo habitual para el descanso del personal.",
+              "body": "La red de transporte subterráneo ajusta sus frecuencias durante la festividad de Navidad. Conviene consultar los paneles informativos antes de acceder a los andenes. Los servicios recuperan su ritmo habitual de forma paulatina a lo largo de la tarde. Los intercambiadores principales mantienen una afluencia moderada de viajeros con destino a los encuentros familiares. El tipo de cambio actual se sitúa en 1 USD frente a 0.94 EUR. Las oficinas bancarias y dependencias administrativas permanecen cerradas por ser jornada festiva nacional.",
+              "source": "saudade desk",
+              "source_date": "2026-12-25"
+            },
+            {
+              "n": "02",
+              "headline": "Las rarezas reales se exponen en Insólitas maravillas.",
+              "lede": "La muestra reúne objetos de coleccionismo atesorados históricamente por los monarcas de España.",
+              "body": "Las salas del museo albergan piezas singulares que fascinaron a la realeza durante siglos. El recorrido propone una mirada reposada sobre gabinetes de curiosidades y objetos poco comunes. Es recomendable adquirir las localidades con antelación debido al aforo limitado del espacio. La programación cultural de la capital incluye también iniciativas como el futuro Madrid Design Festival 2027. Los visitantes pueden combinar la visita con los ciclos musicales previstos en otros recintos municipales.",
+              "source": "saudade desk",
+              "source_date": "2026-12-25"
+            },
+            {
+              "n": "03",
+              "headline": "La música barroca llega al ciclo Madrid, teatro de grandeza.",
+              "lede": "El programa ofrece más de 1.300 plazas gratuitas para descubrir repertorios históricos.",
+              "body": "Las iglesias y auditorios históricos acogen conciertos dedicados a la recuperación del patrimonio musical antiguo. Las invitaciones se distribuyen por orden de llegada hasta completar el aforo disponible. La iniciativa busca acercar composiciones poco interpretadas a residentes y visitantes durante estas fechas. El ambiente en los barrios históricos invita al paseo pausado tras los recitales. Las celebraciones se extienden hasta las próximas jornadas festivas del calendario invernal.",
+              "source": "saudade desk",
+              "source_date": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "city": "Barcelona",
+          "items": [
+            {
+              "n": "01",
+              "headline": "El Festival de la Infancia reúne a familias en los recintos firales.",
+              "lede": "La Guardia Urbana y el cuerpo de Bomberos participan en las actividades divulgativas.",
+              "body": "Los espacios lúdicos de la ciudad acogen propuestas orientadas al público más joven durante las vacaciones escolares. Los cuerpos de emergencia locales instalan circuitos formativos para explicar su labor diaria. El acceso a los recintos se realiza de forma escalonada para evitar aglomeraciones en los puntos de entrada. Los museos municipales de Barcelona recibieron casi a 3,6 millones de visitantes en el 2026. El tipo de cambio actual se sitúa en 1 USD frente a 0.94 EUR.",
+              "source": "saudade desk",
+              "source_date": "2026-12-25"
+            },
+            {
+              "n": "02",
+              "headline": "El proyecto de la nueva zona verde sobre la estación avanza.",
+              "lede": "Barcelona tendrá un enorme parque encima de una infraestructura ferroviaria.",
+              "body": "La futura superficie ajardinada alcanzará casi cuatro kilómetros de longitud sobre las vías soterradas. Los trabajos preliminares transformarán el paisaje urbano del entorno en un corredor ecológico continuo. Los vecinos observan con atención la evolución de este gran pulmón para el distrito. La iniciativa se integra dentro de las estrategias de renaturalización urbana previstas para los próximos años. El área mantendrá restricciones de paso en las zonas donde operan las máquinas.",
+              "source": "saudade desk",
+              "source_date": "2026-12-25"
+            },
+            {
+              "n": "03",
+              "headline": "Paral·lel 62 acoge la actuación de Macy Gray en el Festival Empremtes.",
+              "lede": "La sala del Paral·lel programa directos en una de las citas musicales del invierno.",
+              "body": "El ciclo cultural continúa su programación en el emblemático escenario de la avenida del Paral·lel. Las entradas anticipadas registran una alta demanda entre los seguidores del género soul y R&B. Conviene llegar con margen para acceder al recinto con tranquilidad antes de que se apaguen las luces. La oferta musical convive con el cierre generalizado de comercios y oficinas por la festividad de Navidad. La red de transporte público opera con horarios especiales durante esta jornada.",
+              "source": "saudade desk",
+              "source_date": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "city": "Buenos Aires",
+          "items": [
+            {
+              "n": "01",
+              "headline": "La jornada navideña registra tormentas y descenso térmico.",
+              "lede": "El termómetro se mueve entre 22 y 29°C tras el paso de las precipitaciones.",
+              "body": "El día de Navidad amanece con un registro de 44.8mm de precipitación acumulada y avisos por tormentas con granizo. La calidad del aire se mantiene en niveles fair, con un registro de PM2.5 en 10. El ocaso está previsto para las 20:08, permitiendo disfrutar de las últimas horas de luz si las nubes se disipan. Las calles del centro muestran la quietud típica de las celebraciones oficiales. Las instituciones públicas y los bancos permanecen cerrados por ser jornada festiva nacional.",
+              "source": "saudade desk",
+              "source_date": "2026-12-25"
+            },
+            {
+              "n": "02",
+              "headline": "Los espacios verdes recuperan la calma tras las lluvias.",
+              "lede": "Los parques y plazas del ejido urbano reciben a los transeúntes vespertinos.",
+              "body": "La humedad ambiental es elevada tras las precipitaciones registradas durante la madrugada y las primeras horas del día. Los senderos arbolados exigen calzado adecuado debido a la acumulación de agua y hojas caídas en los caminos. Los cafés de barrio con mesas al aire libre evalúan la reapertura según evolucione el cielo. La temperatura máxima alcanza los 29°C antes de la caída del sol a las 20:08. Los desplazamientos urbanos se realizan con menor densidad vehicular que en los días laborables.",
+              "source": "saudade desk",
+              "source_date": "2026-12-25"
+            },
+            {
+              "n": "03",
+              "headline": "La actividad comercial se detiene en el feriado de Navidad.",
+              "lede": "Los barrios porteños adoptan un ritmo pausado durante este 25 de diciembre.",
+              "body": "La pausa festiva vacía temporalmente las avenidas principales y los centros comerciales de la ciudad. Los residentes aprovechan para realizar caminatas tranquilas por los barrios tradicionales sin el bullicio habitual. La temperatura oscila entre 22 y 29°C en una jornada marcada por la inestabilidad climática y el aire limpio. Las administraciones públicas reanudarán sus trámites habituales al concluir el ciclo festivo. Los servicios esenciales operan con guardias mínimas previstas para fechas señaladas.",
+              "source": "saudade desk",
+              "source_date": "2026-12-25"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2026-12-24T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "El anuncio del cartel para Ultra Buenos Aires 2027 activa el entusiasmo de los seguidores de la música electrónica con nombres como Armin van Buuren, DJ Snake y Steve Aoki. El clima actual muestra temperaturas de 20 a 28°C con un cielo overcast y un índice UV de 9, clasificado como muy alto. El atardecer llegará a las 20:05, prolongando la tarde estival. En el plano festivo, el calendario marca la llegada de Navidad el 25 de diciembre y Año Nuevo el 1 de enero, días en los que la actividad administrativa y bancaria se detendrá por completo. Para disfrutar de las noches templadas, los mercados navideños en Parque Patricios, Centenario y Villa Urquiza ofrecen acceso libre al aire libre. La cultura local también celebra el galardón al actor Lorenzo Ferro en un festival de cine español.",
               "source": "saudade desk",
               "source_date": "2026-12-19"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-12-18T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "Madrid",
-          "items": [
-            {
-              "n": "01",
-              "headline": "La Línea 10 de Metro reabre entre Cuzco y Nuevos Ministerios.",
-              "lede": "El tramo recupera la normalidad para los desplazamientos diarios por el norte.",
-              "body": "Los trayectos cotidianos recuperan su fluidez habitual tras la finalización de los trabajos en la red suburbana. Las estaciones intermedias vuelven a recibir viajeros con total normalidad operativa desde primera hora de la mañana. Conviene recordar que el tipo de cambio oficial se mantiene estable en 1 USD frente a 0.93 EUR para las transacciones internacionales. La recuperación de este tramo alivia considerablemente el tráfico subterráneo en una de las arterias más transitadas de la capital. Los residentes que transitan habitualmente por esta zona norte notarán una reducción notable en sus tiempos de viaje habituales. Las frecuencias de paso se han restablecido por completo según los horarios previstos por la compañía.",
-              "source": "saudade desk",
-              "source_date": "2026-12-18"
-            },
-            {
-              "n": "02",
-              "headline": "El tren de alta velocidad hacia Sevilla recupera sus frecuencias.",
-              "lede": "La conexión ferroviaria restablece la normalidad con controles reforzados.",
-              "body": "Las conexiones ferroviarias de alta velocidad con destino al sur peninsular operan de nuevo con sus itinerarios habituales. Los pasajeros encontrarán mayores controles de seguridad en los accesos a los andenes principales de la estación. Esta medida busca garantizar un tránsito fluido y seguro durante los desplazamientos de temporada. El tipo de cambio oficial se sitúa este mes en 1 USD por cada 0.93 EUR, un dato a tener en cuenta para visitantes extranjeros. Se recomienda llegar con unos minutos adicionales de margen debido a los protocolos implementados en el control de equipajes. La puntualidad de los convoyes se mantiene dentro de los estándares habituales de la red.",
-              "source": "saudade desk",
-              "source_date": "2026-12-18"
-            },
-            {
-              "n": "03",
-              "headline": "El Parque Castellana abre nuevas conexiones urbanas en el norte.",
-              "lede": "La intervención integra un nuevo túnel para mejorar la movilidad.",
-              "body": "La zona norte de la ciudad estrena un nuevo diseño paisajístico y viario que transforma el entorno urbano. El proyecto incluye un túnel soterrado que agiliza el tráfico rodado mientras prioriza el espacio peatonal en la superficie. Esta intervención forma parte de la transformación vinculada al desarrollo de Madrid Nuevo Norte. Los paseantes ya pueden recorrer las nuevas zonas verdes que conectan los barrios colindantes sin interrupciones. El tipo de cambio actual se fija en 1 USD equivalente a 0.93 EUR para cualquier gestión financiera. Este nuevo pulmón verde invita a caminar con tranquilidad aprovechando las horas centrales del día antes de la caída del sol.",
-              "source": "saudade desk",
-              "source_date": "2026-12-18"
-            }
-          ]
-        },
-        {
-          "city": "Barcelona",
-          "items": [
-            {
-              "n": "01",
-              "headline": "La llovizna ligera acompaña los paseos vespertinos por la ciudad.",
-              "lede": "Las temperaturas oscilan entre 10 y 14°C con una mínima precipitación registrada.",
-              "body": "El ambiente fresco invita a recorrer las calles con abrigo ligero mientras el cielo se mantiene cubierto. Se han registrado apenas 0.2mm de precipitación en forma de llovizna fina que apenas moja el pavimento. La calidad del aire se mantiene en niveles considerados justos, con un registro de PM2.5 de 10. La puesta de sol se produce puntualmente a las 17:23, adelantando la llegada de la penumbra a los callejones del barrio gótico. El tipo de cambio oficial permanece en 1 USD por cada 0.93 EUR para las transacciones comerciales habituales. Los cafés de acera ofrecen refugio contra la humedad mientras la ciudad se prepara para la inminente llegada de los festejos navideños.",
-              "source": "saudade desk",
-              "source_date": "2026-12-18"
-            },
-            {
-              "n": "02",
-              "headline": "La Sagrera da luz verde a su nuevo parque y zona residencial.",
-              "lede": "El planeamiento urbanístico avanza con la aprobación de nuevos espacios.",
-              "body": "El sector urbanístico de La Sagrera avanza hacia su consolidación definitiva tras recibir el respaldo municipal definitivo. El proyecto contempla la creación de una amplia zona verde acompañada de nuevos equipamientos para el barrio. La calidad del aire se sitúa en niveles justos con un índice PM2.5 de 10, ideal para pasear al aire libre. Con temperaturas que se mueven entre 10 y 14°C, el entorno invita a observar la evolución de las obras desde los márgenes habilitados. La puesta de sol sobre el nuevo sector se adelanta a las 17:23, tiñendo el horizonte de tonos grisáceos. El tipo de cambio monetario se mantiene en 1 USD igual a 0.93 EUR.",
-              "source": "saudade desk",
-              "source_date": "2026-12-18"
-            },
-            {
-              "n": "03",
-              "headline": "Nuevos establecimientos hoteleros se integran en el tejido urbano.",
-              "lede": "Las sentencias judiciales permiten la apertura de espacios en La Rambla.",
-              "body": "El emblemático paseo de La Rambla acoge la apertura de un nuevo establecimiento hotelero tras resolverse los trámites pendientes. La actividad comercial en el centro histórico continúa adaptándose a las normativas vigentes dictadas por los tribunales. Los visitantes que caminan por la zona experimentan una temperatura de entre 10 y 14°C bajo cielos nublados. La leve llovizna de 0.2mm apenas altera el ritmo de los transeúntes que observan los escaparates navideños. La puesta de sol ocurre a las 17:23, momento en que las luces artificiales comienzan a iluminar el pavimento húmedo. La moneda extranjera cotiza estable a razón de 1 USD por 0.93 EUR.",
-              "source": "saudade desk",
-              "source_date": "2026-12-18"
-            }
-          ]
-        },
-        {
-          "city": "Buenos Aires",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Tormentas y granizo marcan la jornada en la capital austral.",
-              "lede": "Las temperaturas oscilan entre 19 y 29°C con un registro pluviométrico intenso.",
-              "body": "El clima de la ciudad experimenta un cambio brusco con la llegada de tormentas acompañadas de ocasional caída de granizo. Se han acumulado 11.7mm de precipitación en pocas horas, refrescando ligeramente el ambiente tras el calor diurno. La calidad del aire se mantiene en niveles moderados, registrando un valor de PM2.5 de 15. La puesta de sol se retrasa hasta las 20:04, ofreciendo una tarde luminosa a pesar de la inestabilidad atmosférica. Los espacios públicos como el Parque Patricios reducen temporalmente su actividad al aire libre debido a la alerta meteorológica. Se aconseja precaución en los desplazamientos urbanos mientras el sistema frontal atraviesa la región metropolitana.",
-              "source": "saudade desk",
-              "source_date": "2026-12-18"
-            },
-            {
-              "n": "02",
-              "headline": "Los mercados navideños despliegan su oferta al aire libre.",
-              "lede": "Parque Patricios y Parque Centenario acogen puestos artesanales nocturnos.",
-              "body": "Los tradicionales mercados navideños se instalan en plazas y parques emblemáticos con entrada totalmente gratuita. Los vecinos pueden recorrer los puestos artesanales en horario nocturno aprovechando la tregua de las altas temperaturas. A pesar de los 11.7mm de lluvia caída recientemente, la actividad comercial y cultural recupera su pulso habitual. El termómetro se mueve entre 19 y 29°C, propiciando paseos nocturnos bajo el cielo estival porteño. La calidad del aire moderada, con PM2.5 en 15, acompaña este recorrido por el diseño local. El atardecer se extiende hasta las 20:04, permitiendo disfrutar de largas horas de luz crepuscular antes de la apertura de los puestos.",
-              "source": "saudade desk",
-              "source_date": "2026-12-18"
-            },
-            {
-              "n": "03",
-              "headline": "El programa Más Servicios cierra el año en Parque Patricios.",
-              "lede": "Las últimas dos jornadas ofrecen atención ciudadana descentralizada.",
-              "body": "El operativo municipal de atención itinerante despide el calendario anual con dos jornadas especiales en el barrio. Los vecinos aprovechan para realizar gestiones cotidianas en los gazebos instalados en las plazas del vecindario. Con registros térmicos que van de 19 a 29°C, la jornada transcurre entre nubes tras la tormenta que dejó 11.7mm de agua. La puesta de sol a las 20:04 marca el cierre de las actividades al aire libre previstas para el día de hoy. La calidad del aire se sitúa en un nivel moderado, con un índice PM2.5 de 15. Las ferias y mercados cercanos complementan la oferta institucional en este tramo final del mes.",
-              "source": "saudade desk",
-              "source_date": "2026-12-18"
             }
           ]
         }
