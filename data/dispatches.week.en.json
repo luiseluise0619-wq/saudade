@@ -1,9 +1,101 @@
 {
   "edition": "en",
-  "updated": "2026-12-26T06:00:00+09:00",
+  "updated": "2026-12-27T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2026-12-27T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "SEOUL",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Light snow settles over Seoul as temperatures drop to -12°C.",
+              "lede": "A thin layer of 0.8mm precipitation coats the pathways today, with the sun setting early at 17:20.",
+              "body": "Winter arrives in earnest across the city streets, bringing crisp air and a moderate air quality reading of 20 for PM2.5. Travelers converting currency will find an exchange rate of 1 USD to 1335 KRW at local banks. With the New Year holiday approaching on 2027-01-01, public offices and financial institutions will be closed for the observance. The historic Seoul Grand Park Sky Lift prepares to retire after 35 years and 30 million riders, marking the end of an era for slow-paced park views. Visitors bundling up for walks should note that outdoor conditions call for thermal layers and mindful footing on slick stone bridges.",
+              "source": "saudade desk",
+              "source_date": "2026-12-27"
+            },
+            {
+              "n": "02",
+              "headline": "SeoulCon brings winter crowds indoors as festive gatherings take root.",
+              "lede": "The Global Influencer Festival 2026 SEOULCon opens in Seoul on December 29, drawing visitors to heated exhibition halls.",
+              "body": "While winter temperatures hover between -12 and -1°C, cultural spaces remain vibrant and sheltered from the cold. Financial transactions adjust to the rate of 1 USD to 1335 KRW, and local currency exchanges remain steady ahead of the upcoming 새해 holiday on 2027-01-01. Civic attention also turns toward sporting honors, including discussion around the notable prize money secured by Mirra Andreeva and Aryna Sabalenka in Seoul. Travelers looking ahead can plan visits for the first sunrise of the year at a park in Seoul. Indoor galleries and cultural hubs offer a quiet reprieve from the brisk outdoor air.",
+              "source": "saudade desk",
+              "source_date": "2026-12-27"
+            },
+            {
+              "n": "03",
+              "headline": "The Seoul Grand Park Sky Lift bids a final farewell to visitors.",
+              "lede": "After 35 years and 30 million riders, the classic transport line prepares for its permanent closure.",
+              "body": "Generations of families and quiet observers have watched the park canopy pass beneath them from these open cabins. Today's weather remains cold at -12 to -1°C, with 0.8mm of snow dusting the dormant trees. Those planning visits this week should note the exchange rate of 1 USD to 1335 KRW and prepare for the upcoming 새해 public holiday on 2027-01-01, when administrative offices close. Events like the Global Influencer Festival 2026 SEOULCon opening on December 29 offer warm indoor alternatives. Walking the park paths on foot provides a last chance to observe the beloved lift in motion before its retirement.",
+              "source": "saudade desk",
+              "source_date": "2026-12-27"
+            }
+          ]
+        },
+        {
+          "city": "TOKYO",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Clear winter skies stretch over Tokyo as temperatures reach 8°C.",
+              "lede": "Sunlight fades quickly with an early sunset at 16:34, leaving crisp evening air across the metropolis.",
+              "body": "Clear conditions prevail today, though air quality registers as poor with a PM2.5 reading of 59. Travelers handling expenses will note the current exchange rate of 1 USD to 162 JPY at financial counters. As the 元日 holiday approaches on 2027-01-01, banks and government offices will observe seasonal closures. Cultural destinations like the newly renovated imperial artifact museum in Tokyo offer quiet indoor spaces away from the chill. Meanwhile, preparations continue for future openings, including the Waldorf Astoria Tokyo slated for late 2027. Visitors are advised to wear masks against the haze and enjoy the sharp winter light.",
+              "source": "saudade desk",
+              "source_date": "2026-12-27"
+            },
+            {
+              "n": "02",
+              "headline": "Museum galleries offer a quiet retreat as winter settling takes hold.",
+              "lede": "The imperial artifact museum in Tokyo reopens after extensive renovations, welcoming quiet observers of history.",
+              "body": "Inside these renewed exhibition halls, visitors can explore thoughtful displays like the three-artist exhibition exploring invisible time and lasting memories. Outside, winter temperatures range from -1 to 8°C under clear skies, though the air quality index shows poor conditions with a PM2.5 level of 59. Currency exchange desks operate at a rate of 1 USD to 162 JPY. With the 元日 public holiday arriving on 2027-01-01, travelers should complete administrative errands before closures begin. City calendars also note upcoming attractions such as the F1 Tokyo Festival leading into the Japanese Grand Prix weekend, featuring appearances by Yuki Tsunoda and Max Verstappen.",
+              "source": "saudade desk",
+              "source_date": "2026-12-27"
+            },
+            {
+              "n": "03",
+              "headline": "Motorsport excitement meets urban planning in anticipation of spring events.",
+              "lede": "The F1 Tokyo Festival is set to kick off Japanese Grand Prix weekend in style with notable drivers.",
+              "body": "Fans can look forward to appearances from Yuki Tsunoda, Max Verstappen, and others as the city embraces the upcoming sporting showcase. Today, winter weather remains clear with temperatures spanning -1 to 8°C, and the sun sets early at 16:34. Financial exchanges trade at 1 USD to 162 JPY, while air quality reflects a moderate concern with PM2.5 at 59. Travelers should prepare for the 元日 public holiday on 2027-01-01, which will pause standard government services and banking hours. Long-term urban updates also include the upcoming 197-key Waldorf Astoria Tokyo opening in late 2027 as a major luxury Hilton addition.",
+              "source": "saudade desk",
+              "source_date": "2026-12-27"
+            }
+          ]
+        },
+        {
+          "city": "LISBON",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Overcast skies canopy Lisbon as afternoon temperatures reach a mild 16°C.",
+              "lede": "The day remains stable with fair air quality, registering a low PM2.5 reading of 10.",
+              "body": "Mild winter weather settles over the capital, with temperatures ranging from 11 to 16°C beneath a blanket of grey clouds. Sunset arrives at 17:21, casting a soft light over the river and sloping streets. Currency exchanges process transactions at a rate of 1 USD to 0.94 EUR. Following the Primeira Oitava holiday on December 26, residents now look ahead to the Ano Novo holiday on 2027-01-01, which will bring holiday closures to banks and public offices. Cultural life continues with recent events like the reading forts at Lisbon Library. Travelers can also anticipate future openings, such as Aethos Lisbon scheduled for June 2027 at Villa Helena.",
+              "source": "saudade desk",
+              "source_date": "2026-12-27"
+            },
+            {
+              "n": "02",
+              "headline": "Library reading initiatives bring quiet community engagement to city neighborhoods.",
+              "lede": "Recent gallery and library programs, including reading forts at Lisbon Library, highlight local literary culture.",
+              "body": "These community spaces offer a warm harbor while overcast skies keep daytime temperatures between 11 and 16°C. The air quality remains notably clean with a PM2.5 level of 10, making outdoor strolls pleasant despite the clouds. Financial planning should account for the exchange rate of 1 USD to 0.94 EUR. Following the recent Primeira Oitava holiday on December 26, the city prepares for further seasonal closures during Ano Novo on 2027-01-01. Music lovers are also noting festival schedules, with the MEO Kalorama lineup now set to feature Maro alongside Robbie Williams and Deftones for a 3-day festival at Bela Vista Park.",
+              "source": "saudade desk",
+              "source_date": "2026-12-27"
+            },
+            {
+              "n": "03",
+              "headline": "Bela Vista Park prepares for summer music while winter settles over the hills.",
+              "lede": "The MEO Kalorama lineup is now set, featuring Maro, Robbie Williams, and Deftones for a 3-day festival.",
+              "body": "Though summer festivals are months away, current planning brings anticipation to the local cultural calendar. Today in Lisbon, overcast skies and temperatures between 11 and 16°C create a calm atmosphere for walking the historic quarters. Air quality is fair with a PM2.5 measure of 10, and currency converts at 1 USD to 0.94 EUR. Travelers should note that following the Primeira Oitava observance on December 26, the upcoming Ano Novo holiday on 2027-01-01 will affect public transport schedules and administrative office hours. Visitors seeking modern hospitality can also look forward to the Aethos Lisbon opening in June 2027 at Villa Helena.",
+              "source": "saudade desk",
+              "source_date": "2026-12-27"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2026-12-26T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "Café terraces in Chiado fill slowly beneath a calm and overcast canopy as mild temperatures between 10 and 15°C encourage residents to sit outside. The sun dips below the horizon at 17:18, casting pale tones across the pastel facades. Air quality is rated fair with PM2.5 at 7, and the exchange rate sits at 1 USD to 0.93 EUR. In civic news, the National Theatre and Dance Museum reopens in Lisbon with a 5 EUR entry fee, welcoming guests interested in local performance history. Plan ahead for holiday closures, as Natal falls on 2026-12-25, followed by Primeira Oitava on 2026-12-26 and Ano Novo on 2027-01-01, affecting banks and official institutions across the city.",
               "source": "saudade desk",
               "source_date": "2026-12-21"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-12-20T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "SEOUL",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Winter settles into Seoul as temperatures range from -6 to 2°C under overcast skies.",
-              "lede": "The afternoon sun dips early at 17:16, leaving the city in a cold dusk.",
-              "body": "Winter settles into Seoul as temperatures range from -6 to 2°C under overcast skies. The afternoon sun dips early at 17:16, leaving the city in a cold dusk. Air quality remains moderate with PM2.5 at 18, keeping the atmosphere slightly muted across the Han River. Travelers exchanging currency will find a rate of 1 USD to 1345 KRW at local banks. Government offices and major financial institutions will close on December 25th for the upcoming 크리스마스 holiday. Visitors walking near the Children's Grand Park can observe the quiet lines forming for the newly opened Harry Potter Hogwarts Special Exhibition.",
-              "source": "saudade desk",
-              "source_date": "2026-12-20"
-            },
-            {
-              "n": "02",
-              "headline": "The Children's Grand Park Art Center offers a warm indoor retreat from the winter cold.",
-              "lede": "Architectural details by 1+A Architects define the renovated public gallery space.",
-              "body": "The Children's Grand Park Art Center offers a warm indoor retreat from the winter cold. Architectural details by 1+A Architects define the renovated public gallery space. Inside, visitors can contemplate Jieun Park's quiet 2018 video work A little talk - Seoul as a respite from the chilly 2°C air outside. The surrounding grounds remain stark and quiet under the heavy winter clouds. Strollers bundle up tightly against the moderate PM2.5 air reading of 18 while navigating the park pathways. It is an ideal afternoon destination before the city closes down for the upcoming 크리스마스 holiday on December 25th.",
-              "source": "saudade desk",
-              "source_date": "2026-12-20"
-            },
-            {
-              "n": "03",
-              "headline": "Seoul prepares for winter celebrations while ticket counters stay busy for cultural events.",
-              "lede": "The IVE Seoul Encore Concerts sell out entirely, drawing crowds into performance venues.",
-              "body": "Seoul prepares for winter celebrations while ticket counters stay busy for cultural events. The IVE Seoul Encore Concerts sell out entirely, drawing crowds into performance venues despite the -6°C morning lows. Out-of-town visitors can utilize an exchange rate of 1 USD to 1345 KRW when purchasing tickets and winter provisions. Public transit remains efficient, though platforms are crowded as residents finish errands before the December 25th 크리스마스 holiday closures. Later in the week, preparations will begin for the 새해 holiday on January 1st, 2027. Observers strolling the quiet alleys find comfort in warm tea houses as the sun sets at 17:16.",
-              "source": "saudade desk",
-              "source_date": "2026-12-20"
-            }
-          ]
-        },
-        {
-          "city": "TOKYO",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Light rain falls across Tokyo, bringing 22.5mm of precipitation and chilly dampness.",
-              "lede": "Temperatures hover between 1 and 6°C as the short winter day fades quickly.",
-              "body": "Light rain falls across Tokyo, bringing 22.5mm of precipitation and chilly dampness. Temperatures hover between 1 and 6°C as the short winter day fades quickly. Sunset arrives early at 16:30, reflecting off the wet pavement in the narrow alleys. Air quality is moderate with PM2.5 at 20, softening the distant skyline views. Travelers managing finances will note an exchange rate of 1 USD to 162 JPY at local exchange desks. Ueno's national children's library provides a dry, magical indoor space for young minds seeking shelter from the steady afternoon drizzle.",
-              "source": "saudade desk",
-              "source_date": "2026-12-20"
-            },
-            {
-              "n": "02",
-              "headline": "Tokyo's cultural spaces offer quiet refuge from the wet weather and damp winds.",
-              "lede": "The Shiba Park Hotel continues its community support by sponsoring the Tokyo Art Book Fair.",
-              "body": "Tokyo's cultural spaces offer quiet refuge from the wet weather and damp winds. The Shiba Park Hotel continues its community support by sponsoring the Tokyo Art Book Fair. Nearby, Ueno's national children's library invites readers to escape the 22.5mm of precipitation falling outside. Neighborhood life carries on steadily, evidenced by the miraculous reopening of Tokyo's beloved Little Curry Shop just two weeks after its unexpected closure. Visitors spending yen at local establishments can rely on an exchange rate of 1 USD to 162 JPY. Looking ahead to spring, organizers have officially confirmed the Festival of Light TOKYO LIGHTS 2027 for May 2027, opening international projection mapping competition entries.",
-              "source": "saudade desk",
-              "source_date": "2026-12-20"
-            },
-            {
-              "n": "03",
-              "headline": "The city navigates a rainy December week with calm pedestrian rhythms.",
-              "lede": "Umbrellas line the station gates as commuters brave the 6°C afternoon chill.",
-              "body": "The city navigates a rainy December week with calm pedestrian rhythms. Umbrellas line the station gates as commuters brave the 6°C afternoon chill. The steady 22.5mm precipitation tapering off leaves the stone paths of Shiba Park slick and dark. Residents note that government offices and banks will observe the upcoming 元日 holiday on January 1st, 2027. Travelers should complete essential postal and financial errands well in advance of the new year closures. The exchange rate holds steady at 1 USD to 162 JPY while evening lights illuminate the quiet streets before sunset at 16:30.",
-              "source": "saudade desk",
-              "source_date": "2026-12-20"
-            }
-          ]
-        },
-        {
-          "city": "LISBON",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Lisbon experiences a mild overcast day with temperatures ranging from 10 to 15°C.",
-              "lede": "The afternoon light lingers gently until sunset arrives at 17:18 across the Tagus.",
-              "body": "Lisbon experiences a mild overcast day with temperatures ranging from 10 to 15°C. The afternoon light lingers gently until sunset arrives at 17:18 across the Tagus. Air quality is exceptionally fair with PM2.5 measuring at 5, making outdoor walks along the riverfront pleasant. Visitors handling transactions will use the standard exchange rate of 1 USD to 0.93 EUR. Residents are preparing for upcoming holiday closures, noting that Natal falls on December 25th, followed by Primeira Oitava on December 26th. Government offices, banks, and post offices will observe these dates with adjusted schedules.",
-              "source": "saudade desk",
-              "source_date": "2026-12-20"
-            },
-            {
-              "n": "02",
-              "headline": "The hospitality landscape expands quietly as Lisbon prepares for future travelers.",
-              "lede": "IHG signs its second Hotel Indigo in Lisbon, scheduled to open in 2027.",
-              "body": "The hospitality landscape expands quietly as Lisbon prepares for future travelers. IHG signs its second Hotel Indigo in Lisbon, scheduled to open in 2027. Culinary enthusiasts celebrate local achievement after the Lisbon Ad Guiding Stars announcement highlighted 12 global award winners. Visitors exploring the city can easily convert currency at a rate of 1 USD to 0.93 EUR while dining out. The air quality remains pristine with PM2.5 at 5 under heavy overcast skies holding steady at 15°C. Public transport runs smoothly, though schedules will shift slightly around the upcoming Natal holiday on December 25th and the Ano Novo holiday on January 1st, 2027.",
-              "source": "saudade desk",
-              "source_date": "2026-12-20"
-            },
-            {
-              "n": "03",
-              "headline": "Athletic spirit and holiday preparation warm the pleasant winter afternoons.",
-              "lede": "The Lisbon Netball Festival concludes with extra-time drama and celebration of Portuguese pride.",
-              "body": "Athletic spirit and holiday preparation warm the pleasant winter afternoons. The Lisbon Netball Festival concludes with extra-time drama and celebration of Portuguese pride. Spectators and participants enjoy the mild 13°C weather before sunset draws in at 17:18. Travelers visiting administrative offices should note that the Natal holiday on December 25th and Primeira Oitava on December 26th will close public services. An additional closure for Ano Novo will follow on January 1st, 2027. Financial exchanges operate at 1 USD to 0.93 EUR, and clean air with a PM2.5 reading of 5 makes walking the cobblestone hills effortless.",
-              "source": "saudade desk",
-              "source_date": "2026-12-20"
             }
           ]
         }
