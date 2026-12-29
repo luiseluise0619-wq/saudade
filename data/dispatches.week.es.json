@@ -1,9 +1,101 @@
 {
   "edition": "es",
-  "updated": "2026-12-26T06:00:00+09:00",
+  "updated": "2026-12-29T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2026-12-29T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "Madrid",
+          "items": [
+            {
+              "n": "01",
+              "headline": "El Teatro Español acoge la exposición sobre el Siglo de Oro.",
+              "lede": "Los espacios culturales de la capital mantienen sus puertas abiertas durante la transición hacia el año nuevo.",
+              "body": "El aire de Madrid registra hoy una calidad calificada como fair, con un nivel de PM2.5 de 9. Mientras tanto, el tipo de cambio oficial se sitúa en 1 USD frente a 0.94 EUR. Los visitantes que caminan por el centro pueden detenerse en la muestra Madrid en el Teatro Español del Siglo de Oro, una de las citas imprescindibles de la temporada. Es un buen momento para repasar la cartelera y recordar que el festivo de Año Nuevo el 2027-01-01 modificará los horarios habituales de oficinas y comercios. La ciudad transita estos días con una calma contenida, ideal para la observación reposada.",
+              "source": "saudade desk",
+              "source_date": "2026-12-29"
+            },
+            {
+              "n": "02",
+              "headline": "Cien años de historia urbana se exponen en el corazón de la ciudad.",
+              "lede": "La memoria arquitectónica de Madrid se despliega en salas públicas y gratuitas para paseantes curiosos.",
+              "body": "La agenda cultural ofrece la conmemoración de los 100 años de la exposición El Antiguo Madrid. Historia y ciudad. Este recorrido permite comprender la evolución del trazado urbano a través de documentos y planos originales. En paralelo, la oferta musical incluye citas señaladas como el concierto de Amaral en el Movistar Arena de Madrid, donde ya se detallan los horarios y la apertura de puertas. El tipo de cambio actual se mantiene estable en 1 USD por cada 0.94 EUR, facilitando las gestiones de los viajeros extranjeros. Conviene tener presente que el 2027-01-06 se celebrará el Día de Reyes, otra jornada de cierre generalizado.",
+              "source": "saudade desk",
+              "source_date": "2026-12-29"
+            },
+            {
+              "n": "03",
+              "headline": "Una experiencia inmersiva premiada llega sin coste a la capital.",
+              "lede": "El circuito expositivo madrileño suma propuestas digitales de alto nivel accesible para residentes y turistas.",
+              "body": "Una exposición inmersiva ganadora de un Oscar llega gratis a Madrid, instalándose como uno de los principales atractivos de la semana. La calidad del aire se mantiene en niveles óptimos, con un registro de PM2.5 de 9 bajo condiciones de aire fair. Los viajeros deben recordar que la festividad del Día de Reyes el 2027-01-06 afectará a la administración pública y a las entidades bancarias. La moneda extranjera cotiza a 1 USD por 0.94 EUR. Recorrir las calles estos días exige abrigo ligero y una mirada atenta a los detalles que escapan al bullicio festivo.",
+              "source": "saudade desk",
+              "source_date": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "city": "Barcelona",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Barcelona descubre la cara oculta de Gaudí con documentos inéditos.",
+              "lede": "El cielo permanece cubierto mientras la ciudad registra entre 10 y 15°C de temperatura.",
+              "body": "El ambiente barcelonés se mueve hoy entre 10 y 15°C con un cielo overcast y una mínima precipitación de 0.4mm que apenas moja las aceras antes del atardecer previsto a las 17:29. La calidad del aire es moderate, marcando un valor de PM2.5 de 15. En el plano financiero, la moneda opera con un tipo de cambio de 1 USD igual a 0.94 EUR. Los espacios expositivos de la ciudad estrenan una muestra que descubre la cara oculta de Gaudí mediante documentos inéditos, maquetas y realidad mixta. Conviene recordar que el próximo 2027-01-01 por el Año Nuevo las oficinas públicas permanecerán cerradas.",
+              "source": "saudade desk",
+              "source_date": "2026-12-29"
+            },
+            {
+              "n": "02",
+              "headline": "El Festival de la Infància abre sus puertas con más de 40 actividades.",
+              "lede": "Las familias encuentran en los recintos feriales espacios dedicados al diseño y a la figura de Gaudí.",
+              "body": "El Festival de la Infància abre en Barcelona este domingo con más de 40 actividades y un espacio dedicado a Gaudí, convirtiéndose en el punto de encuentro para los más jóvenes durante el periodo vacacional. Fuera de los pabellones, la temperatura oscila entre 10 y 15°C bajo un cielo overcast. La medición de PM2.5 se sitúa en 15, reflejando una calidad del aire moderate. La puesta de sol llegará puntualmente a las 17:29, dejando una tarde fresca con 0.4mm de lluvia acumulada. El tipo de cambio actual se mantiene en 1 USD por 0.94 EUR, y el festivo del 2027-01-06 alterará los servicios postales.",
+              "source": "saudade desk",
+              "source_date": "2026-12-29"
+            },
+            {
+              "n": "03",
+              "headline": "Nuevas regulaciones urbanas limitan la apertura de locales de juego.",
+              "lede": "El consistorio consolida la restricción definitiva de licencias en 24 barrios de la ciudad.",
+              "body": "Barcelona vuelve a limitar la apertura de locales de juego y prohíbe definitivamente nuevas implantaciones en 24 barrios, transformando el tejido comercial de proximidad. Mientras tanto, el termómetro marca entre 10 y 15°C con un ambiente gris y cubierto. Se han registrado 0.4mm de precipitación dispersa y la luz decaerá definitivamente a las 17:29. La calidad del aire se mantiene en niveles de moderate con 15 de PM2.5. Para los viajeros, el cambio de divisa se fija en 1 USD por 0.94 EUR. Se aconseja programar las gestiones bancarias antes del festivo de Año Nuevo el 2027-01-01.",
+              "source": "saudade desk",
+              "source_date": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "city": "Buenos Aires",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Finaliza la puesta en valor de la calle Lillo en Parque Centenario.",
+              "lede": "El calor estival domina la capital argentina con temperaturas que alcanzan los 31°C.",
+              "body": "Buenos Aires registra hoy una temperatura que oscila entre 22 y 31°C, acompañada de un cielo partly cloudy y un índice UV 9 muy alto. La calidad del aire es fair, con un registro de PM2.5 de 5. Los vecinos que pasean por la zona verde notan la mejora urbana tras finalizar la puesta en valor de la calle Lillo, en Parque Centenario. La luz del día se prolongará hasta el atardecer fijado a las 20:09, permitiendo disfrutar de las terrazas. Ante la proximidad del Año Nuevo el 2027-01-01, los servicios administrativos y bancarios reducirán su atención habitual al público.",
+              "source": "saudade desk",
+              "source_date": "2026-12-29"
+            },
+            {
+              "n": "02",
+              "headline": "Los bomberos asisten una incidencia menor en el parque temático Tierra Santa.",
+              "lede": "La actividad cotidiana continúa en la Costanera tras la rápida intervención de los equipos de emergencia.",
+              "body": "Durante la jornada se registró un principio de incendio en una maqueta del parque temático Tierra Santa en Costanera, motivando la rápida movilización de bomberos y del SAME, que atendió a dos empleados sin mayores complicaciones. El termómetro marca hoy registros de 22 a 31°C bajo un cielo partly cloudy. Con un UV 9 muy alto, la protección solar es indispensable para transitar por la ciudad. La calidad del aire se mantiene limpia con un PM2.5 de 5, catalogado como fair. El sol se ocultará a las 20:09, dando paso a una noche cálida previa al descanso oficial del 2027-01-01.",
+              "source": "saudade desk",
+              "source_date": "2026-12-29"
+            },
+            {
+              "n": "03",
+              "headline": "El éxodo urbano hacia las sierras redefine los ritmos porteños.",
+              "lede": "Muchos residentes transforman sus trayectorias vitales buscando la calma de la arquitectura en adobe.",
+              "body": "Historias recientes reflejan decisiones de cambio, como la de aquel vecino que dejó Buenos Aires, construyó una casa de adobe en Córdoba y hoy da clases de yoga buscando un compás más lento. La gran ciudad responde con un clima estival de 22 a 31°C y un cielo partly cloudy. El índice UV 9 exige precaución en espacios abiertos, aunque la calidad del aire permanece en niveles fair con un PM2.5 de 5. La puesta de sol a las 20:09 invita a caminar por los barrios residenciales antes del cese de actividades previsto para el 2027-01-01.",
+              "source": "saudade desk",
+              "source_date": "2026-12-29"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2026-12-26T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "La muestra colectiva explora diversos lenguajes plásticos en un recorrido íntimo. Instalaciones y piezas pictóricas ocupan los espacios expositivos durante las semanas más cálidas del año. Los residentes aprovechan los días laborables previos al cierre navideño para recorrer las galerías. Las oficinas administrativas permanecerán cerradas los días 2026-12-25 y 2027-01-01. Conviene verificar los horarios particulares de apertura antes de planificar la visita cultural de la semana.",
               "source": "saudade desk",
               "source_date": "2026-12-21"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-12-20T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "Madrid",
-          "items": [
-            {
-              "n": "01",
-              "headline": "La Nave de Motores de Metro expone dioramas navideños en miniatura.",
-              "lede": "El espacio recupera la tradición artesana con un recorrido detallado por belenes históricos.",
-              "body": "La Comunidad de Madrid recrea la Navidad en miniatura con una exposición de dioramas en la Nave de Motores de Metro. Este singular espacio industrial acoge piezas minuciosas que representan escenas tradicionales con gran detalle técnico y artístico. La visita permite descubrir una de las joyas patrimoniales de la red de metro mientras se disfruta de la artesanía estacional. Conviene consultar los horarios de acceso gratuito antes de planificar la visita durante los fines de semana. Las oficinas bancarias y de la administración pública permanecerán cerradas el próximo 25 de diciembre con motivo de la festividad de Navidad.",
-              "source": "saudade desk",
-              "source_date": "2026-12-20"
-            },
-            {
-              "n": "02",
-              "headline": "Reabre el tramo de la Línea 10 de Metro entre Cuzco y Nuevos Ministerios.",
-              "lede": "Las obras de mejora concluyen para restablecer la normalidad en la conexión norte.",
-              "body": "La Comunidad de Madrid reabre el tramo de la Línea 10 de Metro entre Cuzco y Nuevos Ministerios tras finalizar los trabajos de renovación. Esta reapertura mejora sustancialmente la movilidad cotidiana para los viajeros que se desplazan hacia el centro financiero. Los trenes ya circulan con normalidad y frecuencias habituales en toda la línea. Este eje norte-sur recupera así su dinamismo habitual en pleno periodo de actividad comercial y festiva. Los residentes que utilicen servicios de cambio de moneda recordarán que el tipo de cambio oficial se mantiene estable en 1 USD = 0.93 EUR.",
-              "source": "saudade desk",
-              "source_date": "2026-12-20"
-            },
-            {
-              "n": "03",
-              "headline": "Parque Castellana enlaza el nuevo desarrollo urbano del norte madrileño.",
-              "lede": "El nuevo túnel y zona verde configuran un corredor peatonal moderno y accesible.",
-              "body": "Parque Castellana: el túnel y el parque que abren paso a una nueva conexión con Madrid Nuevo Norte ya son transitables. Esta intervención urbanística transforma radicalmente el paisaje urbano y facilita el tránsito fluido entre los barrios colindantes. Las zonas ajardinadas ofrecen un paseo sobrio y ordenado para los transeúntes que buscan tranquilidad en el norte de la ciudad. El diseño prioriza la integración de espacios verdes frente al tráfico rodado tradicional. Los preparativos para la llegada del Madrid Design Festival 2027 ya comienzan a notarse en los círculos culturales de la capital.",
-              "source": "saudade desk",
-              "source_date": "2026-12-20"
-            }
-          ]
-        },
-        {
-          "city": "Barcelona",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Barcelona registra un cielo cubierto con temperaturas de 11 a 15°C.",
-              "lede": "La tarde avanza con una calidad del aire favorable y la puesta de sol a las 17:24.",
-              "body": "Barcelona presenta hoy un clima típicamente invernal, con temperaturas que oscilan entre 11 y 15°C bajo un cielo completamente overcast. La calidad del aire se mantiene en niveles óptimos, registrando un índice PM2.5 de 2 que favorece los paseos al aire libre. La puesta de sol se produce puntualmente a las 17:24, marcando el inicio temprano de las horas nocturnas en las calles de la ciudad. Los transeúntes caminan abrigados por los paseos marítimos y las plazas del Eixample sin prisa. Los servicios financieros operan con normalidad bajo el tipo de cambio fijado en 1 USD = 0.93 EUR para las transacciones internacionales.",
-              "source": "saudade desk",
-              "source_date": "2026-12-20"
-            },
-            {
-              "n": "02",
-              "headline": "La calle Comte d'Urgell recupera el tráfico entre Francesc Macià y Buenos Aires.",
-              "lede": "La vía reabre tras completar los trabajos de reurbanización y mejora viaria.",
-              "body": "Barcelona reabre al tráfico la calle Comte d'Urgell entre Francesc Macià y Buenos Aires tras semanas de intervención en la calzada. Esta arteria fundamental del Eixample recupera la circulación rodada y mejora el tránsito de los autobuses urbanos. Los comercios locales celebran la restitución del paso peatonal completo en ambas aceras. La medida alivia la congestión en las calles adyacentes y devuelve el pulso cotidiano a este sector comercial. Conviene recordar que el próximo 25 de diciembre será festivo por Navidad, afectando a la apertura de oficinas bancarias y centros administrativos.",
-              "source": "saudade desk",
-              "source_date": "2026-12-20"
-            },
-            {
-              "n": "03",
-              "headline": "El festival Llum BCN 2027 anuncia instalaciones gratuitas de gran formato.",
-              "lede": "Paula Bonet y SelgasCano protagonizarán las intervenciones lumínicas de la próxima edición.",
-              "body": "El festival Llum BCN 2027 iluminará Barcelona con instalaciones gratuitas de Paula Bonet y SelgasCano en distintos puntos urbanos. La cita artística convertirá de nuevo el espacio público en un laboratorio efímero de luz, arquitectura y diseño contemporáneo. Los creadores seleccionados preparan intervenciones que dialogarán directamente con la geometría de los edificios y plazas de la ciudad. Este acontecimiento cultural consolida a Barcelona como un referente internacional en la experimentación visual nocturna. Mientras tanto, la agenda cultural actual incluye citas musicales como el concierto de Macy Gray en el Paral·lel 62 dentro del Festival Empremtes.",
-              "source": "saudade desk",
-              "source_date": "2026-12-20"
-            }
-          ]
-        },
-        {
-          "city": "Buenos Aires",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Buenos Aires afronta una jornada cálida de 19 a 30°C con tormentas.",
-              "lede": "El pronóstico registra 7.7mm de precipitación y un índice UV muy alto.",
-              "body": "Buenos Aires experimenta hoy una marcada inestabilidad climática con temperaturas que van desde los 19 hasta los 30°C. Se esperan precipitaciones acumuladas de 7.7mm asociadas a tormentas aisladas durante la tarde. El índice UV alcanza el nivel 9, considerado muy alto, por lo que se recomienda precaución extrema ante la exposición solar prolongada. La puesta de sol ocurrirá de forma tardía a las 20:05, prolongando las horas de luz diurna a pesar de la nubosidad. La calidad del aire se mantiene en niveles aceptables con un registro PM2.5 de 6 en las estaciones de medición urbana.",
-              "source": "saudade desk",
-              "source_date": "2026-12-20"
-            },
-            {
-              "n": "02",
-              "headline": "Los mercados navideños al aire libre abren en Parque Patricios y Centenario.",
-              "lede": "Los espacios públicos ofrecen artesanías y productos estacionales con acceso gratuito.",
-              "body": "Llegan los Mercados Navideños a Buenos Aires: Parque Patricios, Centenario y Villa Urquiza al aire libre con entrada gratis y horario nocturno. Estos puntos de encuentro vecinal permiten adquirir piezas de diseño local y productos gastronómicos artesanales en un ambiente distendido. La iluminación nocturna de las plazas acompaña los paseos familiares durante las cálidas noches de diciembre. Los visitantes pueden recorrer los stands al aire libre aprovechando la extensión horaria hasta pasada la medianoche. Se recuerda a los ciudadanos que las oficinas públicas y los bancos cerrarán sus puertas el próximo 25 de diciembre por la festividad de Navidad.",
-              "source": "saudade desk",
-              "source_date": "2026-12-20"
-            },
-            {
-              "n": "03",
-              "headline": "La exposición Bajo el mismo cielo reúne escultura y fotografía.",
-              "lede": "Las salas porteñas acogen una muestra conjunta de pintura e instalaciones recientes.",
-              "body": "Bajo el mismo cielo, Exposición, Escultura, Fotografía, Instalación, Pintura, dic 2026 ofrece un recorrido pausado por las tendencias artísticas actuales. La muestra congrega obras de creadores contemporáneos que exploran la relación entre el paisaje urbano y la materia escultórica. Las salas expositivas proporcionan un refugio fresco y silencioso frente a las tormentas estivales del exterior. Los amantes del arte encuentran en este montaje una propuesta reflexiva antes de la pausa festiva de fin de año. La programación cultural se mantendrá activa hasta los primeros días de enero, coincidiendo con la celebración de Año Nuevo.",
-              "source": "saudade desk",
-              "source_date": "2026-12-20"
             }
           ]
         }

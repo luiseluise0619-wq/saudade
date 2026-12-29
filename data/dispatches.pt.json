@@ -1,95 +1,95 @@
 {
   "edition": "pt",
-  "filed_at": "2026-12-28T06:00:00+09:00",
-  "next_filing": "2026-12-28T21:00:00+00:00",
+  "filed_at": "2026-12-29T06:00:00+09:00",
+  "next_filing": "2026-12-29T21:00:00+00:00",
   "ai_assisted": true,
   "ai_reviewed": true,
   "ai_disclosure": "Grounded in real public data (weather via Open-Meteo, public holidays via Nager.Date) where available, phrased by AI (Gemini) and AI copy-reviewed against the saudade editorial rules. Written for this edition's readers — not translated from English. No human rewrite.",
   "cities": [
     {
-      "city": "Lisboa",
+      "city": "LISBOA",
       "items": [
         {
           "n": "01",
-          "headline": "O céu nublado abriga a cidade entre 11 e 17 graus.",
-          "lede": "A tarde desacelera com o pôr do sol marcado para as 17:22 sob uma atmosfera de moderada qualidade do ar.",
-          "body": "As ruas da capital mantêm o ritmo calmo de final de ano, acompanhadas por uma qualidade do ar moderada com PM2.5 de 17. O câmbio oficial situa-se em 1 USD para 0.94 EUR, facilitando o planeamento das pequenas despesas diárias dos visitantes. Com a proximidade do feriado de Ano Novo em 2027-01-01, os serviços públicos e os bancos preparam encerramentos e horários reduzidos. A agenda cultural sugere visitas tranquilas às exposições patentes na cidade, como Casa Corpo Corpo Casa e o Festival Geração Ciência. É uma semana ideal para deambular sem pressa pelo casario histórico e observar os detalhes urbanos.",
+          "headline": "A qualidade do ar marca-se moderada com PM2.5 a 16.",
+          "lede": "Os céus da capital mantêm uma atmosfera calma no final de dezembro, ideal para percorrer as ruas a pé.",
+          "body": "A qualidade do ar regista hoje níveis moderados na cidade, com a concentração de PM2.5 nos 16. Para quem transaciona moeda estrangeira, a taxa de câmbio fixa-se em 1 USD para 0.94 EUR. A agenda cultural destaca novas exposições e curtas-metragens, como a estreia de Dádiva sobre um imigrante brasileiro inserida em festivais internacionais. Os espaços de cuidados continuados e o festival Geração Ciência complementam o ritmo urbano. Caminhar pela baixa exige apenas o casaco habitual e a atenção redobrada aos horários reduzidos típicos desta altura do ano.",
           "source": "saudade desk",
-          "source_date": "2026-12-28"
+          "source_date": "2026-12-29"
         },
         {
           "n": "02",
-          "headline": "A programação cultural preenche os dias cinzentos com serenidade.",
-          "lede": "As salas e galerias de Lisboa oferecem refúgio aos caminhantes que procuram abrigo contra a moderação do ar e o frio suave.",
-          "body": "A oferta artística deste período inclui propostas diversificadas que enriquecem o quotidiano de quem permanece na cidade. As exposições temporárias continuam acessíveis para públicos atentos que valorizam o silêncio dos espaços museológicos. Longe do bulgúrio estival, o ritmo urbano permite apreciar cada detalhe arquitetónico sem a urgência habitual. O câmbio atual de 1 USD para 0.94 EUR acompanha a estabilidade financeira desta quadra festiva. Enquanto se aguarda a chegada do feriado de Ano Novo em 2027-01-01, os residentes aproveitam a luz difusa das 17:22 para regressar a casa a pé.",
+          "headline": "O Ano Novo aproxima-se e altera os serviços administrativos.",
+          "lede": "As celebrações do feriado de 2027-01-01 fecham bancos e repartições públicas na quinta-feira.",
+          "body": "Com a chegada do feriado do Ano Novo a 2027-01-01, os serviços públicos e as instituições bancárias encerram as portas temporariamente. Os viajantes devem antecipar câmbios, tendo em conta a taxa de 1 USD para 0.94 EUR, e resolver pendências burocráticas com antecedência. A cidade prepara-se para a transição de ano com serenidade, mantendo os transportes a funcionar com ajustes pontuais. As galerias e salas de cinema mantêm programação própria para quem prefere o recolhimento cultural nestes dias frios.",
           "source": "saudade desk",
-          "source_date": "2026-12-28"
+          "source_date": "2026-12-29"
         },
         {
           "n": "03",
-          "headline": "A preparação para a viragem do ano altera subtilmente as rotinas.",
-          "lede": "Os preparativos para o Ano Novo em 2027-01-01 trazem uma quietude particular aos bairros tradicionais e artísticos.",
-          "body": "Com a proximidade do feriado de Ano Novo em 2027-01-01, convém recordar que os serviços administrativos e bancários estarão encerrados. A taxa de câmbio permanece estável em 1 USD para 0.94 EUR, enquanto a cidade regista temperaturas entre 11 e 17°C sob um céu totalmente encoberto. Os espaços de exposição mantêm portas abertas para visitas contemplativas antes das festividades. O ar com PM2.5 de 17 convida a longas caminhadas abrigadas pelos casacos de inverno. Lisboa respira num tom menor, propício à reflexão e ao descanso dos sentidos.",
+          "headline": "As exposições de inverno ocupam os espaços culturais lisboetas.",
+          "lede": "A oferta artística deste fim de semana convida a visitas prolongadas aos museus da cidade.",
+          "body": "As exposições em Lisboa que tem de ver este fim-de-semana preenchem os dias de menor luz com reflexão e estética. Entre os destaques locais figura a exibição de curtas-metragens premiadas e iniciativas ligadas à ciência e à comunidade. Com a qualidade do ar a registar PM2.5 em 16 e o câmbio oficial a 1 USD por 0.94 EUR, a cidade acolhe os visitantes com sobriedade. Os cafés centrais servem bicas quentes enquanto a preparação para o feriado de 2027-01-01 decorre sem sobressaltos nas ruas históricas.",
           "source": "saudade desk",
-          "source_date": "2026-12-28"
+          "source_date": "2026-12-29"
         }
       ]
     },
     {
-      "city": "Porto",
+      "city": "PORTO",
       "items": [
         {
           "n": "01",
-          "headline": "O Porto acolhe o final de dezembro com termómetros entre 7 e 17 graus.",
-          "lede": "O céu cinzento acompanha o anoitecer às 17:13, enquanto o ar regista uma qualidade moderada com PM2.5 de 31.",
-          "body": "A Invicta prepara-se para a transição de ano com a organização do Réveillon 2027 no Parque Harmonia, oferecendo oito horas de programação gratuita. A taxa de câmbio de 1 USD para 0.94 EUR mantém-se estável para transações correntes. Com o feriado de Ano Novo em 2027-01-01 iminente, os serviços públicos e as instituições financeiras ajustam os seus horários e pausas. As propostas culturais, como a galeria Porto Poetic e o Festival de Óscares para recordar, oferecem abrigos estimulantes. A atmosfera ribeirinha ganha uma textura melancólica sob a luz difusa deste final de dezembro.",
+          "headline": "O termómetro desce até 7°C e o sol põe-se às 17:13.",
+          "lede": "A temperatura oscila entre 7 e 17°C sob um céu parcialmente nublado na Invicta.",
+          "body": "O Porto regista hoje uma amplitude térmica de 7 a 17°C, com o pôr do sol a acontecer pontualmente às 17:13. A qualidade do ar apresenta valores moderados, fixando-se as PM2.5 em 22. A taxa de câmbio permanece estável em 1 USD equivalendo a 0.94 EUR. Pela zona da Boavista, uma exposição gratuita num centro comercial atrai quem procura abrigo térmico. Na baixa e nas margens do Douro, o ambiente convida a passeios curtos antes que a noite feche sobre a ponte e o casario granítico.",
           "source": "saudade desk",
-          "source_date": "2026-12-28"
+          "source_date": "2026-12-29"
         },
         {
           "n": "02",
-          "headline": "A cidade norteia os passos dos visitantes por entre galerias e memórias.",
-          "lede": "A oferta cultural do Porto destaca mostras visuais e festivais que celebram a sétima arte em dias frios.",
-          "body": "As iniciativas artísticas locais, incluindo o ciclo Porto Poetic e as sessões de cinema dedicadas a óscares memoráveis, ocupam os espaços cobertos da cidade. Com a temperatura a oscilar entre 7 e 17°C, o vestuário de inverno torna-se indispensável para quem caminha pelas ruas de granito. A qualidade do ar apresenta valores moderados de PM2.5 fixados em 31. O câmbio de 1 USD para 0.94 EUR continua vantajoso para visitantes estrangeiros. À medida que se aproxima o feriado de Ano Novo em 2027-01-01, a cidade reduz o ritmo e convida à contemplação das margens do Douro.",
+          "headline": "A Galeria Porto Poetic expõe a arquitetura da cidade.",
+          "lede": "Os espaços cobertos oferecem abrigo e contemplação artística durante as tardes frias.",
+          "body": "A Galeria de Exposição Porto Poetic - 1 mantém as portas abertas para quem aprecia o cruzamento entre poesia e paisagem urbana. Com temperaturas entre 7 e 17°C e o sol a ocultar-se às 17:13, a luz da tarde ganha tons metálicos sobre o granito. A qualidade do ar marca PM2.5 em 22, exigindo precaução apenas a quem tenha sensibilidade respiratória redobrada. Enquanto o câmbio se mantém a 1 USD para 0.94 EUR, os residentes aproveitam a calmaria anterior às festividades para visitar mostras discretas pela cidade.",
           "source": "saudade desk",
-          "source_date": "2026-12-28"
+          "source_date": "2026-12-29"
         },
         {
           "n": "03",
-          "headline": "O Parque Harmonia prepara-se para receber a festa de Ano Novo.",
-          "lede": "A celebração gratuita do Réveillon 2027 mobiliza a cidade para oito horas de convívio ao ar livre.",
-          "body": "A programação festiva para a última noite do ano destaca-se pela abertura de espaços públicos com o Réveillon 2027 no Parque Harmonia. Os residentes e visitantes devem acautelar os encerramentos associados ao feriado de Ano Novo em 2027-01-01, acautelando burocracias com antecedência. A taxa de câmbio permanece inalterada em 1 USD para 0.94 EUR. O pôr do sol pelas 17:13 assinala o fecho precoce das tardes encobertas, com temperaturas entre 7 e 17°C. O ar fresco com PM2.5 de 31 lembra a necessidade de agasalho nas esplanadas ribeirinhas.",
+          "headline": "O feriado de Ano Novo altera o ritmo da cidade na quinta-feira.",
+          "lede": "A chegada de 2027-01-01 suspende a atividade burocrática habitual.",
+          "body": "O feriado nacional do Ano Novo a 2027-01-01 trará encerramentos generalizados de repartições públicas, bancos e serviços postais no Porto. Com o termómetro a oscilar entre 7 e 17°C e a noite a cair às 17:13, as ruas preparam-se para a virada de ciclo. A taxa de câmbio de 1 USD para 0.94 EUR orienta os viajantes internacionais que finalizam transações antes do fecho bancário. A qualidade do ar com PM2.5 em 22 acompanha a lentidão característica destes dias de transição e repouso na foz do rio.",
           "source": "saudade desk",
-          "source_date": "2026-12-28"
+          "source_date": "2026-12-29"
         }
       ]
     },
     {
-      "city": "Sintra",
+      "city": "SINTRA",
       "items": [
         {
           "n": "01",
-          "headline": "A serra abriga-se sob temperaturas de 10 a 17 graus em dia cinzento.",
-          "lede": "A atmosfera húmida e o pôr do sol às 17:23 convidam a recolhimentos breves nos palácios e jardins.",
-          "body": "Sintra vive dias de transição com a valorização contínua do seu património natural, apoiada por investimentos na rede de espaços verdes locais. A qualidade do ar mantém-se em níveis moderados, registando PM2.5 de 16. O câmbio oficial de 1 USD para 0.94 EUR serve de referência para os viajantes internacionais que percorrem a vila histórica. Com a proximidade do feriado de Ano Novo em 2027-01-01, os serviços públicos e os balcões bancários fecham as portas, recomendando precaução nas gestões de última hora. As exposições de paramentos sacros com assinatura artística oferecem um refúgio sereno e quente.",
+          "headline": "A serra abriga-se sob céus nublados e temperaturas de 9 a 16°C.",
+          "lede": "O ar da montanha permanece limpo, com a qualidade a registar PM2.5 em 12.",
+          "body": "A vila de Sintra amanhece sob um manto cinzento e fechado, com a temperatura a variar entre 9 e 16°C e o sol a desaparecer às 17:24. A qualidade do ar é considerada fair, com as PM2.5 situadas em 12, permitindo caminhadas agradáveis entre a vegetação húmida. A taxa de câmbio mantém-se nos 1 USD para 0.94 EUR. Os investimentos municipais anunciados para a rede de espaços verdes, somando 22,8 milhões de euros, prometem valorizar futuras áreas de lazer no Algueirão, preservando o património natural.",
           "source": "saudade desk",
-          "source_date": "2026-12-28"
+          "source_date": "2026-12-29"
         },
         {
           "n": "02",
-          "headline": "O património sacro expõe-se com subtileza nos recintos sintrenses.",
-          "lede": "As mostras artísticas revelam têxteis e peças históricas que enriquecem o roteiro cultural da vila.",
-          "body": "A exposição de paramentos com assinatura artística constitui um dos pontos altos para quem procura profundidade histórica na serra. Com o termómetro a marcar entre 10 e 17°C, a brisa fria das 17:23 obriga a passos firmes e agasalhados. A taxa de câmbio de 1 USD para 0.94 EUR permanece estável no mercado cambial. A qualidade do ar apresenta PM2.5 de 16, garantindo um ambiente limpo e respirável. Face ao feriado de Ano Novo em 2027-01-01, os comércios locais e repartições ajustam os horários para conceder descanso aos trabalhadores.",
+          "headline": "Os paramentos sacros revelam o detalhe artístico da vila.",
+          "lede": "Uma nova exposição em Sintra expõe têxteis litúrgicos com assinatura artística secular.",
+          "body": "As salas expositivas da vila abrigam uma mostra singular de paramentos com assinatura artística, destacando o trabalho têxtil e a匠ia religiosa do passado. Com o termómetro entre 9 e 16°C e o anoitecer precoce às 17:24, o interior dos edifícios históricos oferece o recolhimento ideal. A qualidade do ar regista PM2.5 em 12, mantendo o ambiente puro. A cotação de 1 USD para 0.94 EUR apoia os visitantes estrangeiros que exploram o comércio local antes das restrições do feriado que se aproxima.",
           "source": "saudade desk",
-          "source_date": "2026-12-28"
+          "source_date": "2026-12-29"
         },
         {
           "n": "03",
-          "headline": "A natureza e o planeamento urbano ocupam o centro das conversas na serra.",
-          "lede": "O desenvolvimento de novos parques verdes e o debate sobre futuros festivais moldam o horizonte de Sintra.",
-          "body": "O município continua focado na expansão dos espaços verdes, contando com verbas destinadas a novos parques no Algueirão. A tranquilidade da vila contrasta com o debate em torno da futura deslocalização de eventos de verão para a Praia Grande. Os visitantes beneficiam de uma qualidade do ar moderada com PM2.5 de 16 e de uma taxa de câmbio de 1 USD para 0.94 EUR. O feriado de Ano Novo em 2027-01-01 trará o encerramentos típico de serviços essenciais e bancários. Com o céu encoberto e máximas de 17°C, a neblina matinal confere à serra a sua habitual aura poética.",
+          "headline": "O descanso oficial de Ano Novo restringe os serviços administrativos.",
+          "lede": "A chegada de 2027-01-01 suspende o expediente nos órgãos estatais e bancários.",
+          "body": "O feriado de Ano Novo a 2027-01-01 impõe o encerramento de repartições públicas, câmaras e instituições financeiras em todo o concelho de Sintra. Sob o céu encoberto de 9 a 16°C e o anoitecer às 17:24, os serviços essenciais mantêm-se em regime de prevenção. A qualidade do ar com PM2.5 em 12 e o câmbio fixo em 1 USD para 0.94 EUR enquadram o cenário de serenidade pré-festiva. A expetativa sobre futuros festivais na Praia Grande e a requalificação verde continuam a ser os temas dominantes nas conversas dos residentes.",
           "source": "saudade desk",
-          "source_date": "2026-12-28"
+          "source_date": "2026-12-29"
         }
       ]
     }
