@@ -1,9 +1,101 @@
 {
   "edition": "es",
-  "updated": "2026-12-29T06:00:00+09:00",
+  "updated": "2026-12-30T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2026-12-30T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "Madrid",
+          "items": [
+            {
+              "n": "01",
+              "headline": "La exposición gratuita de dioramas navideños en Metro de Madrid recibe cerca de 5.000 visitantes.",
+              "lede": "Los espacios subterráneos muestran escenas cuidadas que atraen a residentes y paseantes curiosos.",
+              "body": "La red de transporte madrileña acoge propuestas culturales más allá de los trayectos cotidianos. Cerca de 5.000 personas ya han visitado la tradicional muestra de dioramas instalada por la compañía de metro. El acceso es totalmente gratuito y permite observar minuciosas composiciones artesanales. Es una pausa silenciosa antes de afrontar el trasiego de la superficie en plenas fiestas. Las oficinas bancarias y la administración pública mantendrán sus puertas cerradas los próximos días festivos de Año Nuevo y Reyes.",
+              "source": "saudade desk",
+              "source_date": "2026-12-30"
+            },
+            {
+              "n": "02",
+              "headline": "El fenómeno de La bola negra llega a Madrid con una obra inédita de Federico García Lorca.",
+              "lede": "El centro cultural expone documentos y piezas clave que conectan al autor con las puertas de los premios de cine.",
+              "body": "La agenda cultural de la ciudad destaca por la llegada de una exposición gratuita dedicada a un manuscrito poco conocido del autor granadino. Los visitantes pueden examinar de cerca borradores y correspondencia literaria vinculada a su obra inacabada. La muestra también repasa su posterior influencia en el panorama cinematográfico contemporáneo. El tipo de cambio actual se sitúa en 1 USD por 0.94 EUR, facilitando el acceso a publicaciones especializadas en las librerías del centro. Conviene recordar que el próximo 1 de enero y el 6 de enero son festivos nacionales con cierre comercial generalizado.",
+              "source": "saudade desk",
+              "source_date": "2026-12-30"
+            },
+            {
+              "n": "03",
+              "headline": "Abre en Madrid una exposición gratuita de LEGO con edificios históricos e iconos arquitectónicos.",
+              "lede": "La muestra repasa un siglo de historia urbana a través de piezas de construcción meticulosamente ensambladas.",
+              "body": "La conmemoración del centenario de la histórica exposición El Antiguo Madrid encuentra un eco inusual en esta nueva muestra gratuita. Los bloques de plástico recrean fachadas emblemáticas, monumentos perdidos y calles de la capital de antaño. Familias y observadores pausados recorren las salas para detallar la precisión de cada miniatura arquitectónica. Esta propuesta se suma a las celebraciones del periodo festivo navideño en la ciudad. Las oficinas gubernamentales permanecerán inoperativas durante los festivos de Año Nuevo y el Día de Reyes.",
+              "source": "saudade desk",
+              "source_date": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "city": "Barcelona",
+          "items": [
+            {
+              "n": "01",
+              "headline": "El Festival de la Infància abre en Barcelona con más de 40 actividades lúdicas y un espacio Gaudí.",
+              "lede": "El recinto ferial recibe a las familias en una jornada de cielos cubiertos y temperaturas suaves.",
+              "body": "El termómetro marca hoy entre 9 y 15°C bajo un cielo plenamente overcast que mitiga la luz del atardecer previsto a las 17:30. La calidad del aire se mantiene en niveles moderados, con un registro de PM2.5 de 29. En este contexto otoñal, el Festival de la Infància ha abierto sus puertas este domingo con más de 40 actividades diseñadas para los más pequeños. Entre las propuestas destaca un área temática dedicada a la figura de Antoni Gaudí. El tipo de cambio actual se sitúa en 1 USD por 0.94 EUR para los visitantes extranjeros. Conviene tener presente que las oficinas públicas cerrarán por los festivos oficiales de Año Nuevo y Reyes.",
+              "source": "saudade desk",
+              "source_date": "2026-12-30"
+            },
+            {
+              "n": "02",
+              "headline": "Barcelona estrena una exposición que descubre la cara oculta de Gaudí con documentos inéditos.",
+              "lede": "La muestra integra realidad mixta y maquetas originales para revelar los secretos de su taller.",
+              "body": "Bajo la cobertura de un cielo gris y un termómetro oscilando entre 9 y 15°C, la ciudad ofrece refugio cultural en sus salas de exposición. La calidad del aire registra un índice moderado de PM2.5 en 29, ideal para paseos tranquilos antes de la puesta de sol a las 17:30. Esta nueva muestra reúne documentos inéditos, maquetas de estudio y herramientas de realidad mixta que acercan al público a los métodos constructivos del arquitecto. Paralelamente, el club local debate sobre los límites para proteger la intimidad de sus canteranos en redes sociales. Las oficinas de la administración cerrarán sus puertas los días de fiesta oficial a principios de enero.",
+              "source": "saudade desk",
+              "source_date": "2026-12-30"
+            },
+            {
+              "n": "03",
+              "headline": "Las actividades navideñas y los espacios lúdicos animan los últimos días del año en la ciudad.",
+              "lede": "Los parques y recintos feriales concentran la actividad ciudadana bajo un ambiente apacible y templado.",
+              "body": "El ambiente meteorológico muestra temperaturas estables de 9 a 15°C con una atmósfera densa y overcast. La medición de PM2.5 en 29 indica una calidad del aire moderada en los barrios del Eixample y Gràcia. El anochecer llega puntual a las 17:30, cerrando la jornada de los visitantes que recorren las instalaciones del Festival de la Infància. El intercambio de divisas opera con normalidad a razón de 1 USD por 0.94 EUR. Los servicios de atención ciudadana y los bancos adaptarán sus horarios debido al festivo de Año Nuevo y la posterior jornada de Reyes.",
+              "source": "saudade desk",
+              "source_date": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "city": "Buenos Aires",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Los mercados navideños siguen abiertos en los parques porteños hasta el miércoles para cerrar el año.",
+              "lede": "La tarde deja una ligera llovizna con 0.1 mm de precipitación y temperaturas cálidas.",
+              "body": "El termómetro se mueve entre 17 y 26°C en una jornada marcada por un fugaz paso de agua de 0.1 mm de precipitación en forma de llovizna leve. La calidad del aire se mantiene en niveles justos y favorables, con un registro de PM2.5 de 13. El sol descenderá lentamente en el horizonte porteño marcando el ocaso a las 20:09. En este contexto de transición, los mercados navideños instalados en los espacios verdes de la ciudad continúan recibiendo visitantes hasta el miércoles. Las entidades bancarias y las oficinas públicas suspenderán sus servicios con motivo del feriado de Año Nuevo.",
+              "source": "saudade desk",
+              "source_date": "2026-12-30"
+            },
+            {
+              "n": "02",
+              "headline": "El Autódromo de Buenos Aires ultima detalles sobre su circuito para el futuro regreso de MotoGP y F1.",
+              "lede": "Los trabajos de puesta a punto continúan mientras la ciudad disfruta de una tarde templada.",
+              "body": "La temperatura actual transita entre 17 y 26°C, acompañada por una brisa suave y una leve llovizna que apenas deja 0.1 mm de precipitación acumulada. El índice de PM2.5 se sitúa en 13, reflejando una calidad del aire justa para transitar al aire libre. La puesta de sol está prevista para las 20:09, alargando las horas de luz en los parques urbanos. Mientras los mercados navideños apuran sus últimas jornadas hasta el miércoles, las autoridades municipales planifican la renovación técnica del autódromo para albergar competiciones internacionales. Los servicios administrativos permanecerán cerrados el próximo 1 de enero por el feriado nacional.",
+              "source": "saudade desk",
+              "source_date": "2026-12-30"
+            },
+            {
+              "n": "03",
+              "headline": "La agenda cultural de la Costanera y el ciclo de Cannes reflexionan sobre el cine internacional.",
+              "lede": "El atardecer llega tarde a las 20:09 sobre una ciudad que despide el año con propuestas artísticas.",
+              "body": "Con un registro térmico de 17 a 26°C y una persistente pero imperceptible llovizna de 0.1 mm de precipitación, la tarde porteña invita a la calma. La calidad del aire muestra un valor de PM2.5 de 13, considerado justo para la actividad urbana habitual. El crepúsculo se demorará hasta las 20:09, iluminando las riberas del río y los paseos arbolados. Los ecos del festival cinematográfico francés continúan resonando en las salas locales mediante ciclos especiales de debate. Los mercados navideños en los parques concluirán su actividad este miércoles, dando paso al cierre general de oficinas por el feriado de Año Nuevo.",
+              "source": "saudade desk",
+              "source_date": "2026-12-30"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2026-12-29T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "La celebración de Navidad el 25 de diciembre y la festividad de Año Nuevo el 1 de enero traerán consigo el cierre temporal de las oficinas gubernamentales, bancos y dependencias postales. Los residentes organizan sus trámites pendientes para evitar contratiempos durante estas jornadas de pausa institucional. Los comercios de barrio ajustan también sus persianas para permitir el descanso de sus trabajadores y los reencuentros familiares. Las avenidas principales disminuyen su tráfico habitual, dejando espacio para que los árboles de las veredas proyecten sombras alargadas bajo el cielo despejado tras la tormenta. Es un tiempo de tregua en el hemisferio sur, donde el calor invita a disfrutar de las sobremesas largas y silenciosas al caer la noche.",
               "source": "saudade desk",
               "source_date": "2026-12-22"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-12-21T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "Madrid",
-          "items": [
-            {
-              "n": "01",
-              "headline": "La Línea 10 de Metro reabre entre Cuzco y Nuevos Ministerios.",
-              "lede": "El servicio recupera su normalidad en este tramo clave para el tránsito diario.",
-              "body": "Los trayectos habituales por el norte madrileño vuelven a operar con normalidad tras semanas de obras de mejora. Esta reapertura alivia los tiempos de desplazamiento para quienes cruzan la capital en transporte subterráneo. Las frecuencias se han estabilizado en ambas direcciones durante las horas punta. Conviene recordar que las oficinas públicas cerrarán el 2026-12-25 y el 2027-01-01 por festivo. Las gestiones administrativas deberán planificarse con antelación esta semana.",
-              "source": "saudade desk",
-              "source_date": "2026-12-21"
-            },
-            {
-              "n": "02",
-              "headline": "El Parque Castellana avanza hacia su nueva conexión urbana.",
-              "lede": "Las obras del túnel y las zonas verdes integran Madrid Nuevo Norte.",
-              "body": "El paseo junto al nuevo desarrollo urbanístico muestra ya su perfil definitivo. El soterramiento del tráfico pesado deja espacio para futuros recorridos peatonales y áreas de descanso. Los vecinos observan la transformación de un entorno antes dominado por el asfalto. La tasa de cambio oficial se sitúa este mes en 1 USD = 0.93 EUR para los visitantes extranjeros. El paisaje urbano evoluciona con paciencia en el tramo norte de la ciudad.",
-              "source": "saudade desk",
-              "source_date": "2026-12-21"
-            },
-            {
-              "n": "03",
-              "headline": "La exposición Instante, tan claro recibe visitantes en la capital.",
-              "lede": "La muestra cultural convive con los preparativos navideños en los espacios expositivos.",
-              "body": "Las salas madrileñas acogen propuestas artísticas mientras la ciudad entra en su pausa festiva. El calendario cultural programa eventos destacados de cara al próximo Madrid Design Festival 2027. Los centros de arte ajustan sus horarios ante la llegada de las celebraciones navideñas. El 2026-12-26 se celebra además el Feast of Saint Stephen con cierres parciales en comercios. Se recomienda consultar la apertura de las galerías antes de planear la visita.",
-              "source": "saudade desk",
-              "source_date": "2026-12-21"
-            }
-          ]
-        },
-        {
-          "city": "Barcelona",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Barcelona registra 9 a 15°C y cielos cubiertos este lunes.",
-              "lede": "La tarde avanza hacia una puesta de sol a las 17:24 con aire de calidad justa.",
-              "body": "El ambiente fresco domina las calles bajo una capa persistente de nubes bajas. El índice PM2.5 se sitúa en 2, manteniendo una atmósfera estable pero sin brillo solar. A las 17:24 oscurece por completo sobre el litoral catalán. Las oficinas bancarias y de correos permanecerán cerradas el 2026-12-25 y el 2027-01-01 debido a los festivos de Navidad y Año Nuevo. Conviene tenerlo en cuenta para cualquier trámite urgente durante estos días.",
-              "source": "saudade desk",
-              "source_date": "2026-12-21"
-            },
-            {
-              "n": "02",
-              "headline": "La calle Comte d'Urgell recupera la circulación entre Francesc Macià y Buenos Aires.",
-              "lede": "El tráfico rodado vuelve a fluir por este eje del Eixample tras las obras.",
-              "body": "Los vehículos circulan de nuevo por el tramo renovado de Comte d'Urgell. La reapertura alivia la movilidad transversal entre Francesc Macià y la calle Buenos Aires. Los peatones disponen de aceras más amplias y mejor iluminadas junto a los cruces. La tasa de cambio oficial se mantiene estable en 1 USD = 0.93 EUR en las oficinas financieras. La circulación en la zona recupera paulatinamente su ritmo habitual de fin de año.",
-              "source": "saudade desk",
-              "source_date": "2026-12-21"
-            },
-            {
-              "n": "03",
-              "headline": "Espai Movistar acoge La Bola Negra y la agenda cultural se intensifica.",
-              "lede": "La programación incluye música en vivo y exposiciones en varios puntos de la ciudad.",
-              "body": "El Espai Movistar presenta su nueva propuesta expositiva en un ambiente sosegado. Paral·lel 62 y otros recintos preparan sus escenarios para los conciertos del Festival Empremtes. La música en directo acompaña las jornadas de transición hacia las festividades de Navidad y el Feast of Saint Stephen el 2026-12-26. Las taquillas recuerdan la importancia de adquirir las localidades con antelación. Las calles del Eixample y Gràcia mantienen su actividad cultural sin pausa.",
-              "source": "saudade desk",
-              "source_date": "2026-12-21"
-            }
-          ]
-        },
-        {
-          "city": "Buenos Aires",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Buenos Aires alcanza 24 a 30°C con tormentas y un índice UV 9.",
-              "lede": "El día deja 3.3mm de precipitación antes de una puesta de sol a las 20:06.",
-              "body": "El calor húmedo domina la jornada porteña acompañado de chaparrones ocasionales. Las tormentas intermitentes dejan 3.3mm de lluvia sobre el asfalto caliente. El sol se oculta a las 20:06 en una tarde de cielo cambiante. El índice PM2.5 se sitúa en 13, reflejando una calidad del aire regular. Se recomienda protección solar alta debido al nivel 9 de radiación ultravioleta. Las instituciones públicas cerrarán el 2026-12-25 por Navidad y el 2027-01-01 por Año Nuevo.",
-              "source": "saudade desk",
-              "source_date": "2026-12-21"
-            },
-            {
-              "n": "02",
-              "headline": "La exposición sobre Carlos Gardel recorre la vida y obra del zorzal criollo.",
-              "lede": "Los espacios culturales de la ciudad dedican muestras al patrimonio tanguero.",
-              "body": "Los visitantes descubren archivos inéditos y objetos personales del máximo referente del tango. La muestra sobre Carlos Gardel ofrece un recorrido pausado por la historia musical porteña. Las salas climatizadas protegen del calor exterior y de las tormentas veraniegas. Este ciclo se suma a la exposición Bajo el mismo cielo, abierta en diciembre de 2026 con propuestas de escultura y pintura. Los centros culturales ajustan sus horarios ante la llegada de las fiestas.",
-              "source": "saudade desk",
-              "source_date": "2026-12-21"
-            },
-            {
-              "n": "03",
-              "headline": "Bajo el mismo cielo reúne escultura, fotografía y pintura en las salas.",
-              "lede": "El circuito artístico de diciembre exhibe obras contemporáneas en los centros culturales.",
-              "body": "La muestra colectiva explora diversos lenguajes plásticos en un recorrido íntimo. Instalaciones y piezas pictóricas ocupan los espacios expositivos durante las semanas más cálidas del año. Los residentes aprovechan los días laborables previos al cierre navideño para recorrer las galerías. Las oficinas administrativas permanecerán cerradas los días 2026-12-25 y 2027-01-01. Conviene verificar los horarios particulares de apertura antes de planificar la visita cultural de la semana.",
-              "source": "saudade desk",
-              "source_date": "2026-12-21"
             }
           ]
         }
