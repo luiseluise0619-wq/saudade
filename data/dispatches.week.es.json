@@ -1,9 +1,101 @@
 {
   "edition": "es",
-  "updated": "2026-12-30T06:00:00+09:00",
+  "updated": "2026-12-31T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2026-12-31T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "MADRID",
+          "items": [
+            {
+              "n": "01",
+              "headline": "El termómetro oscila entre 3 y 10°C bajo el cielo cubierto.",
+              "lede": "La calidad del aire se mantiene en niveles justos con 13 de PM2.5.",
+              "body": "El termómetro oscila entre 3 y 10°C bajo el cielo cubierto de este 31 de diciembre de 2026. La calidad del aire se mantiene en niveles justos con 13 de PM2.5, permitiendo caminar con calma por el centro histórico. El tipo de cambio actual se sitúa en 1 USD frente a 0.94 EUR para quienes necesiten realizar operaciones financieras. Conviene recordar que el día de Año Nuevo el 1 de enero de 2027 traerá cierres generalizados en la administración pública, oficinas bancarias y servicios postales. Las calles conservan el pulso pausado propio de estas fechas invernales en la capital.",
+              "source": "saudade desk",
+              "source_date": "2026-12-31"
+            },
+            {
+              "n": "02",
+              "headline": "La exposición de dioramas navideños de Metro recibe a miles de visitantes.",
+              "lede": "Cerca de 5.000 personas han pasado por esta muestra tradicional.",
+              "body": "La exposición de dioramas navideños de Metro recibe a miles de visitantes en estos días previos al cierre del año. Cerca de 5.000 personas han pasado por esta muestra tradicional organizada por la Comunidad de Madrid. El recinto ofrece un resguardo templado frente a la temperatura exterior de 3 a 10°C y el cielo completamente cubierto. Es un plan accesible para quienes buscan una pausa tranquila antes de las celebraciones nocturnas de esta jornada. Los horarios especiales continúan vigentes durante toda la semana para facilitar el acceso a familias y curiosos.",
+              "source": "saudade desk",
+              "source_date": "2026-12-31"
+            },
+            {
+              "n": "03",
+              "headline": "El Teatro Español acoge la muestra del Siglo de Oro.",
+              "lede": "La agenda cultural suma además exposiciones gratuitas sobre Federico García Lorca.",
+              "body": "El Teatro Español acoge la muestra del Siglo de Oro dentro de la programación cultural de la temporada invernal. La agenda cultural suma además exposiciones gratuitas sobre Federico García Lorca y el fenómeno cinematográfico de La bola negra. Estas propuestas coinciden con el periodo festivo que culminará con la celebración de Año Nuevo el 1 de enero de 2027 y el posterior Día de Reyes el 6 de enero de 2027. Con un valor de 1 USD por 0.94 EUR, los visitantes extranjeros encuentran un mercado estable para sus consumos culturales. El ambiente en las salas invita a la contemplación reposada de las obras.",
+              "source": "saudade desk",
+              "source_date": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "city": "BARCELONA",
+          "items": [
+            {
+              "n": "01",
+              "headline": "El cielo permanece cubierto con temperaturas de 9 a 14°C.",
+              "lede": "La calidad del aire registra 24 de PM2.5 en una jornada estable.",
+              "body": "El cielo permanece cubierto con temperaturas de 9 a 14°C en este tramo final de diciembre. La calidad del aire registra 24 de PM2.5 en una jornada estable y sin precipitaciones destacables. El tipo de cambio oficial se mantiene en 1 USD por 0.94 EUR para las transacciones cotidianas. Se recuerda a los residentes que la festividad de Año Nuevo el 1 de enero de 2027 implicará el cierre de oficinas gubernamentales y entidades bancarias. Las calles del Eixample y Ciutat Vella mantienen una quietud matinal muy propicia para la caminata sin prisas.",
+              "source": "saudade desk",
+              "source_date": "2026-12-31"
+            },
+            {
+              "n": "02",
+              "headline": "El Ayuntamiento incorpora nuevas viviendas al parque público.",
+              "lede": "Se han sumado 36 pisos distribuidos en siete distritos de la ciudad.",
+              "body": "El Ayuntamiento de Barcelona incorpora nuevas viviendas al parque público para consolidar la red residencial local. Se han sumado 36 pisos distribuidos en siete distritos de la ciudad tras las adquisiciones recientes completadas por el consistorio. Esta medida busca dar respuesta habitacional a largo plazo sin alterar el tejido urbano existente. Los espacios públicos cercanos a estas fincas conservan su rutina habitual bajo el cielo encapotado de la temporada. Los servicios municipales operarán con normalidad hasta la llegada oficial de la festividad de Año Nuevo.",
+              "source": "saudade desk",
+              "source_date": "2026-12-31"
+            },
+            {
+              "n": "03",
+              "headline": "Los paseos marítimos invitan a observar el mar bajo nubes densas.",
+              "lede": "El atardecer se anticipa a las 17:31 marcando el inicio de la noche.",
+              "body": "Los paseos marítimos invitan a observar el mar bajo nubes densas y un termómetro que oscila entre 9 y 14°C. El atardecer se anticipa a las 17:31 marcando el inicio temprano de la noche en todo el litoral catalán. Con vistas al Día de Reyes el 6 de enero de 2027, los comercios locales ajustan sus horarios de apertura de forma gradual. La tasa de conversión de 1 USD a 0.94 EUR permanece invariable en los cajeros y oficinas de cambio del centro. Es un momento excelente para recorrer los parques urbanos antes de que comiencen las festividades oficiales del calendario.",
+              "source": "saudade desk",
+              "source_date": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "city": "BUENOS AIRES",
+          "items": [
+            {
+              "n": "01",
+              "headline": "El cielo despejado acompaña una jornada cálida de 13 a 24°C.",
+              "lede": "El índice UV alcanza un nivel muy alto de 9 en las horas centrales.",
+              "body": "El cielo despejado acompaña una jornada cálida de 13 a 24°C en este cierre de año austral. El índice UV alcanza un nivel muy alto de 9 en las horas centrales, haciendo imprescindible el uso de protección solar. La calidad del aire se sitúa en 7 de PM2.5, ofreciendo una atmósfera sumamente limpia para la observación urbana. Conviene tener presente que la llegada de Año Nuevo el 1 de enero de 2027 suspenderá temporalmente la atención en dependencias oficiales y bancarias. La ciudad adopta el ritmo pausado de las vacaciones estivales.",
+              "source": "saudade desk",
+              "source_date": "2026-12-31"
+            },
+            {
+              "n": "02",
+              "headline": "Los mercados navideños continúan abiertos en los parques tradicionales.",
+              "lede": "Estas ferias artesanales funcionan hasta el miércoles para las compras de última hora.",
+              "body": "Los mercados navideños continúan abiertos en los parques tradicionales de la ciudad para despedir el mes. Estas ferias artesanales funcionan hasta el miércoles para las compras de última hora y el encuentro vecinal. Los visitantes disfrutan de la tarde soleada con una temperatura máxima estimada en 24°C bajo un cielo completamente despejado. La puesta de sol está prevista para las 20:09, alargando las horas de luz propicias para pasear al aire libre. Los espacios verdes del corredor norte registran una afluencia moderada y tranquila.",
+              "source": "saudade desk",
+              "source_date": "2026-12-31"
+            },
+            {
+              "n": "03",
+              "headline": "El Autódromo proyecta su nueva configuración para futuros eventos.",
+              "lede": "Las obras avanzan con vistas a albergar competiciones internacionales de motor.",
+              "body": "El Autódromo de Buenos Aires proyecta su nueva configuración para futuros eventos automovilísticos de gran escala. Las obras avanzan con vistas a albergar competiciones internacionales en el circuito reformado durante las próximas temporadas. Mientras tanto, las inmediaciones del predio disfrutan de la tranquilidad estival y de una excelente visibilidad atmosférica con 7 de PM2.5. La cercanía del feriado del 1 de enero de 2027 reduce el tráfico vehicular en las principales arterias de acceso. Los residentes aprovechan la tregua urbana para descansar en plazas y bulevares arbolados.",
+              "source": "saudade desk",
+              "source_date": "2026-12-31"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2026-12-30T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "Mientras las crónicas urbanas de ultramar registran la reapertura al tráfico de la calle Comte d'Urgell entre Francesc Macià y Buenos Aires, la atención local en territorio porteño se desplaza hacia las nuevas tendencias de diseño habitacional, ejemplificadas en proyectos recientes como los de la Casa Planalto en Parque Leloir y Villa Udaondo. Estas intervenciones arquitectónicas dialogan con el entorno verde en jornadas de 22°C a 28°C, atravesadas por 23.3mm de lluvias y tormentas intermitentes. La atmósfera urbana presenta un índice de calidad del aire moderate con PM2.5 de 19. Las horas vespertinas permiten disfrutar del aire libre hasta la puesta de sol a las 20:07, siempre atentos a la evolución del tiempo. Conviene tener presente que las oficinas de gobierno y los bancos permanecerán cerrados los días 25 de diciembre y 1 de enero debido a las festividades oficiales.",
               "source": "saudade desk",
               "source_date": "2026-12-23"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-12-22T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "Madrid",
-          "items": [
-            {
-              "n": "01",
-              "headline": "La llovizna ligera acompaña los doce grados de máxima en las calles.",
-              "lede": "El ambiente fresco marca los paseos vespertinos mientras la ciudad se prepara para las fechas navideñas.",
-              "body": "La jornada se presenta con una temperatura que oscila entre los 7 y los 12°C, acompañada de una llovizna ligera que moja las aceras de granito. Con el termómetro estable y una calidad del aire excelente de 5 en PM2.5, el atardecer se adelanta a las 17:52, dejando paso a la iluminación festiva. Los bancos y oficinas gubernamentales mantendrán sus puertas abiertas con normalidad hasta la llegada de Navidad el 25 de diciembre y San Esteban el 26 de diciembre. El tipo de cambio actual se sitúa en 1 USD frente a 0.93 EUR, facilitando el intercambio comercial cotidiano. Las calles invitan a caminar despacio, abrigados con gabardinas y bufandas, observando el compás pausado de los transeúntes bajo el cielo gris.",
-              "source": "saudade desk",
-              "source_date": "2026-12-22"
-            },
-            {
-              "n": "02",
-              "headline": "El parque de Navidad despliega su gran noria y la ballena de hielo.",
-              "lede": "Los espacios públicos del centro ofrecen instalaciones efímeras dedicadas al encuentro invernal.",
-              "body": "El espacio urbano recupera su vocación de paseo familiar con la apertura del gran parque de Navidad, donde destaca una impresionante ballena de hielo de 16 metros y una noria gigante. Las familias madrileñas transitan por estos recintos aprovechando la tregua de la llovizna y el buen índice de calidad del aire. Es un buen momento para planificar visitas culturales de interior, como la exposición dedicada a Chema Madoz organizada por la Comunidad de Madrid. Del mismo modo, el festival Madrid Teatro de Grado prepara más de 1.300 plazas gratuitas para difundir la música del Barroco en diversos recintos históricos. Estas actividades enriquecen la agenda local sin alterar la calma característica de las semanas de invierno, ofreciendo refugio estético y sonoro frente a la humedad exterior de diciembre.",
-              "source": "saudade desk",
-              "source_date": "2026-12-22"
-            },
-            {
-              "n": "03",
-              "headline": "Los servicios públicos recuerdan los cierres oficiales por las festividades.",
-              "lede": "La proximidad de las jornadas festivas exige atención a los horarios comerciales y administrativos.",
-              "body": "Ante la inminencia del día de Navidad el 25 de diciembre y la festividad de San Esteban el 26 de diciembre, conviene recordar que la administración pública, las oficinas postales y las entidades bancarias suspenderán su atención presencial. Del mismo modo, el inicio del año nuevo el 1 de enero modificará temporalmente el ritmo habitual de la ciudad. Los comercios minoristas ajustan sus persianas y horarios para dar descanso a sus plantillas durante estas fechas tan señaladas. Los viajeros que necesiten realizar gestiones financieras o administrativas deben anticiparlas antes de que comiencen los festivos. La ciudad adopta entonces un silencio particular, con las persianas bajadas y las plazas principales casi vacías, permitiendo escuchar el murmullo constante de la fuente y el paso del agua sobre el pavimento húmedo.",
-              "source": "saudade desk",
-              "source_date": "2026-12-22"
-            }
-          ]
-        },
-        {
-          "city": "Barcelona",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Catorce grados de máxima y lluvia ligera en el frente marítimo.",
-              "lede": "El litoral barcelonés recibe la semana con temperaturas suaves y una precipitación casi imperceptible.",
-              "body": "La franja costera registra valores entre los 9 y los 14°C, acompañados por una mínima precipitación de 0.4mm que apenas moja los adoquines. La puesta de sol ocurre puntual a las 17:25, dejando una claridad matizada sobre las fachadas del Eixample. La calidad del aire se mantiene en un nivel muy favorable con 3 en PM2.5, ideal para caminar sin prisa. Las transacciones se realizan con normalidad bajo el tipo de cambio de 1 USD por 0.93 EUR. Las oficinas de la administración y los bancos operan con sus horarios habituales antes de las pausas marcadas por Navidad el 25 de diciembre y San Esteban el 26 de diciembre. Los residentes aprovechan la tarde para pasear por las aceras limpias por el agua reciente, disfrutando de la quietud que precede a los encuentros familiares.",
-              "source": "saudade desk",
-              "source_date": "2026-12-22"
-            },
-            {
-              "n": "02",
-              "headline": "La calle Comte d'Urgell reabre al tráfico tras los trabajos recientes.",
-              "lede": "La movilidad urbana recupera sus ejes tradicionales entre Francesc Macià y Buenos Aires.",
-              "body": "La circulación rodada y peatonal ha quedado restablecida en el tramo de la calle Comte d'Urgell comprendido entre la plaza de Francesc Macià y la calle Buenos Aires. Esta apertura alivia los desplazamientos cotidianos en una zona de intensa actividad comercial y residencial. Paralelamente, la oferta cultural ofrece alternativas singulares, como la exposición colectiva de arte y venta que reúne escultura y pintura durante diciembre de 2026. Los más jóvenes también encuentran espacios de ocio innovador, como las experiencias de realidad virtual destinadas a acercar los deportes de montaña a los niños. Por la noche, la programación musical del Festival Empremtes en Paral·lel 62, que incluye actuaciones como la de Macy Gray, atrae a los aficionados al sonido en directo. La ciudad equilibra así la rutina urbana con propuestas culturales de calidad.",
-              "source": "saudade desk",
-              "source_date": "2026-12-22"
-            },
-            {
-              "n": "03",
-              "headline": "Los calendarios locales marcan los días festivos de Navidad y Año Nuevo.",
-              "lede": "El comercio y la administración ajustan sus calendarios ante los próximos días de descanso.",
-              "body": "Con la festividad de Navidad el 25 de diciembre y el día de San Esteban el 26 de diciembre muy cerca, los servicios municipales y bancarios recuerdan la interrupción temporal de sus actividades. El mismo esquema de cierre se repetirá con la llegada de Año Nuevo el 1 de enero de 2027. Los mercados de abastos y las tiendas de barrio adaptan sus horarios para facilitar las compras de última hora a los vecinos. Los ciudadanos aprovechan estos días previos para caminar por los parques y plazas, disfrutando de la atmósfera pausada que caracteriza a la capital catalana en estas fechas. Las calles principales muestran una iluminación discreta que acompaña el descenso de la temperatura nocturna, invitando al sosiego y al encuentro pausado en los cafés tradicionales.",
-              "source": "saudade desk",
-              "source_date": "2026-12-22"
-            }
-          ]
-        },
-        {
-          "city": "Buenos Aires",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Tormentas con granizo y veintiocho grados marcan la tarde porteña.",
-              "lede": "El calor estival se ve interrumpido por un episodio de precipitaciones intensas en la capital.",
-              "body": "El termómetro se mueve entre los 21 y los 28°C en una jornada marcada por la inestabilidad atmosférica y una precipitación acumulada de 23.2mm en forma de tormentas con presencia de granizo. La calidad del aire se sitúa en un nivel moderado con 19 en PM2.5 debido a la humedad y la nubosidad persistente. El sol se oculta tardíamente a las 20:06, prolongando las horas de luz tras el paso del temporal. Los servicios bancarios y administrativos operan con normalidad en vistas al día de Navidad el 25 de diciembre y la llegada de Año Nuevo el 1 de enero. El ambiente húmedo tras la lluvia transforma el paisaje urbano, reflejando las luces de los faroles sobre el asfalto caliente mientras los vecinos buscan refugio en los cafés.",
-              "source": "saudade desk",
-              "source_date": "2026-12-22"
-            },
-            {
-              "n": "02",
-              "headline": "La exposición sobre Carlos Gardel ofrece un refugio cultural al resguardo.",
-              "lede": "Los espacios expositivos de la ciudad invitan a recorrer la memoria musical del tango.",
-              "body": "Frente a las altas temperaturas y las lluvias veraniegas, la muestra dedicada a la vida y obra de Carlos Gardel se consolida como una alternativa excelente para la tarde. Este recorrido por la historia del zorzal criollo permite conocer documentos y objetos personales en un entorno climatizado y tranquilo. Asimismo, el ámbito audiovisual celebra el éxito internacional de la muestra Mafalda Inmersiva, seleccionada para participar en el prestigioso Festival de Cannes. Estas propuestas culturales enriquecen la oferta porteña sin alterar el compás pausado de la temporada estival. Los visitantes pueden recorrer las salas con calma, disfrutando de la brisa fresca de los aires acondicionados mientras fuera la ciudad recupera su ritmo habitual tras la tormenta.",
-              "source": "saudade desk",
-              "source_date": "2026-12-22"
-            },
-            {
-              "n": "03",
-              "headline": "El descanso oficial por Navidad y Año Nuevo modifica los servicios.",
-              "lede": "Las oficinas públicas y entidades financieras suspenden su atención en las fechas clave.",
-              "body": "La celebración de Navidad el 25 de diciembre y la festividad de Año Nuevo el 1 de enero traerán consigo el cierre temporal de las oficinas gubernamentales, bancos y dependencias postales. Los residentes organizan sus trámites pendientes para evitar contratiempos durante estas jornadas de pausa institucional. Los comercios de barrio ajustan también sus persianas para permitir el descanso de sus trabajadores y los reencuentros familiares. Las avenidas principales disminuyen su tráfico habitual, dejando espacio para que los árboles de las veredas proyecten sombras alargadas bajo el cielo despejado tras la tormenta. Es un tiempo de tregua en el hemisferio sur, donde el calor invita a disfrutar de las sobremesas largas y silenciosas al caer la noche.",
-              "source": "saudade desk",
-              "source_date": "2026-12-22"
             }
           ]
         }
