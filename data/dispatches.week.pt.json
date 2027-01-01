@@ -1,9 +1,101 @@
 {
   "edition": "pt",
-  "updated": "2026-12-31T06:00:00+09:00",
+  "updated": "2027-01-01T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2027-01-01T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "LISBOA",
+          "items": [
+            {
+              "n": "01",
+              "headline": "O Ano Novo silencia as ruas da capital com fechos gerais.",
+              "lede": "Os serviços públicos e os bancos pausam no dia 1 de janeiro de 2027. A cidade respira com ar de qualidade justa.",
+              "body": "Neste primeiro dia de 2027, Lisboa celebra o Ano Novo com o encerramento habitual dos serviços públicos, repartições e instituições bancárias. A qualidade do ar regista níveis justos, com o particulado PM2.5 fixado em 15. Quem caminha pelas zonas ribeirinhas nota a calmaria típica de um feriado nacional em que a urbe abranda o passo. Para quem chega de fora, a taxa de câmbio opera a 1 USD para 0.94 EUR, mantendo a estabilidade financeira nas trocas comerciais do dia a dia. É um momento propício para cruzar praças históricas sem pressa, observando a pedra calcária molhada pela maresia matinal. Os residentes aproveitam a pausa para passeios longos junto ao Tejo, longe da agitação habitual dos dias úteis.",
+              "source": "saudade desk",
+              "source_date": "2027-01-01"
+            },
+            {
+              "n": "02",
+              "headline": "O Campo das Cebolas recorda o recente festival vinícola.",
+              "lede": "A praça ribeirinha guarda a memória dos brindes à região de Lisboa. Os visitantes encontram um espaço amplo e limpo.",
+              "body": "O Campo das Cebolas mantém a serenidade após ter acolhido o Festival de Vinhos da Região de Lisboa. A praça oferece agora um piso limpo e desimpedido para quem percorre a frente ribeirinha a pé. As esplanadas locais começam o ano a servir cafés mornos aos raros transeuntes que desafiam o vento do rio. A atmosfera evoca os dias em que produtores locais partilharam provas e saberes na mesma praça. Hoje, o silêncio reina onde antes ecoavam copos e conversas sobre colheitas antigas. É um ponto de paragem essencial para observar a transição entre a zona monumental e o porto comercial, num ritmo pausado que convida à contemplação solitária.",
+              "source": "saudade desk",
+              "source_date": "2027-01-01"
+            },
+            {
+              "n": "03",
+              "headline": "Monsanto revela a gestão silenciosa do seu pulmão verde.",
+              "lede": "A floresta urbana protege a biodiversidade lisboeta com manutenção rigorosa. Os trilhos permanecem abertos aos caminhantes.",
+              "body": "Nos bastidores de Monsanto, a gestão diária continua a preservar o maior pulmão verde de Lisboa. Os técnicos florestais garantem a manutenção dos caminhos e a vigilância contra incêndios, mesmo nos dias festivos. Este recanto natural oferece aos habitantes um refúgio de tranquilidade a poucos minutos do centro urbano. A qualidade do ar na região beneficia diretamente desta massa arbórea contínua. Caminhar por Monsanto no primeiro dia do ano significa ouvir o sussurro do vento entre os pinheiros e eucaliptos. É um espaço de silêncio e observação atenta, onde a cidade parece distante apesar de estar logo ali ao lado.",
+              "source": "saudade desk",
+              "source_date": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "city": "PORTO",
+          "items": [
+            {
+              "n": "01",
+              "headline": "A chuva fina marca o primeiro dia do ano na Invicta.",
+              "lede": "Os termómetros marcam entre 8 e 14°C sob aguaceiros persistentes. O pôr do sol ocorre cedo, pelas 17:16.",
+              "body": "O Porto acorda sob aguaceiros mihudos que totalizam cerca de 3.5mm de precipitação neste dia 1 de janeiro de 2027. Os termómetros oscilam suavemente entre os 8 e os 14°C, exigindo agasalhos impermeáveis a quem decide caminhar pela ribeira. A qualidade do ar apresenta-se moderada, com o índice PM2.5 a registar 23 unidades devido à humidade acumulada. Os serviços públicos e bancos encontram-se encerrados devido ao feriado de Ano Novo. A taxa de câmbio permanece fixada em 1 USD para 0.94 EUR, tal como no resto do país. À medida que a tarde avança, a noite cai rapidamente, com o sol a desaparecer no horizonte atlântico exatamente às 17:16, tingindo as pontes de cinzento metálico.",
+              "source": "saudade desk",
+              "source_date": "2027-01-01"
+            },
+            {
+              "n": "02",
+              "headline": "Porto de Mós estende a sua mostra de arte até janeiro.",
+              "lede": "A exposição 'Da terra à arte' permanece patente para os apreciadores locais. As portas abrem com menor afluência.",
+              "body": "Embora o dia de Ano Novo imponha o fecho de repartições e comércio tradicional, a cultura mantém pontes com o público através de iniciativas prolongadas. A exposição 'Da terra à arte', em Porto de Mós, continua patente até 31 de janeiro, atraindo visitantes curiosos pelas matérias-primas locais. É uma oportunidade para observar o trabalho de artesãos que transformam a pedra e o barro em peças de contemplação. A curadoria aposta na simplicidade das formas e na ligação profunda com a geografia da região centro. Os viajantes que cruzam o distrito encontram nestas salas aquecidas um abrigo perfeito contra a instabilidade climática do inverno. O silêncio das galerias contrasta com o barulho da chuva lá fora.",
+              "source": "saudade desk",
+              "source_date": "2027-01-01"
+            },
+            {
+              "n": "03",
+              "headline": "As margens do Douro guardam a calmaria do feriado.",
+              "lede": "Os barcos rabelos repousam alinhados nas águas cinzentas do rio. A circulação pedestre faz-se sem pressas.",
+              "body": "As margens do Douro refletem o repouso absoluto imposto pelo primeiro dia de janeiro. Os barcos rabelos balançam levemente ao ritmo da corrente, ancorados junto às caves de Gaia e à Ribeira do Porto. A atmosfera húmida e fria afasta as multidões, deixando o granito histórico livre para os residentes locais. As esplanadas estão vazias, mas os cafés centrais mantêm as portas abertas para servir um cimbalino bem quente. Este é o momento ideal para observar os detalhes arquitetónicos que a pressa diária costuma ocultar. A cidade respira devagar, num compasso de espera que antecede o retomar da rotina laboral nos dias seguintes.",
+              "source": "saudade desk",
+              "source_date": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "city": "SINTRA",
+          "items": [
+            {
+              "n": "01",
+              "headline": "O céu nublado envolve a serra em tons de cinzento.",
+              "lede": "A temperatura oscila entre 10 e 14°C sob nevoeiro matinal. O ar limpo regista 6 em PM2.5.",
+              "body": "Sintra amanhece sob um manto cerrado de nuvens neste dia 1 de janeiro de 2027, celebrando o Ano Novo com o encerramento geral de serviços e repartições. A temperatura na vila varia de 10 a 14°C, mantendo uma amenidade térmica típica das encostas atlânticas. A qualidade do ar é excelente, com o índice PM2.5 a marcar uns limpos 6, beneficiando da densa vegetação circundante. A taxa de câmbio opera a 1 USD para 0.94 EUR para os visitantes estrangeiros que procuram alojamento local. A noite antecipa-se com o ocaso fixado para as 17:26, altura em que a neblina começa a descer pelos pinheirais. É um dia de silêncio profundo nas ruas calcetadas, longe do buliço turístico do verão.",
+              "source": "saudade desk",
+              "source_date": "2027-01-01"
+            },
+            {
+              "n": "02",
+              "headline": "A rede de espaços verdes ganha impulso financeiro.",
+              "lede": "O município investe em novos parques para preservar a paisagem natural. O Algueirão acolherá uma nova zona verde.",
+              "body": "O município de Sintra avançou recentemente com a aprovação de uma verba expressiva de 22,8 milhões de euros destinada à rede de espaços verdes. Este plano ambicioso contempla a criação de um novo parque na zona do Algueirão, reforçando o compromisso com a qualidade de vida local. Os residentes observam com agrado estas intervenções que valorizam o património natural e oferecem novas áreas de lazer familiar. A gestão urbanística prioriza a sustentabilidade e a preservação dos corredores ecológicos que ligam a serra às zonas urbanas periféricas. Para quem caminha pela região, estes investimentos traduzem-se em trilhos mais limpos, sinalizados e integrados na paisagem protegida. É a natureza a ditar o futuro da vila.",
+              "source": "saudade desk",
+              "source_date": "2027-01-01"
+            },
+            {
+              "n": "03",
+              "headline": "A Praia Grande prepara terrenos para futuros festivais.",
+              "lede": "O antigo parque de campismo cede espaço a dinâmicas culturais. O Summer Fest ruma a Sintra nas próximas edições.",
+              "body": "A autarquia aprovou a cedência dos terrenos do antigo parque de campismo da Praia Grande para a realização do Summer Fest. O festival, nascido na Ericeira, encontra assim na costa sintrense uma nova morada para as suas próximas edições. Embora o inverno imponha um cenário de mar agitado e praias desertas, a preparação logística já mexe com os planos locais. Os moradores discutem com serenidade a chegada de novos eventos musicais a uma zona conhecida pela sua geologia imponente. É mais um passo na transformação cultural do litoral, unindo a força do oceano Atlântico à energia dos festivais de verão. Por agora, a arriba repousa intocada sob o nevoeiro de janeiro.",
+              "source": "saudade desk",
+              "source_date": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2026-12-31T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "Enquanto o debate cívico local discute o futuro alinhamento de eventos estivais na Praia Grande, a vila de Sintra mantém a sua aura de recolhimento e silêncio ancestral. A qualidade do ar permanece excelente com PM2.5 a 15, e a temperatura oscila suavemente entre os 9°C e os 16°C durante o dia. O sol despede-se mais cedo, alcançando o horizonte às 17:22 e cobrindo os trilhos da serra com uma penumbra melancólica. A taxa de câmbio de 1 USD para 0.94 EUR apoia os visitantes que optam por estada prolongada nesta zona de transição paisagística. Com a proximidade das celebrações de Ano Novo, os espaços públicos e os trilhos florestais convidam a passeios ponderados e livres de pressas.",
               "source": "saudade desk",
               "source_date": "2026-12-26"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-12-25T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "Lisboa",
-          "items": [
-            {
-              "n": "01",
-              "headline": "O Natal silencia a cidade com céu limpo.",
-              "lede": "Os termoscópios marcam 9 a 16°C sob uma claridade tersa que convida a longas caminhadas.",
-              "body": "Neste 25 de Dezembro de 2026, a capital respira num ritmo desacelerado, próprio do dia de Natal. O ar apresenta qualidade justa, com PM2.5 a 10, mantendo a atmosfera límpida até ao pôr do sol previsto para as 17:20. Para quem efectua transacções financeiras, o câmbio oficial fixa-se em 1 USD para 0.94 EUR. A circulação do Metro normalizou após o encerramento antecipado da véspera, reabrindo portas às 08:00 de hoje para servir os escassos passageiros que deambulam pelas ruas desertas. É um dia excelente para visitar espaços culturais como a exposição dedicada à obra de Gérard Castello-Lopes, que permanece acessível aos observadores atentos. A cidade descansa sob o feriado nacional, preparando-se para a Primeira Oitava que se avizinha no calendário.",
-              "source": "saudade desk",
-              "source_date": "2026-12-25"
-            },
-            {
-              "n": "02",
-              "headline": "A rede subterrânea ajusta os horários festivos.",
-              "lede": "O Metropolitano retomou o serviço matinal após a pausa da noite de Natal.",
-              "body": "Depois de recolher as composições às 22:00 da véspera, o Metro de Lisboa retomou a normalidade operacional às 08:00 deste feriado de 25 de Dezembro. Esta pausa nocturna permitiu o repouso das equipas e o reajuste das frequências para um dia em que a procura desce drasticamente. Com uma temperatura exterior a oscilar entre 9 e 16°C e ausência de precipitação, o ambiente à superficie atrai os transeuntes para os miradouros. A taxa de câmbio de 1 USD para 0.94 EUR mantém-se estável nos postos autorizados. Os serviços administrativos e repartições públicas permanecem encerrados devido ao feriado nacional do Natal, prolongando o silêncio institucional até ao final da semana. Os viajantes encontram uma cidade sem pressas, ideal para cruzar as praças históricas a pé.",
-              "source": "saudade desk",
-              "source_date": "2026-12-25"
-            },
-            {
-              "n": "03",
-              "headline": "A luz de Dezembro ilumina os museus da capital.",
-              "lede": "As galerias abrem as portas aos curiosos que procuram abrigo na quietude artística.",
-              "body": "A exposição com a obra de Gérard Castello-Lopes constitui um refúgio sereno neste dia feriado de Natal. Com a qualidade do ar classificada como justa, registando PM2.5 de 10, o dia convida a contemplar o património visual da cidade sem o buliço habitual. O sol despede-se cedo, pelas 17:20, deixando a temperatura a descer gradualmente desde os 16°C máximos até aos 9°C da madrugada. As conversões financeiras continuam a reger-se pelo câmbio de 1 USD para 0.94 EUR. Os residentes aproveitam a calmaria para redescobrir recintos culturais que mantêm portas abertas, enquanto o comércio local cumpre o repouso obrigatório do feriado. É o momento exacto para observar os detalhes urbanos que escapam no quotidiano apressado das grandes jornadas.",
-              "source": "saudade desk",
-              "source_date": "2026-12-25"
-            }
-          ]
-        },
-        {
-          "city": "Porto",
-          "items": [
-            {
-              "n": "01",
-              "headline": "A Invicta celebra o Natal sob céus limpos.",
-              "lede": "Os termómetros alcançam os 17°C máximos num dia de repouso absoluto.",
-              "body": "Neste 25 de Dezembro de 2026, o Porto acolhe o Natal com uma atmosfera clara e temperaturas entre 7 e 17°C. A qualidade do ar apresenta níveis moderados, com PM2.5 situados em 27, enquanto o sol declina no horizonte até ao pôr do sol das 17:11. No plano económico, o câmbio oficial permanece inalterado em 1 USD para 0.94 EUR. O feriado nacional paralisa os serviços governamentais e os bancos, redireccionando os olhares para o património e a natureza envolvente. Recentemente noticiou-se o plantio de 2.960 novos sobreiros no Parque das Serras do Porto, reforçando o fôlego verde da região para o futuro. Os espaços culturais como o Museu Nacional Soares dos Reis mantêm-se como referências para quem procura a herança romântica e o evocativo cenário setecentista da cidade.",
-              "source": "saudade desk",
-              "source_date": "2026-12-25"
-            },
-            {
-              "n": "02",
-              "headline": "O Museu Soares dos Reis evoca o século XIX.",
-              "lede": "As salas do museu propõem uma viagem pictórica pela história portuense.",
-              "body": "Numa altura em que a cidade descansa no feriado de Natal, o Museu Nacional Soares dos Reis surge como o destino ideal para o observador solitário. A programação homenageia Visconti num cenário que recria o Porto oitocentista, estabelecendo diálogo com a paisagem urbana exterior. Lá fora, o ar moderado com PM2.5 de 27 acompanha a amplitude térmica de 7 a 17°C sob um céu limpo. A luz natural desvanece-se pontualmente às 17:11, marcando o fim de tarde. Para visitantes estrangeiros, a conversão monetária pratica-se ao câmbio de 1 USD para 0.94 EUR. Enquanto se aguardam os grandes eventos futuros, como a confirmação de artistas para o Douro & Porto Wine Festival, o presente restringe-se ao silêncio respeitoso desta quadra festiva que antecede a Primeira Oitava.",
-              "source": "saudade desk",
-              "source_date": "2026-12-25"
-            },
-            {
-              "n": "03",
-              "headline": "A floresta da serra ganha novo fôlego verde.",
-              "lede": "O Parque das Serras do Porto prepara o terreno para milhares de novas árvores.",
-              "body": "O ciclo natural da região norte continua a sua renovação silenciosa com a integração de 2.960 novos sobreiros no Parque das Serras do Porto. Este esforço de reflorestação contrasta com a paragem festiva da cidade neste 25 de Dezembro. Com o termómetro a oscilar entre 7 e 17°C e o ar em patamares moderados de PM2.5 a 27, o ambiente convidera a passeios periféricos longe do centro urbano. A noite cai cedo, fixando o ocaso pelas 17:11. Os visitantes estrangeiros continuam a gerir as despesas com base no câmbio de 1 USD para 0.94 EUR. O comércio e os serviços fecham as portas devido ao feriado de Natal, permitindo que a natureza recupere o protagonismo absoluto na paisagem nortenha.",
-              "source": "saudade desk",
-              "source_date": "2026-12-25"
-            }
-          ]
-        },
-        {
-          "city": "Sintra",
-          "items": [
-            {
-              "n": "01",
-              "headline": "A serra abriga-se no silêncio do Natal.",
-              "lede": "A vila serrana regista 10 a 16°C sob uma atmosfera límpida e repousante.",
-              "body": "Neste 25 de Dezembro de 2026, Sintra veste-se com a serenidade própria do feriado de Natal. A qualidade do ar é justa, marcando PM2.5 de 10, enquanto o céu limpo deixa antever um pôr do sol pontual às 17:21. As temperaturas mantêm-se amenas para a época, variando entre os 10 e os 16°C. No câmbio oficial, a referência mantém-se em 1 USD para 0.94 EUR. Os serviços públicos e repartições encerram portas, suspendendo temporariamente os debates locais sobre a gestão territorial e projectos futuros na costa. É um dia em que os palácios e bosques recusam a pressa, oferecendo aos raros caminhantes o privilégio de escutar o próprio passo sobre a calçada húmida de orvalho.",
-              "source": "saudade desk",
-              "source_date": "2026-12-25"
-            },
-            {
-              "n": "02",
-              "headline": "A exposição de paramentos revela a arte sacra.",
-              "lede": "As salas sintrenses expõem trabalhos têxteis com assinatura artística singular.",
-              "body": "O património sacro de Sintra ganha destaque através da exposição temporária que reúne paramentos com assinatura artística de relevo. Este acervo oferece um refúgio cultural perfeito para o dia de Natal, longe das habituais correntes turísticas. A atmosfera exterior propõe um passeio tranquilo, com a temperatura a oscilar entre 10 e 16°C e o ar limpo a registar PM2.5 de 10. O sol desvanece-se por detrás da serra pelas 17:21, arrefecendo rapidamente o ar. As transacções financeiras decorrem ao câmbio de 1 USD para 0.94 EUR. Com o feriado a paralisar a actividade administrativa, a vila recolhe-se numa contemplação mútua que antecede as celebrações da Primeira Oitava e o final do ano civil.",
-              "source": "saudade desk",
-              "source_date": "2026-12-25"
-            },
-            {
-              "n": "03",
-              "headline": "O descanso natalício suspende a pulsação cívica.",
-              "lede": "A vila silencia os debates pendentes para honrar a pausa festiva.",
-              "body": "As discussões recentes em torno de futuros festivais e planos de ocupação balnear dão tréguas neste dia festivo. Associações locais e cidadãos partilham o mesmo silêncio imposto pelo feriado de Natal de 25 de Dezembro. A meteorologia acompanha a calmaria, exibindo um céu limpo com termómetros entre 10 e 16°C e qualidade do ar justa com PM2.5 em 10. O crepúsculo instala-se de vez pelas 17:21, encerrando o dia com uma luz dourada sobre a vegetação luxuriante. Os viajantes utilizam a taxa de câmbio de 1 USD para 0.94 EUR para as despesas correntes nos escassos estabelecimentos abertos. É o momento de desacelerar o passo e observar a geometria secular dos palácios que recortam a encosta.",
-              "source": "saudade desk",
-              "source_date": "2026-12-25"
             }
           ]
         }
