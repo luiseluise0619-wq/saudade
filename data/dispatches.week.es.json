@@ -1,9 +1,101 @@
 {
   "edition": "es",
-  "updated": "2026-12-31T06:00:00+09:00",
+  "updated": "2027-01-01T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2027-01-01T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "Madrid",
+          "items": [
+            {
+              "n": "01",
+              "headline": "La exposición de dioramas de Metro recibe a miles de visitantes.",
+              "lede": "La Comunidad de Madrid alcanza cerca de 5.000 visitantes en la muestra navideña.",
+              "body": "Los espacios culturales de la ciudad adaptan sus horarios durante estas primeras jornadas del año. La Comunidad de Madrid recibe cerca de 5.000 visitantes en la exposición de dioramas navideños de Metro, un recorrido detallado que fascina a residentes y curiosos por igual. Conviene recordar que el próximo 6 de enero, Día de Reyes, oficinas gubernamentales, bancos y oficinas postales permanecerán cerrados por festivo nacional. Las librerías del centro y los teatros mantienen sus puertas abiertas para quienes pasean sin prisa por las calles del viejo Madrid. El tipo de cambio actual se sitúa en 1 USD frente a 0.94 EUR. Es un momento propicio para caminar por los barrios sin el bullicio habitual de las semanas previas.",
+              "source": "saudade desk",
+              "source_date": "2027-01-01"
+            },
+            {
+              "n": "02",
+              "headline": "El Teatro Español acoge la muestra del Siglo de Oro.",
+              "lede": "La capital programa exposiciones históricas mientras avanzan las grandes obras urbanas previstas para 2027.",
+              "body": "La agenda cultural de la capital ofrece refugio frente al frío invernal de enero. El Teatro Español alberga la Exposición Madrid en el Teatro Español del Siglo de Oro, una inmersión profunda en la dramaturgia clásica de la península. Paralelamente, los residentes consultan las grandes obras de Madrid en 2027 y sus fechas de apertura para anticiparse a los cambios en la movilidad urbana. Estas intervenciones buscan mejorar el espacio público sin alterar la rutina de los barrios históricos. El tipo de cambio se mantiene estable en 1 USD por 0.94 EUR para los viajeros internacionales que planifican sus compras en la ciudad. Las librerías de viejo y los cafés tradicionales inventan cada tarde un refugio silencioso para el observador atento que recorre el centro.",
+              "source": "saudade desk",
+              "source_date": "2027-01-01"
+            },
+            {
+              "n": "03",
+              "headline": "La Gran Vía y la Puerta del Sol se miniaturizan en una muestra de LEGO.",
+              "lede": "Una exposición gratuita permite recorrer los monumentos más emblemáticos construidos con bloques.",
+              "body": "El ocio gratuito encuentra nuevas formas de expresión en los espacios expositivos de la ciudad. Madrid se llena de edificios de LEGO gracias a una exposición gratuita que permite recorrer la Gran Vía, la Puerta del Sol y hasta la Sagrada Familia en miniatura. Esta detallada instalación atrae a familias y curiosos que buscan planes pausados durante las vacaciones escolares. El calendario administrativo señala que el 6 de enero, Día de Reyes, supondrá el cese temporal de la actividad bancaria y postal habitual. Las calles conservan todavía el eco festivo mientras el comercio local retoma su ritmo pausado. El tipo de cambio oficial permanece en 1 USD equivalente a 0.94 EUR, facilitando las transacciones cotidianas de los visitantes extranjeros.",
+              "source": "saudade desk",
+              "source_date": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "city": "Barcelona",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Barcelona adquiere nuevos pisos para ampliar su parque público.",
+              "lede": "El consistorio compra 36 viviendas distribuidas en siete distritos diferentes.",
+              "body": "La ciudad acomete ajustes en su tejido residencial mientras transcurren los primeros días del año. Barcelona compra 36 pisos en siete distritos para destinarlos a vivienda pública, una medida orientada a diversificar el acceso habitacional en los barrios. Al mismo tiempo, el debate continúa en torno a una mirada crítica al panorama residencial en Barcelona, analizado frecuentemente en publicaciones especializadas. Las temperaturas oscilan entre 8 y 13°C bajo un cielo persistentemente overcast, marcando el atardecer a las 17:31. El próximo 6 de enero, Día de Reyes, la administración pública y los bancos cerrarán sus puertas por festivo. Conviene consultar la guía de 5 cosas que hacer hoy en Barcelona para aprovechar la oferta cultural de la jornada.",
+              "source": "saudade desk",
+              "source_date": "2027-01-01"
+            },
+            {
+              "n": "02",
+              "headline": "El Festival de la Infancia clausura su sexagésima cuarta edición.",
+              "lede": "El tradicional encuentro cierra sus puertas tras congregar a miles de asistentes.",
+              "body": "Los espacios de encuentro familiar concluyen sus programaciones especiales de temporada festiva. El Festival de la Infancia de Barcelona cierra su 64ª edición con 28.000 visitantes, consolidándose como un referente para los más jóvenes durante el periodo vacacional. Fuera de los recintos feriales, el clima muestra valores de 8 a 13°C con cielos totalmente overcast y un atardecer que llega puntual a las 17:31. Los viajeros deben tener en cuenta que el 6 de enero, Día de Reyes, las oficinas bancarias y postales permanecerán cerradas. Para quienes buscan lecturas urbanas, la prensa local ofrece análisis sobre una mirada crítica al panorama residencial en Barcelona. El tipo de cambio actual se establece en 1 USD por 0.94 EUR.",
+              "source": "saudade desk",
+              "source_date": "2027-01-01"
+            },
+            {
+              "n": "03",
+              "headline": "Paseos urbanos bajo un cielo nublado y estable.",
+              "lede": "La ciudad registra temperaturas moderadas mientras el comercio retoma su pulso.",
+              "body": "El inicio de año se presenta con condiciones meteorológicas estables y discretas en la capital catalana. Las temperaturas se mueven entre 8 y 13°C bajo un cielo overcast, exigiendo abrigo ligero para los caminantes que disfrutan del atardecer a las 17:31. La oferta de ocio se reorganiza tras el cierre de las grandes citas estacionales y el balance de 5 cosas que hacer hoy en Barcelona guía a los visitantes. Las oficinas gubernamentales y los bancos cerrarán el próximo 6 de enero con motivo de la festividad de Reyes. El tipo de cambio se mantiene invariable en 1 USD igual a 0.94 EUR. Los parques urbanos y los paseos marítimos recuperan el silencio y la calma tras el bullicio de las semanas anteriores.",
+              "source": "saudade desk",
+              "source_date": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "city": "Buenos Aires",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Los mercados navideños prolongan su presencia en los parques porteños.",
+              "lede": "Los puestos artesanales continúan abiertos en los espacios verdes hasta mitad de semana.",
+              "body": "Los rincones verdes de la ciudad mantienen propuestas comerciales y recreativas para despedir el ciclo festivo. Para cerrar el año, los Mercados Navideños siguen en los parques hasta el miércoles, ofreciendo artesanías y productos locales a quienes pasean sin prisa. La calidad del aire se califica como fair, registrando un valor de PM2.5 de 7, lo que favorece las caminatas al aire libre por los senderos arbolados. Cerca de allí, La Rural se transforma en el gran parque de entretenimiento de Buenos Aires, atrayendo a familias enteras. Los residentes también comentan los planes sobre el Festival de Cannes y su Semana en Buenos Aires, discutiendo el impacto cultural de esta cita cinematográfica. El transporte público opera con normalidad en todas sus líneas.",
+              "source": "saudade desk",
+              "source_date": "2027-01-01"
+            },
+            {
+              "n": "02",
+              "headline": "La Rural acoge propuestas de ocio para toda la familia.",
+              "lede": "El predio ferial se reinventa como espacio lúdico durante las primeras semanas estivales.",
+              "body": "El predio de Palermo diversifica sus usos tradicionales para albergar nuevas formas de recreación urbana. La Rural se transforma en el gran parque de entretenimiento de Buenos Aires, ofreciendo alternativas para grandes y chicos durante el receso estival. La calidad del aire se mantiene en niveles de fair, con un registro de PM2.5 de 7 que acompaña los trayectos a pie por la zona. Además, los mercados navideños siguen en los parques hasta el miércoles para cerrar el año con opciones de artesanía local. Los cinéfilos conversan sobre el Festival de Cannes y su Semana en Buenos Aires, un debate recurrente en los cafés del barrio. El movimiento en la ciudad fluye con la tranquilidad propia del comienzo de enero.",
+              "source": "saudade desk",
+              "source_date": "2027-01-01"
+            },
+            {
+              "n": "03",
+              "headline": "Proyectan mejoras y aperturas en el Autódromo porteño.",
+              "lede": "El circuito planifica su renovación para acoger futuras competiciones internacionales de motor.",
+              "body": "La infraestructura deportiva de la capital proyecta modificaciones sustanciales para los próximos meses. El Nuevo Autódromo de Buenos Aires detalla cuándo reabre y cómo será el circuito para MotoGP y F1, generando expectativa entre los aficionados al motor. Mientras tanto, la ciudad disfruta de una calidad del aire fair con un nivel de PM2.5 de 7, ideal para disfrutar de los espacios abiertos. Para cerrar el año, los Mercados Navideños siguen en los parques hasta el miércoles, prolongando el espíritu artesanal en los pulmones verdes. Las actividades culturales se complementan con el interés generado por el Festival de Cannes y su Semana en Buenos Aires. Los cafés de esquina recuperan su clientela habitual en una atmósfera de descanso.",
+              "source": "saudade desk",
+              "source_date": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2026-12-31T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "La llegada de la Navidad el 2026-12-25 detiene temporalmente la actividad en oficinas gubernamentales, bancos y dependencias postales de la capital argentina. Los residentes y visitantes deben anticipar cualquier trámite administrativo antes de estas fechas de pausa obligatoria. El calendario festivo continuará su curso con la celebración del Año Nuevo el 2027-01-01, que también implicará cierres similares en los servicios esenciales. En las calles, el ambiente se vuelve más reposado, permitiendo disfrutar de los espacios arbolados y plazas tras los chubascos de la jornada. La ciudad transita estos días festivos con la combinación habitual de calor estival y encuentros familiares.",
               "source": "saudade desk",
               "source_date": "2026-12-24"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-12-23T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "Madrid",
-          "items": [
-            {
-              "n": "01",
-              "headline": "El túnel de la A-5 recupera su horario de apertura y los autobuses vuelven a Príncipe Pío.",
-              "lede": "Los desplazamientos urbanos recuperan su pulso habitual tras las últimas reorganizaciones viarias.",
-              "body": "El túnel de la A-5 en Madrid ajusta su horario de apertura este 23 de diciembre, facilitando de nuevo el flujo vehicular hacia el centro. En paralelo, las líneas de autobuses urbanos restablecen sus cabeceras y recorridos habituales en el intercambiador de Príncipe Pío. Con una calidad del aire calificada como fair y un índice PM2.5 de 5, el Paseo de Extremadura y sus inmediaciones presentan condiciones estables para el tránsito peatonal. Para quienes realizan transacciones comerciales o remesas, el tipo de cambio oficial de referencia se sitúa en 1 USD frente a 0.94 EUR. Es un momento propicio para caminar por la zona sin prisas, observando cómo la ciudad reorganiza sus arterias principales antes de la llegada de las celebraciones navideñas que alterarán la rutina urbana.",
-              "source": "saudade desk",
-              "source_date": "2026-12-23"
-            },
-            {
-              "n": "02",
-              "headline": "La exposición de LEGO en Madrid reúne 24 edificios emblemáticos construidos por aficionados.",
-              "lede": "Torres Blancas, el Pirulí y el Edificio Metrópolis cobran nueva vida en miniatura y acceso gratuito.",
-              "body": "Las salas madrileñas acogen estos días una muestra singular que homenajea la arquitectura moderna y clásica de la capital mediante piezas de construcción. Un total de 24 edificios icónicos de la ciudad, entre los que destacan Torres Blancas, el Pirulí y el Edificio Metrópolis, han sido recreados con precisión milimétrica por aficionados procedentes de toda España. La entrada a esta exposición es completamente gratuita, convirtiéndola en un refugio excelente para las mañanas de invierno. Mientras la calidad del aire se mantiene en niveles limpios con un PM2.5 de 5, los paseos por las inmediaciones expositivas invitan a la contemplación detallada. Los visitantes pueden examinar la maestría técnica de estas maquetas antes de que comiencen los festejos oficiales de Navidad el 25 de diciembre, jornada en la que la actividad comercial e institucional experimentará notables restricciones.",
-              "source": "saudade desk",
-              "source_date": "2026-12-23"
-            },
-            {
-              "n": "03",
-              "headline": "El festival 'Madrid, teatro de grandeza' ofrece plazas gratuitas para la música barroca.",
-              "lede": "Las instituciones recuerdan los cierres oficiales previstos por Navidad y San Esteban.",
-              "body": "La programación cultural de la temporada navideña suma iniciativas de acceso libre para la ciudadanía. El festival 'Madrid, teatro de grandeza' pone a disposición de los interesados más de 1.300 plazas gratuitas para descubrir y disfrutar de la música del Barroco en diversos escenarios históricos. Conviene planificar las visitas urbanas teniendo en cuenta el calendario festivo que se avecina: el 25 de diciembre por Navidad y el 26 de diciembre por la festividad de San Esteban, las oficinas gubernamentales, bancos y servicios postales permanecerán cerrados al público. La calidad del aire se registra como fair con un PM2.5 de 5, favoreciendo los desplazamientos a pie entre los diferentes auditorios y templos musicales de la ciudad. El tipo de cambio actual se mantiene en 1 USD por 0.94 EUR para los viajeros internacionales que deseen adquirir publicaciones especializadas.",
-              "source": "saudade desk",
-              "source_date": "2026-12-23"
-            }
-          ]
-        },
-        {
-          "city": "Barcelona",
-          "items": [
-            {
-              "n": "01",
-              "headline": "El Festival de la Infancia abre sus puertas con la presencia de la Guardia Urbana y Bomberos.",
-              "lede": "Los espacios públicos y recintos feriales adaptan sus propuestas para los más jóvenes durante el periodo vacacional.",
-              "body": "La ciudad condal inaugura una de sus citas más tradicionales orientadas al público familiar. El Festival de la Infancia cuenta este año con la participación activa de la Guardia Urbana y el cuerpo de Bomberos de Barcelona, quienes ofrecen exhibiciones y talleres prácticos en sus stands institucionales. Con una calidad del aire catalogada como fair y un nivel de PM2.5 en 5, los desplazamientos por los recintos exteriores resultan sumamente agradables. El tipo de cambio oficial se sitúa en 1 USD equivalente a 0.94 EUR. Ante la proximidad de los días festivos de Navidad el 25 de diciembre y San Esteban el 26 de diciembre, se recomienda resolver cualquier gestión administrativa con antelación, ya que la actividad oficial quedará suspendida temporalmente en toda la red institucional catalana.",
-              "source": "saudade desk",
-              "source_date": "2026-12-23"
-            },
-            {
-              "n": "02",
-              "headline": "Barcelona acerca los deportes de montaña a los niños mediante experiencias de realidad virtual.",
-              "lede": "Nuevas iniciativas lúdicas combinan la tecnología inmersiva con la divulgación de entornos naturales.",
-              "body": "Las propuestas culturales y recreativas de la temporada incorporan experiencias interactivas destinadas a familiarizar a las nuevas generaciones con el alpinismo y la seguridad en alta montaña. A través de simulaciones de realidad virtual, los participantes pueden recorrer senderos escarpados y comprender la meteorología alpina sin salir de la ciudad. La iniciativa coincide con un ambiente urbano sereno, caracterizado por una calidad del aire fair y un registro de PM2.5 de 5. Los viajeros y residentes que transiten por los centros cívicos donde se albergan estas actividades encontrarán un ritmo pausado. Es oportuno recordar que las oficinas bancarias y postales cerrarán sus puertas el 25 de diciembre por Navidad y el 26 de diciembre por San Esteban, reanudando la atención habitual tras estas jornadas de descanso.",
-              "source": "saudade desk",
-              "source_date": "2026-12-23"
-            },
-            {
-              "n": "03",
-              "headline": "El Book Music Festival Barcelona 2027 anuncia sus fechas y confirma su programación.",
-              "lede": "El circuito cultural anticipa sus citas para el próximo año mientras Paral·lel 62 acoge conciertos destacados.",
-              "body": "La agenda cultural barcelonesa mira al futuro con la confirmación oficial del calendario para el Book Music Festival Barcelona 2027, un punto de encuentro ineludible entre la literatura y la creación sonora. En paralelo, salas como Paral·lel 62 concentran la atención musical actual, destacando actuaciones como la de Macy Gray dentro del Festival Empremtes. Con un tipo de cambio estable de 1 USD por 0.94 EUR y una calidad del aire clasificada como fair con un PM2.5 de 5, pasear por los barrios de la ciudad invita a la observación reposada de librerías y cafés. Conviene tener presentes los festivos del 25 y 26 de diciembre, fechas en las que el comercio tradicional y las administraciones públicas detienen su actividad para celebrar las fiestas navideñas en el ámbito doméstico.",
-              "source": "saudade desk",
-              "source_date": "2026-12-23"
-            }
-          ]
-        },
-        {
-          "city": "Buenos Aires",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Buenos Aires acoge una exposición dedicada a la vida y obra de Carlos Gardel.",
-              "lede": "Los espacios culturales ofrecen refugio frente a las tormentas estivales y los avisos meteorológicos.",
-              "body": "La capital argentina rinde homenaje a su figura más universal del tango con una muestra exhaustiva sobre la trayectoria vital y artística de Carlos Gardel. Las instalaciones expositivas abren sus puertas en un contexto marcado por la inestabilidad meteorológica, con temperaturas que oscilan entre los 22°C y los 28°C y una precipitación acumulada de 23.3mm que trae consigo ocasionales tormentas. La calidad del aire se registra como moderate, alcanzando un valor de PM2.5 de 19. Ante el ocaso estival que se produce puntualmente a las 20:07, los paseos por los bulevares deben planificarse observando los cielos nublados. Se recuerda a los residentes y viajeros que el 25 de diciembre por Navidad y el 1 de enero por Año Nuevo se aplicarán los habituales cierres en dependencias administrativas, bancarias y oficinas postales.",
-              "source": "saudade desk",
-              "source_date": "2026-12-23"
-            },
-            {
-              "n": "02",
-              "headline": "El Parque de la Memoria presenta la reedición ampliada de su libro institucional.",
-              "lede": "El paseo ribereño combina la reflexión histórica con la contemplación de la naturaleza bajo cielos cambiantes.",
-              "body": "El Parque de la Memoria ha anunciado la publicación de la reedición actualizada de su volumen institucional, un documento clave para comprender el patrimonio escultórico y paisajístico emplazado junto al Río de la Plata. Este espacio público invita al paseo reflexivo bajo unas condiciones térmicas de 22°C a 28°C y un ambiente húmedo marcado por 23.3mm de precipitación y tormentas recientes. La calidad del aire muestra niveles moderados con un PM2.5 de 19, mientras las tardes se extienden con la puesta de sol fijada a las 20:07. Con la llegada de los próximos feriados nacionales de Navidad el 25 de diciembre y de Año Nuevo el 1 de enero, los servicios públicos y las entidades bancarias suspenderán temporalmente sus operaciones presenciales, aconsejando prever cualquier trámite con antelación.",
-              "source": "saudade desk",
-              "source_date": "2026-12-23"
-            },
-            {
-              "n": "03",
-              "headline": "La calle Comte d'Urgell reabre al tráfico mientras la arquitectura residencial destaca en la crónica local.",
-              "lede": "Las novedades urbanísticas y el diseño contemporáneo marcan el pulso de las transformaciones barriales.",
-              "body": "Mientras las crónicas urbanas de ultramar registran la reapertura al tráfico de la calle Comte d'Urgell entre Francesc Macià y Buenos Aires, la atención local en territorio porteño se desplaza hacia las nuevas tendencias de diseño habitacional, ejemplificadas en proyectos recientes como los de la Casa Planalto en Parque Leloir y Villa Udaondo. Estas intervenciones arquitectónicas dialogan con el entorno verde en jornadas de 22°C a 28°C, atravesadas por 23.3mm de lluvias y tormentas intermitentes. La atmósfera urbana presenta un índice de calidad del aire moderate con PM2.5 de 19. Las horas vespertinas permiten disfrutar del aire libre hasta la puesta de sol a las 20:07, siempre atentos a la evolución del tiempo. Conviene tener presente que las oficinas de gobierno y los bancos permanecerán cerrados los días 25 de diciembre y 1 de enero debido a las festividades oficiales.",
-              "source": "saudade desk",
-              "source_date": "2026-12-23"
             }
           ]
         }
