@@ -1,7 +1,7 @@
 {
   "edition": "pt",
-  "filed_at": "2027-01-01T06:00:00+09:00",
-  "next_filing": "2027-01-01T21:00:00+00:00",
+  "filed_at": "2027-01-02T06:00:00+09:00",
+  "next_filing": "2027-01-02T21:00:00+00:00",
   "ai_assisted": true,
   "ai_reviewed": true,
   "ai_disclosure": "Grounded in real public data (weather via Open-Meteo, public holidays via Nager.Date) where available, phrased by AI (Gemini) and AI copy-reviewed against the saudade editorial rules. Written for this edition's readers — not translated from English. No human rewrite.",
@@ -11,27 +11,27 @@
       "items": [
         {
           "n": "01",
-          "headline": "O Ano Novo silencia as ruas da capital com fechos gerais.",
-          "lede": "Os serviços públicos e os bancos pausam no dia 1 de janeiro de 2027. A cidade respira com ar de qualidade justa.",
-          "body": "Neste primeiro dia de 2027, Lisboa celebra o Ano Novo com o encerramento habitual dos serviços públicos, repartições e instituições bancárias. A qualidade do ar regista níveis justos, com o particulado PM2.5 fixado em 15. Quem caminha pelas zonas ribeirinhas nota a calmaria típica de um feriado nacional em que a urbe abranda o passo. Para quem chega de fora, a taxa de câmbio opera a 1 USD para 0.94 EUR, mantendo a estabilidade financeira nas trocas comerciais do dia a dia. É um momento propício para cruzar praças históricas sem pressa, observando a pedra calcária molhada pela maresia matinal. Os residentes aproveitam a pausa para passeios longos junto ao Tejo, longe da agitação habitual dos dias úteis.",
+          "headline": "O Ano Novo já passou pelos balcões.",
+          "lede": "Os serviços públicos retomam o ritmo habitual após o feriado de 1 de janeiro.",
+          "body": "As repartições públicas, bancos e cartórios retomam hoje o funcionamento normal após a paragem do feriado nacional de 1 de janeiro. A taxa de câmbio estabilizou nos 0.94 EUR por cada 1 USD nos principais balcões da baixa. Os residentes aproveitam a calma da manhã para tratar de burocracias pendentes antes do fim de semana. A cidade respira um silêncio raro nas ruas centrais habitualmente muito movimentadas. É o momento ideal para caminhar sem pressas pela calçada lavada.",
           "source": "saudade desk",
-          "source_date": "2027-01-01"
+          "source_date": "2027-01-02"
         },
         {
           "n": "02",
-          "headline": "O Campo das Cebolas recorda o recente festival vinícola.",
-          "lede": "A praça ribeirinha guarda a memória dos brindes à região de Lisboa. Os visitantes encontram um espaço amplo e limpo.",
-          "body": "O Campo das Cebolas mantém a serenidade após ter acolhido o Festival de Vinhos da Região de Lisboa. A praça oferece agora um piso limpo e desimpedido para quem percorre a frente ribeirinha a pé. As esplanadas locais começam o ano a servir cafés mornos aos raros transeuntes que desafiam o vento do rio. A atmosfera evoca os dias em que produtores locais partilharam provas e saberes na mesma praça. Hoje, o silêncio reina onde antes ecoavam copos e conversas sobre colheitas antigas. É um ponto de paragem essencial para observar a transição entre a zona monumental e o porto comercial, num ritmo pausado que convida à contemplação solitária.",
+          "headline": "A gestão de Monsanto revela os bastidores verdes.",
+          "lede": "O pulmão da capital mostra como se preserva a mancha florestal.",
+          "body": "Novas iniciativas locais destacam o trabalho meticuloso feito nos bastidores do Parque Florestal de Monsanto. A gestão quotidiana deste vasto pulmão verde assegura a manutenção dos trilhos e a limpeza das matas. Os observadores atentos encontram caminhos tranquilos, perfeitos para caminhadas matinais longe do tráfego urbano. Este espaço natural continua a ser o refúgio predileto de quem procura o silêncio dentro da própria metrópole. A vegetação beneficia da humidade característica desta estação do ano.",
           "source": "saudade desk",
-          "source_date": "2027-01-01"
+          "source_date": "2027-01-02"
         },
         {
           "n": "03",
-          "headline": "Monsanto revela a gestão silenciosa do seu pulmão verde.",
-          "lede": "A floresta urbana protege a biodiversidade lisboeta com manutenção rigorosa. Os trilhos permanecem abertos aos caminhantes.",
-          "body": "Nos bastidores de Monsanto, a gestão diária continua a preservar o maior pulmão verde de Lisboa. Os técnicos florestais garantem a manutenção dos caminhos e a vigilância contra incêndios, mesmo nos dias festivos. Este recanto natural oferece aos habitantes um refúgio de tranquilidade a poucos minutos do centro urbano. A qualidade do ar na região beneficia diretamente desta massa arbórea contínua. Caminhar por Monsanto no primeiro dia do ano significa ouvir o sussurro do vento entre os pinheiros e eucaliptos. É um espaço de silêncio e observação atenta, onde a cidade parece distante apesar de estar logo ali ao lado.",
+          "headline": "A cultura estende-se por galerias e ecrãs.",
+          "lede": "O cinema documental e as exposições de pintura marcam aagenda cultural.",
+          "body": "A programação cultural da cidade destaca o reconhecimento internacional de Ecos da Cidade dos Mortos, coroado como Melhor Filme Histórico. Paralelamente, as exposições patentes este fim de semana oferecem abrigos estimulantes contra o frio de janeiro. Os visitantes podem explorar a mostra Portugal Pop, inaugurada recentemente em colaboração com Matosinhos. A agenda artística convida a pausas prolongadas em espaços fechados e luminosos. A oferta museológica permanece acessível durante todo o dia para residentes e curiosos.",
           "source": "saudade desk",
-          "source_date": "2027-01-01"
+          "source_date": "2027-01-02"
         }
       ]
     },
@@ -40,27 +40,27 @@
       "items": [
         {
           "n": "01",
-          "headline": "A chuva fina marca o primeiro dia do ano na Invicta.",
-          "lede": "Os termómetros marcam entre 8 e 14°C sob aguaceiros persistentes. O pôr do sol ocorre cedo, pelas 17:16.",
-          "body": "O Porto acorda sob aguaceiros mihudos que totalizam cerca de 3.5mm de precipitação neste dia 1 de janeiro de 2027. Os termómetros oscilam suavemente entre os 8 e os 14°C, exigindo agasalhos impermeáveis a quem decide caminhar pela ribeira. A qualidade do ar apresenta-se moderada, com o índice PM2.5 a registar 23 unidades devido à humidade acumulada. Os serviços públicos e bancos encontram-se encerrados devido ao feriado de Ano Novo. A taxa de câmbio permanece fixada em 1 USD para 0.94 EUR, tal como no resto do país. À medida que a tarde avança, a noite cai rapidamente, com o sol a desaparecer no horizonte atlântico exatamente às 17:16, tingindo as pontes de cinzento metálico.",
+          "headline": "A chuva fina acompanha os dias nortenhos.",
+          "lede": "Os termómetros marcam entre 11 e 15°C sob aguaceiros persistentes.",
+          "body": "A meteorologia regista temperaturas entre 11 e 15°C, acompanhadas por 13.8mm de precipitação em forma de aguaceiros dispersos. A qualidade do ar mantém-se num nível considerado fair, com um registo de PM2.5 de 6. A taxa de câmbio opera nos 0.94 EUR por 1 USD nas casas de câmbio da Ribeira. O pôr do sol acontece pontualmente às 17:17, tingindo o rio de tons cinzentos e dourados. Os passeios exigem calçado adequado e um bom guarda-chuva resistente às rajadas.",
           "source": "saudade desk",
-          "source_date": "2027-01-01"
+          "source_date": "2027-01-02"
         },
         {
           "n": "02",
-          "headline": "Porto de Mós estende a sua mostra de arte até janeiro.",
-          "lede": "A exposição 'Da terra à arte' permanece patente para os apreciadores locais. As portas abrem com menor afluência.",
-          "body": "Embora o dia de Ano Novo imponha o fecho de repartições e comércio tradicional, a cultura mantém pontes com o público através de iniciativas prolongadas. A exposição 'Da terra à arte', em Porto de Mós, continua patente até 31 de janeiro, atraindo visitantes curiosos pelas matérias-primas locais. É uma oportunidade para observar o trabalho de artesãos que transformam a pedra e o barro em peças de contemplação. A curadoria aposta na simplicidade das formas e na ligação profunda com a geografia da região centro. Os viajantes que cruzam o distrito encontram nestas salas aquecidas um abrigo perfeito contra a instabilidade climática do inverno. O silêncio das galerias contrasta com o barulho da chuva lá fora.",
+          "headline": "A madeira limpa aquece as aldeias do interior.",
+          "lede": "A limpeza do Parque de Porto de Rei apoia a comunidade local.",
+          "body": "Iniciativas de silvicultura urbana e rural continuam a dar frutos práticos nas freguesias vizinhas. Os idosos da região recebem lotes de lenha proveniente diretamente dos trabalhos de limpeza efetuados no Parque de Porto de Rei. Esta acção alia a sustentabilidade ambiental ao apoio social indispensável durante os meses mais frios. A madeira recolhida aquece os lares enquanto protege a floresta de incêndios futuros. É um exemplo claro de economia circular aplicada à comunidade rural.",
           "source": "saudade desk",
-          "source_date": "2027-01-01"
+          "source_date": "2027-01-02"
         },
         {
           "n": "03",
-          "headline": "As margens do Douro guardam a calmaria do feriado.",
-          "lede": "Os barcos rabelos repousam alinhados nas águas cinzentas do rio. A circulação pedestre faz-se sem pressas.",
-          "body": "As margens do Douro refletem o repouso absoluto imposto pelo primeiro dia de janeiro. Os barcos rabelos balançam levemente ao ritmo da corrente, ancorados junto às caves de Gaia e à Ribeira do Porto. A atmosfera húmida e fria afasta as multidões, deixando o granito histórico livre para os residentes locais. As esplanadas estão vazias, mas os cafés centrais mantêm as portas abertas para servir um cimbalino bem quente. Este é o momento ideal para observar os detalhes arquitetónicos que a pressa diária costuma ocultar. A cidade respira devagar, num compasso de espera que antecede o retomar da rotina laboral nos dias seguintes.",
+          "headline": "O cinquentenário do clube enche as galerias.",
+          "lede": "A exposição dedicada a João Pinto evoca memórias desportivas.",
+          "body": "As salas de exposição da cidade acolhem a mostra temporária dedicada aos 50 Anos de FC Porto associada ao percurso de João Pinto. A curadoria propõe uma viagem nostálgica através de fotografias, troféus e objetos históricos marcantes. Paralelamente, projetos artísticos contemporâneos como a intervenção interativa de Lucinda Gomes ocupam espaços alternativos. A oferta cultural urbana adapta-se perfeitamente aos dias chuvosos de janeiro. Os visitantes encontram nestes recintos um refúgio acolhedor e surpreendente.",
           "source": "saudade desk",
-          "source_date": "2027-01-01"
+          "source_date": "2027-01-02"
         }
       ]
     },
@@ -69,27 +69,27 @@
       "items": [
         {
           "n": "01",
-          "headline": "O céu nublado envolve a serra em tons de cinzento.",
-          "lede": "A temperatura oscila entre 10 e 14°C sob nevoeiro matinal. O ar limpo regista 6 em PM2.5.",
-          "body": "Sintra amanhece sob um manto cerrado de nuvens neste dia 1 de janeiro de 2027, celebrando o Ano Novo com o encerramento geral de serviços e repartições. A temperatura na vila varia de 10 a 14°C, mantendo uma amenidade térmica típica das encostas atlânticas. A qualidade do ar é excelente, com o índice PM2.5 a marcar uns limpos 6, beneficiando da densa vegetação circundante. A taxa de câmbio opera a 1 USD para 0.94 EUR para os visitantes estrangeiros que procuram alojamento local. A noite antecipa-se com o ocaso fixado para as 17:26, altura em que a neblina começa a descer pelos pinheirais. É um dia de silêncio profundo nas ruas calcetadas, longe do buliço turístico do verão.",
+          "headline": "A serra abriga-se sob uma luz suave.",
+          "lede": "A temperatura oscila entre 13 e 15°C com chuva muito leve.",
+          "body": "O clima serrano apresenta registos térmicos entre 13 e 15°C, acompanhados por apenas 0.4mm de precipitação em formato de chuva muito leve. A qualidade do ar é fair, com o índice PM2.5 fixado em 4 na estação local. O câmbio mantém-se estável nos 0.94 EUR por 1 USD nos postos de atendimento da vila. O sol despede-se da serra mais cedo, marcando o ocaso pelas 17:27. A humidade matinal levanta-se lentamente dos vales arborizados e misteriosos.",
           "source": "saudade desk",
-          "source_date": "2027-01-01"
+          "source_date": "2027-01-02"
         },
         {
           "n": "02",
-          "headline": "A rede de espaços verdes ganha impulso financeiro.",
-          "lede": "O município investe em novos parques para preservar a paisagem natural. O Algueirão acolherá uma nova zona verde.",
-          "body": "O município de Sintra avançou recentemente com a aprovação de uma verba expressiva de 22,8 milhões de euros destinada à rede de espaços verdes. Este plano ambicioso contempla a criação de um novo parque na zona do Algueirão, reforçando o compromisso com a qualidade de vida local. Os residentes observam com agrado estas intervenções que valorizam o património natural e oferecem novas áreas de lazer familiar. A gestão urbanística prioriza a sustentabilidade e a preservação dos corredores ecológicos que ligam a serra às zonas urbanas periféricas. Para quem caminha pela região, estes investimentos traduzem-se em trilhos mais limpos, sinalizados e integrados na paisagem protegida. É a natureza a ditar o futuro da vila.",
+          "headline": "Os serviços recuperam o fôlego após o feriado.",
+          "lede": "A vila reabre as portas administrativas depois das celebrações de Ano Novo.",
+          "body": "Na sequência imediata do feriado nacional de 1 de janeiro, os serviços públicos e os estabelecimentos bancários retomam o expediente habitual. Os viajantes que escolhem estes primeiros dias do ano para visitar os monumentos encontram uma vila mais silenciosa. A circulação automóvel flui sem os constrangimentos típicos dos fins de semana prolongados de verão. As ruas empedradas recuperam a sua cadência calma e contemplativa. É o momento privilegiado para ouvir o som da água nas fontes históricas.",
           "source": "saudade desk",
-          "source_date": "2027-01-01"
+          "source_date": "2027-01-02"
         },
         {
           "n": "03",
-          "headline": "A Praia Grande prepara terrenos para futuros festivais.",
-          "lede": "O antigo parque de campismo cede espaço a dinâmicas culturais. O Summer Fest ruma a Sintra nas próximas edições.",
-          "body": "A autarquia aprovou a cedência dos terrenos do antigo parque de campismo da Praia Grande para a realização do Summer Fest. O festival, nascido na Ericeira, encontra assim na costa sintrense uma nova morada para as suas próximas edições. Embora o inverno imponha um cenário de mar agitado e praias desertas, a preparação logística já mexe com os planos locais. Os moradores discutem com serenidade a chegada de novos eventos musicais a uma zona conhecida pela sua geologia imponente. É mais um passo na transformação cultural do litoral, unindo a força do oceano Atlântico à energia dos festivais de verão. Por agora, a arriba repousa intocada sob o nevoeiro de janeiro.",
+          "headline": "A Praia Grande planeia o futuro cultural.",
+          "lede": "Os terrenos do antigo parque de campismo ganham novo destino.",
+          "body": "A autarquia local aprovou recentemente a cedência dos terrenos do antigo parque de campismo da Praia Grande. O espaço destina-se à futura realização do Summer Fest, antecipando já a programação para os meses mais quentes. Esta decisão administrativa reorganiza a faixa costeira e promete dinamizar o turismo cultural da região. Os caminhantes que percorrem a costa neste início de janeiro já conseguem perspetivar estas mudanças na paisagem. A natureza circundante permanece intocada e imponente face ao Atlântico cinzento.",
           "source": "saudade desk",
-          "source_date": "2027-01-01"
+          "source_date": "2027-01-02"
         }
       ]
     }
