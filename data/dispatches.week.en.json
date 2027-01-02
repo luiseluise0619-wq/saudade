@@ -1,9 +1,101 @@
 {
   "edition": "en",
-  "updated": "2027-01-01T06:00:00+09:00",
+  "updated": "2027-01-02T06:00:00+09:00",
   "ai_assisted": true,
   "ai_disclosure": "Rolling 7-day archive of this edition's daily AI-drafted, AI-reviewed filings.",
   "days": [
+    {
+      "filed_at": "2027-01-02T06:00:00+09:00",
+      "cities": [
+        {
+          "city": "SEOUL",
+          "items": [
+            {
+              "n": "01",
+              "headline": "The Seoul Grand Park Sky Lift retires after 35 years of carrying quiet passengers.",
+              "lede": "Overcast skies hold a steady -10–-4°C chill across the grand park grounds today.",
+              "body": "The Seoul Grand Park Sky Lift retires after 35 years of service, closing an era of slow aerial transit above the animal enclosures and winding park paths. Beneath the heavy -10–-4°C overcast sky, visitors taking one final walk near the station find the air crisp and moderate in PM2.5 levels at 20. The exchange rate settles near 1328 KRW per US Dollar as travelers purchase warm tea at the gate kiosks. Government offices and municipal banks have resumed normal operations following the recent 새해 holiday. Residents bundle in heavy coats, watching the empty cables sway slowly in the cold January wind without the familiar hum of the vintage cars.",
+              "source": "saudade desk",
+              "source_date": "2027-01-02"
+            },
+            {
+              "n": "02",
+              "headline": "Art Archives Seoul Museum revisits Oh Yoon’s printing blocks in a quiet winter retrospective.",
+              "lede": "Visitors seek warmth indoors as temperatures hover between -10 and -4°C.",
+              "body": "Art Archives Seoul Museum of Art presents its collection exhibition 《Oh Yoon》, revisiting the artist's visual language through his original printing blocks and personal notebooks forty years after his passing. Inside the quiet galleries, the temperature remains comfortable despite the -10–-4°C winter freeze gripping the city streets outside. Admission desks process transactions under the current exchange rate of 1328 KRW per USD. Public transit runs smoothly, carrying art observers past modern developments like the recent FC Seoul signing of 1.98m central defender Park Ho-young. Visitors linger long over the woodcut textures, finding profound warmth in the stark black-and-ink impressions displayed against the minimalist white walls.",
+              "source": "saudade desk",
+              "source_date": "2027-01-02"
+            },
+            {
+              "n": "03",
+              "headline": "The final winter concerts for ZEROBASEONE draw packed crowds into the frozen city.",
+              "lede": "The Seoul World Tour Concerts sell out entirely despite the biting -10–-4°C weather.",
+              "body": "The Seoul World Tour Concerts featuring ZEROBASEONE sell out completely, drawing devoted fans into the massive indoor arenas despite the harsh -10–-4°C exterior temperatures. Outside the venue, the overcast sky casts a muted gray light over the plaza, where moderate air quality registers a PM2.5 reading of 20. Currency exchange booths near the station display rates around 1328 KRW to the US Dollar for arriving international travelers. Following the recent 새해 holiday closures, city services and transit networks operate on reliable schedules. Attendees wrap thick scarves tightly against the cold, hurrying from the subway exits toward the glowing warmth of the stadium doors.",
+              "source": "saudade desk",
+              "source_date": "2027-01-02"
+            }
+          ]
+        },
+        {
+          "city": "TOKYO",
+          "items": [
+            {
+              "n": "01",
+              "headline": "Clear winter sunlight falls across HND BACE as JDM TOUR reopens its exhibition space.",
+              "lede": "Crisp temperatures range from -1 to 9°C under clear skies in the capital.",
+              "body": "JDM TOUR reopens HND BACE in Tokyo, showcasing 4 iconic Japanese performance cars for automotive enthusiasts and returning travelers. The crisp winter day features temperatures between -1 and 9°C under bright, clear skies and moderate air quality marked at a PM2.5 level of 16. Financial exchanges note the currency trading at 163 JPY per US Dollar. While the recent 元日 holiday closures have passed, residents are already preparing for the upcoming 成人の日 holiday on 2027-01-11, which will bring minor administrative closures. Visitors strolling near the exhibition space enjoy the sharp afternoon light reflecting off polished vintage chassis and clean industrial concrete.",
+              "source": "saudade desk",
+              "source_date": "2027-01-02"
+            },
+            {
+              "n": "02",
+              "headline": "Shibuya greets the winter afternoon with the warm spirit of Tiki’s Tokyo.",
+              "lede": "Clear skies and a mild 9°C high offer a comfortable stroll through the district.",
+              "body": "Tiki’s Tokyo brings the relaxed Aloha spirit to Shibuya, offering a quiet indoor respite from the brisk -1–9°C winter air outside. The afternoon sun shines clear over the pedestrian crossings, where moderate air quality registers a PM2.5 count of 16. Financial exchanges operate at 163 JPY to the US Dollar as international visitors settle into neighborhood cafes. Following the recent 元日 holiday, local businesses have resumed regular operating hours ahead of the upcoming 成人の日 holiday on 2027-01-11. Walkers along the side streets notice the contrast between the bustling neon avenues and the quiet, wooden interior accents of the new venue.",
+              "source": "saudade desk",
+              "source_date": "2027-01-02"
+            },
+            {
+              "n": "03",
+              "headline": "Tokyo theme parks manage massive holiday crowds under bright January skies.",
+              "lede": "Clear conditions hold steady with temperatures ranging from -1 to 9°C.",
+              "body": "Theme park visitors face extended wait times amid massive crowds, prompting reflections on park pacing during the peak New Year season. The weather remains clear with a cool -1–9°C temperature range and moderate PM2.5 air quality at 16. Currency counters process visitor funds at 163 JPY per US Dollar. Following the recent 元日 holiday, municipal offices are fully open, though citizens note the upcoming 成人の日 holiday on 2027-01-11 will soon close banks and post offices for a long weekend. Travelers wandering through the city find crisp shadows lengthening early as sunset arrives promptly at 16:38 across the urban skyline.",
+              "source": "saudade desk",
+              "source_date": "2027-01-02"
+            }
+          ]
+        },
+        {
+          "city": "LISBON",
+          "items": [
+            {
+              "n": "01",
+              "headline": "The Tagus riverfront rests under a soft overcast canopy as mild winter weather settles in.",
+              "lede": "Temperatures remain gentle between 12 and 16°C with fair air quality throughout the city.",
+              "body": "The overcast skies over Lisbon offer a quiet, diffused light across the stone plazas and sloping cobbled streets. Temperatures remain remarkably mild, ranging from 12 to 16°C, accompanied by fair air quality with a PM2.5 reading of 6. Currency exchanges calculate values at 0.94 EUR per US Dollar for visitors arriving along the Atlantic coast. Following the recent Ano Novo holiday on 2027-01-01, government offices, banks, and post offices have reopened for regular weekday transactions. Pedestrians walking near the riverfront note the stillness in the air as sunset approaches at 17:26, casting long shadows over the historic pastel facades.",
+              "source": "saudade desk",
+              "source_date": "2027-01-02"
+            },
+            {
+              "n": "02",
+              "headline": "Garden paths in Estrela remain green and quiet beneath a blanket of grey clouds.",
+              "lede": "Gentle 12–16°C temperatures make for pleasant, unhurried walks among ancient trees.",
+              "body": "The gardens of Estrela offer a peaceful retreat where locals walk beneath subtropical palms and towering ficus trees. The gentle 12–16°C temperature range provides ideal walking weather under a heavy overcast sky that keeps the city cool without rain. Fair air quality with a PM2.5 level of 6 keeps the atmosphere exceptionally clear for January. Foreign travelers exchange currency at a stable rate of 0.94 EUR per USD at nearby kiosks. Administrative buildings and public services resume normal schedules after the recent Ano Novo holiday closures. Benches near the central pond sit empty save for quiet readers enjoying the stillness before the late afternoon darkness.",
+              "source": "saudade desk",
+              "source_date": "2027-01-02"
+            },
+            {
+              "n": "03",
+              "headline": "Historic tram lines resume standard schedules through the quiet Alfama district.",
+              "lede": "Overcast skies and mild 12–16°C air welcome travelers exploring the old quarters.",
+              "body": "Alfama's narrow lanes echo with the familiar metallic hum of vintage trams returning to their regular routes. The gentle 12–16°C weather under an overcast canopy creates an atmospheric backdrop for quiet urban exploration. Air quality remains fair with a PM2.5 measure of 6 across the historic hills. International visitors settling hotel bills find the exchange rate steady at 0.94 EUR to the US Dollar. Public offices and municipal services are fully operational following the brief closures for the Ano Novo holiday on 2027-01-01. Evening approaches softly as streetlamps flicker on along the stairwells well before the final sunset at 17:26.",
+              "source": "saudade desk",
+              "source_date": "2027-01-02"
+            }
+          ]
+        }
+      ]
+    },
     {
       "filed_at": "2027-01-01T06:00:00+09:00",
       "cities": [
@@ -551,98 +643,6 @@
               "body": "Though summer festivals are months away, current planning brings anticipation to the local cultural calendar. Today in Lisbon, overcast skies and temperatures between 11 and 16°C create a calm atmosphere for walking the historic quarters. Air quality is fair with a PM2.5 measure of 10, and currency converts at 1 USD to 0.94 EUR. Travelers should note that following the Primeira Oitava observance on December 26, the upcoming Ano Novo holiday on 2027-01-01 will affect public transport schedules and administrative office hours. Visitors seeking modern hospitality can also look forward to the Aethos Lisbon opening in June 2027 at Villa Helena.",
               "source": "saudade desk",
               "source_date": "2026-12-27"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "filed_at": "2026-12-26T06:00:00+09:00",
-      "cities": [
-        {
-          "city": "SEOUL",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Clear winter skies over Seoul hide a sharp drop in temperature.",
-              "lede": "The mercury sinks from -8 to -14°C under steady, pale sunshine.",
-              "body": "Clear winter skies over Seoul hide a sharp drop in temperature as the city settles into the quiet days following Christmas. The mercury sinks from -8 to -14°C under steady, pale sunshine, bringing crisp, still air with fair PM2.5 readings around 12. Travelers will find the currency trading at 1335 KRW to the USD, offering straightforward conversions for neighborhood warmth. While government offices and banks remain open after the holiday, public spaces like park paths require heavy layers against the wind. The 12th European Film Festival recently concluded its run, leaving behind quiet art-house cinemas, while preparations begin for the upcoming SEOULCon opening on December 29. Keep your pace slow and your collar turned up against the northern draft.",
-              "source": "saudade desk",
-              "source_date": "2026-12-26"
-            },
-            {
-              "n": "02",
-              "headline": "Indoor warmth offers refuge as the city anticipates the new year.",
-              "lede": "Museum galleries and cultural halls provide steady shelter from sub-zero winds.",
-              "body": "Indoor warmth offers refuge as the city anticipates the new year holiday on January 1. Cultural spaces provide steady shelter from sub-zero winds, including exhibition halls and theatres hosting quiet winter retrospectives. Recent local discussions highlight innovative surgical techniques like heart surgery without stopping the heart or opening the chest, reflecting Seoul's ongoing medical advancements. Meanwhile, popular culture sightings, such as singer Kim Min-seok appearing locally as a Sinsa-dong resident, remind observers of the city's charmingly domestic rhythm. Exchange counters operate smoothly at 1335 KRW per USD for visitors managing last-minute bookings. Step inside whenever the outdoor air grows too biting, and let the indoor galleries slow your afternoon down.",
-              "source": "saudade desk",
-              "source_date": "2026-12-26"
-            },
-            {
-              "n": "03",
-              "headline": "Quiet mornings reveal frozen plazas and unhurried café corners.",
-              "lede": "Fair air quality makes morning walks pleasant despite the biting chill.",
-              "body": "Quiet mornings reveal frozen plazas and unhurried café corners across the neighborhoods. Fair air quality with PM2.5 levels at 12 makes morning walks pleasant despite the biting chill of -14°C lows. With the Christmas holiday behind us, residents return to steady routines while awaiting the upcoming New Year closure on January 1. Foreign visitors will find that standard financial transactions align near 1335 KRW to the USD across major districts. Public transit remains punctual, moving commuters seamlessly past recent festival sites and quiet riverside parks. Take time to observe the bare branches framing traditional tile roofs under the bright winter light.",
-              "source": "saudade desk",
-              "source_date": "2026-12-26"
-            }
-          ]
-        },
-        {
-          "city": "TOKYO",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Overcast skies frame Tokyo's museums as winter settles in.",
-              "lede": "Temperatures hover between 2 and 7°C beneath heavy grey cloud cover.",
-              "body": "Overcast skies frame Tokyo's museums as winter settles in for the final week of the year. Temperatures hover between 2 and 7°C beneath heavy grey cloud cover, with moderate air quality and PM2.5 standing at 11. The exchange rate holds steady at 162 JPY per USD, giving travelers straightforward budgeting for gallery admissions. The newly reopened imperial artifact museum offers a serene indoor retreat for those tracing historical craftwork. Meanwhile, the Edo-Tokyo Museum's special Maruyama Ōkyo exhibition draws quiet crowds interested in spatial revolutionary art. Sunset arrives early at 16:34, casting long, dim shadows across park pathways well before evening.",
-              "source": "saudade desk",
-              "source_date": "2026-12-26"
-            },
-            {
-              "n": "02",
-              "headline": "The Edo-Tokyo Museum hosts a masterful spatial revolution exhibition.",
-              "lede": "Special galleries examine Maruyama Ōkyo's profound influence on realism.",
-              "body": "The Edo-Tokyo Museum hosts a masterful spatial revolution exhibition exploring Maruyama Ōkyo Beyond Realism. Visitors navigating the city's overcast streets can duck inside to study meticulous historical brushwork and lasting cultural memories. The exchange rate remains favorable for international visitors at 162 JPY per USD, easing ticket purchases at cultural counters. Additional artistic explorations, such as the three-artist time-and-memory showcase and Jini's solo vein exhibition, offer thoughtful reflections for quiet observers. With the January 1 New Year holiday approaching, museums and public offices are preparing holiday schedules. Plan your gallery visits before late afternoon closure as daylight fades quickly past 16:34.",
-              "source": "saudade desk",
-              "source_date": "2026-12-26"
-            },
-            {
-              "n": "03",
-              "headline": "Renovated cultural halls welcome quiet observers before the new year.",
-              "lede": "Imperial artifact displays invite slow contemplation under moderate winter skies.",
-              "body": "Renovated cultural halls welcome quiet observers before the new year holiday on January 1 closes government offices and banks. The imperial artifact museum in Tokyo reopens its doors, offering meticulously arranged galleries for winter visitors. Outside, temperatures range from 2 to 7°C under overcast skies, while air quality remains moderate with PM2.5 at 11. Currency exchange stands steady at 162 JPY to the USD across commercial districts. Public transit runs with absolute precision, carrying passengers between neighborhood exhibitions and quiet garden paths. Allow the early dusk of 16:34 to guide you toward a warm noodle shop as the day winds down.",
-              "source": "saudade desk",
-              "source_date": "2026-12-26"
-            }
-          ]
-        },
-        {
-          "city": "LISBON",
-          "items": [
-            {
-              "n": "01",
-              "headline": "Clear blue skies and mild warmth grace Lisbon's post-holiday streets.",
-              "lede": "Temperatures reach a pleasant 19°C before dipping to 8°C at night.",
-              "body": "Clear blue skies and mild warmth grace Lisbon's post-holiday streets during the quiet stretch between Christmas and the New Year. Temperatures reach a pleasant 19°C by afternoon before dipping to 8°C at night, under moderate air quality with PM2.5 at 20. Visitors will find transactions smooth with the currency anchored at 0.94 EUR per USD. Following the recent Christmas holiday and Primeira Oitava on December 26, government offices and banks maintain intermittent holiday hours ahead of January 1. Local libraries continue their community programming, recently highlighting reading forts for families. Take advantage of the bright afternoon sun to walk the cobblestone hills before sunset at 17:21.",
-              "source": "saudade desk",
-              "source_date": "2026-12-26"
-            },
-            {
-              "n": "02",
-              "headline": "The newly reopened National Theatre and Dance Museum offers tranquil galleries.",
-              "lede": "Admission costs a modest 5 euros for visitors exploring theatrical heritage.",
-              "body": "The newly reopened National Theatre and Dance Museum offers tranquil galleries for visitors exploring theatrical heritage in Lisbon. Admission costs a modest 5 euros, providing an affordable cultural stop during the holiday week. Clear weather with highs of 19°C makes walking between neighborhood museums and scenic viewpoints exceptionally comfortable. The exchange rate holds near 0.94 EUR per USD for international travelers managing expenses. While public services observe holiday closures for Natal and Primeira Oitava, cafes and parks remain lively gathering spots. Looking ahead to the June 2027 opening of Aethos Lisbon at Villa Helena, the city continues quietly preparing new spaces for future travelers.",
-              "source": "saudade desk",
-              "source_date": "2026-12-26"
-            },
-            {
-              "n": "03",
-              "headline": "Afternoon sunlight illuminates public libraries and historic reading forts.",
-              "lede": "Moderate air quality accompanies clear skies as the city slows down.",
-              "body": "Afternoon sunlight illuminates public libraries and historic reading forts following recent community events at Lisbon Library. Moderate air quality with PM2.5 at 20 pairs with comfortable daytime highs of 19°C and lows of 8°C. Financial transactions remain straightforward with 1 USD trading at 0.94 EUR. As the city navigates the festive week between Christmas and the upcoming Ano Novo holiday on January 1, administrative offices operate on reduced schedules. Trams and buses glide smoothly through the historic districts under reliable winter sunshine. Pause by a sunny viewpoint to watch the Tagus river shimmer before the early evening brings a gentle chill.",
-              "source": "saudade desk",
-              "source_date": "2026-12-26"
             }
           ]
         }
